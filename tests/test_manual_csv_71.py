@@ -48,6 +48,13 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'kriptomeri': ('木ᴷᴿᴵ', '杉ᴷ'),
+    'kubeb': ('木ᴷᴱ', '椒ᴷ'),
+    'bagatel': ('琐', '小事'),
+    'ciklon': ('旋ᶜ', '气旋'),
+    'kairin': ('鸟ᴷᴺ', '鸭ᴷᴬ'),
+    'haliaet': ('鸟ᴴᴸ', '海雕'),
+    'anticiklon': ('抗ᴬ旋ᶜ', '抗ᴬ气旋'),
     'truf': ('菌ᵀ', '茸ᵀ'),
     'agarik': ('菌ᴬᴳ', '茸'),
     'helvel': ('菌ᴴᴸ', '茸ᴴᴸ'),

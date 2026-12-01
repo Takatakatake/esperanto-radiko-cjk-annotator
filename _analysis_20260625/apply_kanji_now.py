@@ -105,6 +105,7 @@ from reviewed_centimetr_three_20261129 import migrate_payload as migrate_centime
 from reviewed_rose_pine_eight_20261129 import migrate_payload as migrate_rose_pine_eight_20261129_payload, migrate_csv as migrate_rose_pine_eight_20261129_csv, migrate_word_pairs as migrate_rose_pine_eight_20261129_words
 from reviewed_instinkt_moth_eleven_20261129 import migrate_payload as migrate_instinkt_moth_eleven_20261129_payload, migrate_csv as migrate_instinkt_moth_eleven_20261129_csv, migrate_word_pairs as migrate_instinkt_moth_eleven_20261129_words
 from reviewed_mushrooms_20261201 import migrate_payload as migrate_mushrooms_20261201_payload, migrate_csv as migrate_mushrooms_20261201_csv, migrate_word_pairs as migrate_mushrooms_20261201_words
+from reviewed_six_and_anticiklon_20261201 import migrate_payload as migrate_six_and_anticiklon_20261201_payload, migrate_csv as migrate_six_and_anticiklon_20261201_csv, migrate_word_pairs as migrate_six_and_anticiklon_20261201_words
 from reviewed_ligatur_20261031 import migrate_payload as migrate_ligatur_payload, migrate_csv as migrate_ligatur_csv, migrate_word_pairs as migrate_ligatur_words
 from reviewed_fuz_20261029 import migrate_payload as migrate_fuz_payload, migrate_csv as migrate_fuz_csv, migrate_word_pairs as migrate_fuz_words
 from reviewed_stal import migrate_payload as migrate_stal_payload, migrate_csv as migrate_stal_csv, migrate_word_pairs as migrate_stal_words
@@ -259,6 +260,7 @@ word_kanji = migrate_centimetr_three_20261129_words(word_kanji)
 word_kanji = migrate_rose_pine_eight_20261129_words(word_kanji)
 word_kanji = migrate_instinkt_moth_eleven_20261129_words(word_kanji)
 word_kanji = migrate_mushrooms_20261201_words(word_kanji)
+word_kanji = migrate_six_and_anticiklon_20261201_words(word_kanji)
 print(f"word_kanji {len(word_kanji)}語形 / FMT={FMT}")
 
 # 漢字化「偽分解」(ユーザー方針: 注釈ルビ=コーパス準拠で一体, 漢字=マスター準拠で分解)。
@@ -398,6 +400,8 @@ def process(key, write):
                      migrate_instinkt_moth_eleven_20261129_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
         atomic_bytes(Path(lp(DATA+KANJI_CSV_NAME)),
                      migrate_mushrooms_20261201_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
+        atomic_bytes(Path(lp(DATA+KANJI_CSV_NAME)),
+                     migrate_six_and_anticiklon_20261201_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
     csvp = DATA+KANJI_CSV_NAME if (write and os.path.exists(lp(DATA+KANJI_CSV_NAME))) else KANJI_CSV_SRC
     kset = _kanji_settings(DATA)
     combined=generate(APPDIR,DATA,csvp,kset,DATA+USER,DATA+ESTEM,DATA+ROOTS,FMT,word_anno=word_kanji,important_stems=IMP)
@@ -492,6 +496,7 @@ def process(key, write):
     combined = migrate_rose_pine_eight_20261129_payload(combined, formatter, widths)
     combined = migrate_instinkt_moth_eleven_20261129_payload(combined, formatter, widths)
     combined = migrate_mushrooms_20261201_payload(combined, formatter, widths)
+    combined = migrate_six_and_anticiklon_20261201_payload(combined, formatter, widths)
     if write:
         # 大JSONはリポジトリの正規形(改行なし)で保存。
         atomic_json_dump(lp(DATA+KANJI_JSON_NAME), combined)
