@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "assignments": {
+    "anksi": {
+      "before": "忧虑",
+      "after": "忧ᴬᴷ"
+    }
+  },
+  "user_approved": true,
+  "date": "2026-10-24",
+  "preserve": [
+    "all decomposition keys",
+    "annotations",
+    "fixed legacy",
+    "irigaci",
+    "tandem",
+    "angor",
+    "konsider"
+  ]
+}

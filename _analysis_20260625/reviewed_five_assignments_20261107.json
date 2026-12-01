@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-07",
+  "assignments": {
+    "streb": {
+      "before": "奋",
+      "after": "努ˢ"
+    },
+    "vind": {
+      "before": "裹",
+      "after": "包ⱽ"
+    },
+    "steg": {
+      "before": "撑",
+      "after": "支ˢ"
+    },
+    "fotel": {
+      "before": "扶椅",
+      "after": "肘椅"
+    },
+    "deprim": {
+      "before": "沮丧",
+      "after": "消沉"
+    }
+  },
+  "preserved": {
+    "pen": "努",
+    "pak": "包",
+    "bandaĝ": "包ᴮᴺ",
+    "apog": "支",
+    "kubut": "肘",
+    "seĝ": "椅",
+    "digest": "消",
+    "merg": "沉",
+    "funebr": "丧",
+    "arbitr": "任ᴬᴿ",
+    "eklektik": "折中",
+    "kalejdoskop": "万花镜"
+  },
+  "rationale": {
+    "streb": "Share 努 with pen while preserving energetic goal-directed striving in annotations; remove dedicated 奋, 8 to 7 strokes.",
+    "vind": "Share 包 with bandaĝ and pak; retain wrapping infants/body parts in cloth, remove dedicated 裹, 14 to 5 strokes.",
+    "steg": "Share supporting 支 with apog; preserve technical reinforcement and spacing meaning, remove dedicated 撑, 15 to 4 strokes.",
+    "fotel": "Retain armrest feature through 肘 + 椅, sharing kubut; remove dedicated 扶 without changing 19 strokes.",
+    "deprim": "Use established 消沉 for demoralization and preserve depression-related annotations; reuse 消 and 沉, remove dedicated 沮, accepting 16 to 17 strokes."
+  },
+  "invariants": [
+    "fixed legacy unchanged",
+    "all original annotations unchanged",
+    "all rule keys and segmentation unchanged",
+    "only five exact root-labelled kanji displays change",
+    "no existing bare owner or outside identifier changes"
+  ]
+}

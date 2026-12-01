@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-14",
+  "assignments": {
+    "masaĝ": {
+      "before": "摩",
+      "after": "揉ᴹ"
+    },
+    "paŭz": {
+      "before": "歇",
+      "after": "停ᴾ"
+    }
+  },
+  "preserved": {
+    "kned": "揉",
+    "taŭz": "揉ᵀ",
+    "halt": "停",
+    "kape": "停ᴷ",
+    "suspend": "停ˢ",
+    "stop": "停ˢᵀ",
+    "armistic": "停战",
+    "inteligent": "智ᴵᴳ",
+    "inund": "洪",
+    "diluv": "洪ᴰ"
+  },
+  "reason": "Explicit user adoption of masaĝ=揉ᴹ and paŭz=停ᴾ. Original PIV directly relates massage to kneading and pausing to stopping momentarily. Reuse existing 揉 and 停, retire dedicated 摩 and 歇, reduce base strokes 15→12 and 13→11. The prior characters are not declared mistranslations. Existing identifier algorithm and bare owners kned/halt are preserved.",
+  "invariants": [
+    "legacy frozen",
+    "learning annotations unchanged",
+    "all rule/decomposition keys unchanged",
+    "user JSON handling unchanged",
+    "occurrence-sense helper and data unchanged"
+  ]
+}

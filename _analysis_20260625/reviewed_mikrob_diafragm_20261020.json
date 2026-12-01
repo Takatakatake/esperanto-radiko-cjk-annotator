@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "assignments": {
+    "mikrob": {
+      "before": "细菌",
+      "after": "微生物"
+    },
+    "mikrobicid": {
+      "before": "细菌杀",
+      "after": "微生物杀"
+    },
+    "mikrobologi": {
+      "before": "细菌学ᴸᴳ",
+      "after": "微生物学ᴸᴳ"
+    },
+    "diafragm": {
+      "before": "光圈",
+      "after": "隔膜"
+    }
+  },
+  "user_approved": true,
+  "date": "2026-10-20",
+  "preserve": [
+    "mikrobiologi",
+    "mikrobreĉi",
+    "all decomposition keys",
+    "annotations",
+    "fixed legacy"
+  ]
+}

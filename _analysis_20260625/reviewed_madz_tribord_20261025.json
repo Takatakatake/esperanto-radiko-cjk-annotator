@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "approved_at": "2026-10-25",
+  "assignments": {
+    "madz": {
+      "before": "钉头锤",
+      "after": "棍ᴹ"
+    },
+    "tribord": {
+      "before": "右边",
+      "after": "船右"
+    }
+  },
+  "preserved": {
+    "proces": "程ᴾᶜ",
+    "procez": "程ᴾᶻ",
+    "klab": "棍",
+    "babord": "船左"
+  },
+  "reason": "User accepted madz=棍ᴹ and tribord=船右. madz is a heavy metal-headed club or ceremonial mace; spikes are not required. 棍 shares klab and saves thirteen strokes while annotations preserve the heavy-head meaning. 船右 explicitly marks starboard and aligns with babord=船左, accepting six more strokes. Current identifier algorithm gives madz the suffix ᴹ; no other identifiers move. Root spellings, segmentation, annotations, custom JSON, and frozen legacy are unchanged."
+}

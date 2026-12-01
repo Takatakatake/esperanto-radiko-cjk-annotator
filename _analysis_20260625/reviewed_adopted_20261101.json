@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "approved_at": "2026-11-01",
+  "assignments": {
+    "karot": {
+      "before": "胡萝卜",
+      "after": "参ᴷ"
+    },
+    "panak": {
+      "before": "草ᴾᴺ",
+      "after": "参ᴾ"
+    },
+    "ginseng": {
+      "before": "草ᴳᴳ",
+      "after": "参ᴳ"
+    },
+    "karoten": {
+      "before": "萝卜素",
+      "after": "参ᴷ素"
+    },
+    "instig": {
+      "before": "唆",
+      "after": "促ᴵ"
+    },
+    "elegi": {
+      "before": "挽歌",
+      "after": "哀歌"
+    },
+    "delic": {
+      "before": "珍",
+      "after": "悦ᴰ"
+    },
+    "delekt": {
+      "before": "悦ᴰ",
+      "after": "悦ᴰᴷ"
+    },
+    "pense": {
+      "before": "草ᴾˢ",
+      "after": "草ᴾᴺ"
+    },
+    "psilofit": {
+      "before": "草ᴾᶠ",
+      "after": "草ᴾˢ"
+    },
+    "pasiflor": {
+      "before": "草ᴾᴬˢ",
+      "after": "草ᴾᶠ"
+    }
+  },
+  "preserved": {
+    "ligatur": "结ᴸᵀ",
+    "lig": "结",
+    "nod": "结ᴺ",
+    "bant": "结ᴮ",
+    "konklud": "结ᴷ",
+    "vrak": "残船",
+    "ekzempler": "册ᴱ",
+    "fuz": "燃ᶠᶻ",
+    "fuel": "燃ᶠ",
+    "brul": "燃",
+    "fuzi": "聚变",
+    "semajn": "周",
+    "stab": "参",
+    "referenc": "参ᴿ",
+    "koni": "毒参",
+    "holoturi": "海参"
+  },
+  "reason": "User approves karot/panak/ginseng sharing 参, karoten=参ᴷ素 with the karot identifier inside, instig=促, elegi=哀歌 and delic=悦. Recompute collision identifiers via the existing algorithm; preserve every word decomposition, source spelling, fixed legacy and annotation meaning. Whole-root karoten and existing learner karot/en routes remain separate; en is not assigned 素. Chinese elegi gloss is separately synchronized to 哀歌."
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "assignments": {
+    "karcin": {
+      "before": "虾ᴷᶜ",
+      "after": "蟹ᴷᶜ"
+    },
+    "ekv": {
+      "before": "兽ᴱ",
+      "after": "马ᴱ"
+    },
+    "pecaj": {
+      "before": "草ᴾᶜ",
+      "after": "白菜"
+    },
+    "elektrod": {
+      "before": "极ᴱᴸ",
+      "after": "电极"
+    }
+  },
+  "reason": "Use 蟹 for the shore crab genus, 马 for Equus, 白菜 for Chinese cabbage and 电极 for electrodes. Keep apetit at 欲ᴬ. The ordinary standalone plural adjective pecaj uses pec plus aj; the marked independent root and its nouns keep the vegetable reading."
+}

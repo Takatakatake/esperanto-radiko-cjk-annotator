@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-14",
+  "assignments": {
+    "beton": {
+      "before": "混凝",
+      "after": "混凝土"
+    }
+  },
+  "preserved": {
+    "sakristi": "圣器室",
+    "sambuk": "接骨木",
+    "tiroid": "甲状",
+    "svarm": "群ˢ"
+  },
+  "reason": "Explicit user adoption: concrete is the material 混凝土; 土 completes the established Chinese material name. Preserve reviewed room/plant names and tiroid=甲状.",
+  "invariants": [
+    "legacy frozen",
+    "learning annotations unchanged",
+    "rule order and original root spellings unchanged",
+    "user JSON handling unchanged",
+    "six ordinary pure svarmaj/svarmajn corrections retained"
+  ]
+}

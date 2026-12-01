@@ -669,7 +669,7 @@ muel,磨碾
 nutr,养育
 odor,气味
 rajd,骑乘
-solv,解决
+solv,解决;溶解
 taks,评估
 teks,织
 tent,诱惑
@@ -1400,7 +1400,7 @@ vitr,玻璃
 angul,角落
 daŭr,持续时间
 dolor,痛苦
-gazet,刊物
+gazet,报刊
 kaŭz,原因
 kutim,习惯
 minut,分
@@ -1472,7 +1472,7 @@ ombr,影
 paĝ,页
 pork,猪
 poŝ,袋
-radi,光线
+radi,光线;无线电
 reĝ,国王
 senc,意义
 stel,星星
@@ -1679,7 +1679,7 @@ drat,线材
 epok,时代
 fask,捆束
 feri,假期
-film,影片
+film,影片;胶片
 flam,火焰
 flos,筏子
 fojn,干草
@@ -2105,7 +2105,7 @@ bet,甜菜
 buk,扣件
 cep,洋葱
 cir,鞋油
-dot,嫁妆
+dot,嫁妆、婚姻财产／（转义）赋予资质等
 eĥ,回声
 fab,蚕豆
 fac,面
@@ -2117,7 +2117,7 @@ gum,树胶
 hal,大厅
 jug,轭形门
 kal,茧子
-kaz,格;案件
+kaz,格;事例
 kub,立方体
 lad,金属板
 lak,漆
@@ -2457,7 +2457,7 @@ tumult,骚动
 turism,旅游业
 turist,游客
 vertic,顶点
-viktim,牺牲者
+viktim,祭品;受害者
 violon,小提琴
 vulkan,火山
 vultur,兀鹰
@@ -2519,7 +2519,7 @@ paralel,平行
 plastik,塑形术
 portret,肖像画
 princip,原则
-program,程序
+program,程序;节目
 projekt,计划案
 proverb,谚语
 provinc,省份
@@ -2593,7 +2593,7 @@ najtingal,夜莺
 ortografi,正字法
 parlament,议会
 proletari,无产者
-propozici,命题
+propozici,分句;命题
 psikologi,心理学
 suplement,补充
 termometr,温度计
@@ -2706,7 +2706,7 @@ fibr,纤维
 flan,奶油布丁
 flok,絮片
 flut,长笛
-fraj,卵块
+fraj,鱼、蛙等的卵块
 ftiz,肺结核
 gajl,五倍子
 gips,石膏
@@ -3273,7 +3273,7 @@ virtuoz,高手
 vitriol,硫酸盐
 zingibr,姜
 akcipitr,鹰
-akuzativ,対格
+akuzativ,宾格
 argument,论证
 arĥaism,古语
 artiŝok,朝鲜蓟
@@ -4296,7 +4296,7 @@ nekrolog,讣告
 nepotism,裙带关系
 nihilism,虚无主义
 nihilist,虚无主义者
-nostalgi,乡愁
+nostalgi,思乡、怀旧或渴望引起的悲伤
 numismat,钱币学者
 obligaci,债券
 oligarĥ,寡头
@@ -4619,7 +4619,7 @@ arm##,arm##
 arm,武器
 fos,挖掘
 fos##,fos##
-plant,种植
+plant,植物;种植
 plant##,plant##
 orient##,orient##
 orient,东
@@ -7533,7 +7533,7 @@ solfatar,硫气孔
 somateri,绒鸭属
 spargani,黑三棱属
 specifik,明确说明
-spermati,精胞
+spermati,植物的不动生殖细胞
 spermore,遗精
 spicberg,斯匹次卑尔根
 spirator,吸入器
@@ -8309,7 +8309,7 @@ formaci,层
 forming,福明克斯琴
 forniks,穹窿
 forsiti,连翘
-fortres,堡垒
+fortres,大型坚固要塞
 fosfoni,鏻
 fragari,草莓属
 fragmit,芦苇
@@ -8752,7 +8752,7 @@ kongest,充血
 konifer,针叶树
 konklav,秘密会议
 konsign,寄售
-konsili,建议
+konsili,评议会
 konsome,清汤
 konstip,便秘
 kontoid,辅音音
@@ -9502,7 +9502,7 @@ spaniel,西班牙猎犬
 spartak,斯巴达克斯
 spatang,心海胆属
 spergul,大爪草属
-spermat,精子
+spermat,精子／种子（复合词成分）
 spermin,精胺
 spindel,纺锤
 spionit,间谍狂
@@ -13033,7 +13033,7 @@ grajp,弯材
 grakk,格拉古兄弟
 grapl,四爪锚
 graŭl,咆哮
-greft,嫁接
+greft,嫁接／组织、器官移植
 grejs,砂岩
 griot,酸樱桃
 grizu,矿井瓦斯
@@ -13631,7 +13631,7 @@ meteo,气象
 metil,甲基
 metop,排档间饰
 metri,测量
-metro,米
+metro,地铁
 meĥan,机械
 micel,胶束
 micen,小菇
@@ -14001,7 +14001,7 @@ rabet,企口
 racem,外消旋
 racin,拉辛
 radar,齿轮装置
-radio,光线
+radio,光线;无线电
 radon,氡
 rajon,人造丝
 raked,球拍
@@ -16329,7 +16329,7 @@ aha,啊哈
 ain,阿伊努
 air,银须草
 ais,国际科学院
-ake,亚该亚人
+ake,树懒
 alb,白祭衣
 alf,针茅
 alm,腹板
@@ -16696,7 +16696,7 @@ old,老
 olg,奥尔加
 oms,世界卫生组织
 onj,阿姨
-onk,肿瘤
+onk,肿瘤（尤指恶性）
 opo,器官
 opt,视力
 orb,轨道面
@@ -16955,3 +16955,5 @@ zo,动物园
 ŝŝ,嘘
 ŭo,Ŭ字
 iĉ,男性
+spermatocit,精母细胞
+spermatogenez,精子形成

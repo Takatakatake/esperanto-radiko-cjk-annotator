@@ -442,3 +442,9 @@ checkpointを証拠として再利用しない。
 - -an-成員接尾の語はconfirmedでなくgen_replacement.pyのANリストへ(機構衝突回避)
 - 固有名詞+対格n(afanti/n型)の境界はword_anno(wa)登録で発火する
 - 語根CSVへ追加したら修正ガイド§7へも鏡映する
+
+## 2026年12月1日までの採用表記
+
+`reviewed_*.json` と対応する処理に、各時点の採用表記と以前の表記を収録しています。生成手順の終盤で語根名を照合して反映するため、同じ漢字を使う別語根や通常変換の先行する活用形の分解は保持されます。キノコの49語根は `reviewed_mushrooms_20261201.json` を参照してください。
+
+`python _analysis_20260625/reviewed_mushrooms_20261201.py --check` は、配布データに未反映の変更がないかを照合します。旧版の確認には `python assignment_editions/legacy/test_legacy_assets.py` を使用できます。

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "scope": "Only exact nostalgi, onk, fortres gloss rows; reverse these before the preceding fraj and historical frozen guards. Historical manifests remain unchanged.",
+  "changes": [
+    {
+      "language": "ja",
+      "csv": "Esperanto-Kanji-Ruby-JA/app_data/エスペラント語根-日本語訳ルビ対応リスト.csv",
+      "old_csv_sha256": "0C3B4D2DC71F2C458E2ED2D50CAA33F6A4D6887CFDDD732D9B1F8DAA19073F4A",
+      "new_csv_sha256": "BD5191DA078D6A8923269C81F896A1A3E074CF10C4E94E35326E51A2D4B7746A",
+      "cells": [
+        {
+          "old_row": "nostalgi,郷愁",
+          "new_row": "nostalgi,郷愁・懐かしさや憧れに伴う悲しさ"
+        },
+        {
+          "old_row": "onk,腫瘍",
+          "new_row": "onk,腫瘍（特に悪性）"
+        },
+        {
+          "old_row": "fortres,要塞",
+          "new_row": "fortres,大規模で堅固な要塞"
+        }
+      ]
+    },
+    {
+      "language": "zh",
+      "csv": "Esperanto-Kanji-Ruby-ZH/app_data/世界语词根-中文注释对应列表.csv",
+      "old_csv_sha256": "7CBD98B2FB545D6D6D3EEDE4D401862CB10A9D89DBF535AE6F28BDC14EF2F673",
+      "new_csv_sha256": "D03EA98938820A14DED0EEA0291B88C9E10191707981471E9B5EA9F40E92C184",
+      "cells": [
+        {
+          "old_row": "nostalgi,乡愁",
+          "new_row": "nostalgi,思乡、怀旧或渴望引起的悲伤"
+        },
+        {
+          "old_row": "onk,肿瘤",
+          "new_row": "onk,肿瘤（尤指恶性）"
+        },
+        {
+          "old_row": "fortres,堡垒",
+          "new_row": "fortres,大型坚固要塞"
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "csv": "Esperanto-Kanji-Ruby-KO/app_data/에스페란토 어근-한국어 번역 루비 대응 목록.csv",
+      "old_csv_sha256": "56783EBB5A1A0CE5782E213C0509EAF44E7A37A235A2060A36447ADF8B9A1986",
+      "new_csv_sha256": "CFC7DDD482B89B78B1B0D8E859BEE59B48068851CE1927BE95B3290556C840AF",
+      "cells": [
+        {
+          "old_row": "nostalgi,향수",
+          "new_row": "nostalgi,향수·그리움·갈망의 슬픔"
+        },
+        {
+          "old_row": "onk,종양",
+          "new_row": "onk,종양（특히 악성）"
+        },
+        {
+          "old_row": "fortres,요새",
+          "new_row": "fortres,크고 견고한 요새"
+        }
+      ]
+    }
+  ]
+}

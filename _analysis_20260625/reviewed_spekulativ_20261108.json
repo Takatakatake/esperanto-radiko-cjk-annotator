@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-08",
+  "assignments": {
+    "spekulativ": {
+      "before": "猜ˢ",
+      "after": "思辨"
+    }
+  },
+  "preserved": {
+    "diven": "猜",
+    "konjekt": "猜ᴷ"
+  },
+  "reason": "Explicit user adoption. Pure theoretical reasoning is more clearly expressed by 思辨. 思 and 辨 both contribute meaning and reuse existing characters. diven and konjekt retain 猜 and 猜ᴷ. Only current display changes.",
+  "invariants": [
+    "legacy frozen",
+    "learning annotations unchanged",
+    "all rule/decomposition keys unchanged",
+    "user JSON handling unchanged"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "assignments": {
+    "instinkt": {
+      "before": "本",
+      "after": "本能"
+    },
+    "piĵam": {
+      "before": "睡ᴾ",
+      "after": "睡衣"
+    },
+    "molekul": {
+      "before": "分ᴹᴸ",
+      "after": "分子"
+    },
+    "martagon": {
+      "before": "草ᴹᴳ",
+      "after": "百合ᴹ"
+    },
+    "tine": {
+      "before": "虫ᵀ",
+      "after": "蛾ᵀ"
+    },
+    "hospital": {
+      "before": "医ᴴ",
+      "after": "医院"
+    },
+    "dioskore": {
+      "before": "草ᴰᴿ",
+      "after": "薯ᴰ"
+    },
+    "sfing": {
+      "before": "天蛾",
+      "after": "蛾ˢ"
+    },
+    "akeronti": {
+      "before": "虫ᴬᴵ",
+      "after": "蛾ᴬ"
+    },
+    "aĥeronti": {
+      "before": "虫ᴬᴴ̂",
+      "after": "蛾ᴬᴴ̂"
+    },
+    "atropos": {
+      "before": "虫ᴬᴾ",
+      "after": "蛾ᴬᵀ"
+    }
+  },
+  "reason": "Use 本能, 睡衣, 分子 and 医院 for their established meanings. Link martagon to lili, dioskore to ignam, and the moth roots to mote. Preserve the independently labelled chemical root sfinglipid and all existing decompositions and annotations."
+}

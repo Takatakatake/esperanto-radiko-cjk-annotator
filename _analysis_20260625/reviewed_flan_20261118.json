@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-18",
+  "assignments": {
+    "flan": {
+      "before": "蛋奶",
+      "after": "饼ᶠ"
+    }
+  },
+  "preserved": {
+    "sufle": "蛋奶酥",
+    "tort": "饼",
+    "biskvit": "饼ᴮ",
+    "pic": "饼ᴾ",
+    "vafl": "饼ⱽ",
+    "oblat": "饼ᴼ",
+    "kresp": "饼ᴷ",
+    "kraken": "饼ᴷᴷ",
+    "keks": "饼ᴷˢ",
+    "hosti": "圣饼",
+    "frukt": "果",
+    "desegn": "描ᴰ",
+    "piktur": "绘",
+    "pentr": "描",
+    "kvorum": "够数",
+    "ŝaŭm": "泡",
+    "ampol": "泡ᴬ",
+    "ven": "来"
+  },
+  "reason": "Explicit user adoption of flan=饼ᶠ using the existing 饼 family. Preserve sufle=蛋奶酥 and all learning meanings. Change only existing flan-labelled fragments, including frukt/o/flan/o; never perform a bare 蛋奶 replacement. Keep fixed legacy, other identifiers, input/decomposition keys, rule order, custom JSON and marker handling unchanged.",
+  "invariants": [
+    "fixed legacy frozen",
+    "annotations unchanged",
+    "frukt/o/flan/o segmentation preserved",
+    "sufle and existing 饼 owners preserved",
+    "runtime and two-letter boundary algorithm unchanged",
+    "custom JSON behavior unchanged"
+  ]
+}

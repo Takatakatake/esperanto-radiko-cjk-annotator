@@ -1117,6 +1117,12 @@ def prepare_settings(settings_path):
     return settings, removed
 
 def prepare_candidate(key):
+    from pathlib import Path
+    from reviewed_las_assignment import load_formatter
+    from reviewed_fraj_annotations import migrate_annotation_payload
+    from reviewed_nostalgi_onk_fortres_annotations import migrate_annotation_payload as migrate_nof_annotations
+    from reviewed_sperm_distinction_annotations import migrate_annotation_payload as migrate_sperm_annotations
+    from reviewed_dot_greft_annotations import migrate_annotation_payload as migrate_dot_greft_annotations
     d,csvn,lang=APPS[key]; APPDIR=BASE+d; DATA=APPDIR+r"\app_data"
     sp=DATA+STEM
     # The morphology settings are language-independent.  Always rebuild from
@@ -1136,6 +1142,11 @@ def prepare_candidate(key):
     finally:
         if os.path.exists(lp(tmp)):
             os.remove(lp(tmp))
+    formatter, widths = load_formatter(Path(APPDIR))
+    combined = migrate_annotation_payload(combined, lang, formatter, widths)
+    combined = migrate_nof_annotations(combined, lang, formatter, widths)
+    combined = migrate_sperm_annotations(combined, lang, formatter, widths, add_new_anchor=False)
+    combined = migrate_dot_greft_annotations(combined, lang, formatter, widths)
     return {
         'key': key, 'settings_path': sp, 'data_dir': DATA,
         'settings': settings, 'combined': combined, 'removed': removed,

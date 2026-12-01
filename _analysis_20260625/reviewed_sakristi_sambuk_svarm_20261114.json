@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-14",
+  "assignments": {
+    "sakristi": {
+      "before": "圣器",
+      "after": "圣器室"
+    },
+    "sambuk": {
+      "before": "接骨",
+      "after": "接骨木"
+    },
+    "svarm": {
+      "before": "拥",
+      "after": "群ˢ"
+    }
+  },
+  "preserved": {
+    "triumf": "凯",
+    "ar": "群",
+    "greg": "群ᴳ",
+    "gajn": "获ᴳ",
+    "sor": "升ˢ"
+  },
+  "reason": "Explicit user adoption. sakristi is a church room, so 室 restores the central location meaning; sambuk uses the established plant name 接骨木 and 木 makes the botanical image clearer; svarm shares 群 because it means swarming/crowding and the user finds 拥 less intuitive. Maintain triumf=凯: the existing victory/celebration meaning and user visual association with the shape outweigh simplification; the mountain association is a mnemonic, not an etymology claim.",
+  "invariants": [
+    "legacy frozen",
+    "learning annotations unchanged",
+    "all rule/decomposition keys unchanged",
+    "user JSON handling unchanged",
+    "occurrence-sense helper and data unchanged",
+    "triumf kept"
+  ]
+}

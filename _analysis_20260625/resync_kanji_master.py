@@ -211,6 +211,309 @@ else:
     wk_new[_promil_stem] = _promil_pairs
     print(f"5E reviewed word_kanji fallback: {_promil_stem} -> {_promil_pairs}")
 
+# The approved assignment revision is independent of the historical snapshot.
+# Keep other roots and all decomposition keys exactly as supplied by authority.
+from reviewed_las_assignment import migrate_root_map, migrate_word_pairs
+authority = migrate_root_map(authority)
+wk_new = migrate_word_pairs(wk_new)
+from reviewed_fruit_priority_assignment import (
+    migrate_root_map as migrate_fruit_priority_roots,
+    migrate_word_pairs as migrate_fruit_priority_words,
+)
+authority = migrate_fruit_priority_roots(authority)
+wk_new = migrate_fruit_priority_words(wk_new)
+from reviewed_at_sync import (
+    migrate_root_map as migrate_reviewed_local_roots,
+    migrate_word_pairs as migrate_reviewed_local_words,
+)
+authority = migrate_reviewed_local_roots(authority)
+wk_new = migrate_reviewed_local_words(wk_new)
+from reviewed_mirror_identifiers import (
+    migrate_root_map as migrate_reviewed_mirror_roots,
+    migrate_word_pairs as migrate_reviewed_mirror_words,
+)
+authority = migrate_reviewed_mirror_roots(authority)
+wk_new = migrate_reviewed_mirror_words(wk_new)
+from reviewed_stafilokok_assignment import (
+    migrate_root_map as migrate_stafilokok_roots,
+    migrate_word_pairs as migrate_stafilokok_words,
+)
+authority = migrate_stafilokok_roots(authority)
+wk_new = migrate_stafilokok_words(wk_new)
+from reviewed_four_shared_assignments import (
+    migrate_root_map as migrate_four_shared_roots,
+    migrate_word_pairs as migrate_four_shared_words,
+)
+authority = migrate_four_shared_roots(authority)
+wk_new = migrate_four_shared_words(wk_new)
+from reviewed_uve_assignments import (
+    migrate_root_map as migrate_uve_roots,
+    migrate_word_pairs as migrate_uve_words,
+)
+authority = migrate_uve_roots(authority)
+wk_new = migrate_uve_words(wk_new)
+from reviewed_observatori_assignment import (
+    migrate_root_map as migrate_observatori_roots,
+    migrate_word_pairs as migrate_observatori_words,
+)
+authority = migrate_observatori_roots(authority)
+wk_new = migrate_observatori_words(wk_new)
+from reviewed_three_short_assignments import (
+    migrate_root_map as migrate_three_short_roots,
+    migrate_word_pairs as migrate_three_short_words,
+)
+authority = migrate_three_short_roots(authority)
+wk_new = migrate_three_short_words(wk_new)
+from reviewed_protez_ranc_assignments import (
+    migrate_root_map as migrate_protez_ranc_roots,
+    migrate_word_pairs as migrate_protez_ranc_words,
+)
+authority = migrate_protez_ranc_roots(authority)
+wk_new = migrate_protez_ranc_words(wk_new)
+from reviewed_four_root_assignments import (
+    migrate_root_map as migrate_four_root_roots,
+    migrate_word_pairs as migrate_four_root_words,
+)
+authority = migrate_four_root_roots(authority)
+wk_new = migrate_four_root_words(wk_new)
+from reviewed_sutur_fraj_assignments import (
+    migrate_root_map as migrate_sutur_fraj_roots,
+    migrate_word_pairs as migrate_sutur_fraj_words,
+)
+authority = migrate_sutur_fraj_roots(authority)
+wk_new = migrate_sutur_fraj_words(wk_new)
+from reviewed_nostalgi_onk_fortres_assignments import (
+    migrate_root_map as migrate_nof_roots,
+    migrate_word_pairs as migrate_nof_words,
+)
+authority = migrate_nof_roots(authority)
+wk_new = migrate_nof_words(wk_new)
+from reviewed_satir_assignment import (
+    migrate_root_map as migrate_satir_roots,
+    migrate_word_pairs as migrate_satir_words,
+)
+authority = migrate_satir_roots(authority)
+wk_new = migrate_satir_words(wk_new)
+from reviewed_sperm_distinction import migrate_root_map as migrate_sperm_roots, migrate_word_pairs as migrate_sperm_words
+authority = migrate_sperm_roots(authority)
+wk_new = migrate_sperm_words(wk_new)
+from reviewed_dot_greft import migrate_root_map as migrate_dot_greft_roots, migrate_word_pairs as migrate_dot_greft_words
+authority = migrate_dot_greft_roots(authority)
+wk_new = migrate_dot_greft_words(wk_new)
+from reviewed_six_assignments import migrate_root_map as migrate_six_roots, migrate_word_pairs as migrate_six_words
+authority = migrate_six_roots(authority)
+wk_new = migrate_six_words(wk_new)
+from reviewed_mikrob_diafragm import migrate_root_map as migrate_mikrob_diafragm_roots, migrate_word_pairs as migrate_mikrob_diafragm_words
+authority = migrate_mikrob_diafragm_roots(authority)
+wk_new = migrate_mikrob_diafragm_words(wk_new)
+from reviewed_tril_sfinks_alcion import migrate_root_map as migrate_tril_sfinks_alcion_roots, migrate_word_pairs as migrate_tril_sfinks_alcion_words
+authority = migrate_tril_sfinks_alcion_roots(authority)
+wk_new = migrate_tril_sfinks_alcion_words(wk_new)
+from reviewed_anksi import migrate_root_map as migrate_anksi_roots, migrate_word_pairs as migrate_anksi_words
+authority = migrate_anksi_roots(authority)
+wk_new = migrate_anksi_words(wk_new)
+from reviewed_shtip_pensi_sankci import migrate_root_map as migrate_shtip_pensi_sankci_roots, migrate_word_pairs as migrate_shtip_pensi_sankci_words
+authority = migrate_shtip_pensi_sankci_roots(authority)
+wk_new = migrate_shtip_pensi_sankci_words(wk_new)
+from reviewed_four_assignments import migrate_root_map as migrate_four_assignments_roots, migrate_word_pairs as migrate_four_assignments_words
+authority = migrate_four_assignments_roots(authority)
+wk_new = migrate_four_assignments_words(wk_new)
+from reviewed_armatur_reeds import migrate_root_map as migrate_armatur_reeds_roots, migrate_word_pairs as migrate_armatur_reeds_words
+authority = migrate_armatur_reeds_roots(authority)
+wk_new = migrate_armatur_reeds_words(wk_new)
+from reviewed_letargi import migrate_root_map as migrate_letargi_roots, migrate_word_pairs as migrate_letargi_words
+authority = migrate_letargi_roots(authority)
+wk_new = migrate_letargi_words(wk_new)
+from reviewed_madz_tribord import migrate_root_map as migrate_madz_tribord_roots, migrate_word_pairs as migrate_madz_tribord_words
+authority = migrate_madz_tribord_roots(authority)
+wk_new = migrate_madz_tribord_words(wk_new)
+from reviewed_shmalc_sfeg import migrate_root_map as migrate_shmalc_sfeg_roots, migrate_word_pairs as migrate_shmalc_sfeg_words
+authority = migrate_shmalc_sfeg_roots(authority)
+wk_new = migrate_shmalc_sfeg_words(wk_new)
+from reviewed_klarion import migrate_root_map as migrate_klarion_roots, migrate_word_pairs as migrate_klarion_words
+authority = migrate_klarion_roots(authority)
+wk_new = migrate_klarion_words(wk_new)
+from reviewed_sozi_fobi import migrate_root_map as migrate_sozi_fobi_roots, migrate_word_pairs as migrate_sozi_fobi_words
+authority = migrate_sozi_fobi_roots(authority)
+wk_new = migrate_sozi_fobi_words(wk_new)
+from reviewed_stal import migrate_root_map as migrate_stal_roots, migrate_word_pairs as migrate_stal_words
+authority = migrate_stal_roots(authority)
+wk_new = migrate_stal_words(wk_new)
+from reviewed_fuz_20261029 import migrate_root_map as migrate_fuz_roots, migrate_word_pairs as migrate_fuz_words
+authority = migrate_fuz_roots(authority)
+wk_new = migrate_fuz_words(wk_new)
+from reviewed_ligatur_20261031 import migrate_root_map as migrate_ligatur_roots, migrate_word_pairs as migrate_ligatur_words
+authority = migrate_ligatur_roots(authority)
+wk_new = migrate_ligatur_words(wk_new)
+from reviewed_adopted_20261101 import migrate_root_map as migrate_adopted_roots, migrate_word_pairs as migrate_adopted_words
+authority = migrate_adopted_roots(authority)
+wk_new = migrate_adopted_words(wk_new)
+from reviewed_eufori_sofism_20261102 import migrate_root_map as migrate_eufori_sofism_roots, migrate_word_pairs as migrate_eufori_sofism_words
+authority = migrate_eufori_sofism_roots(authority)
+wk_new = migrate_eufori_sofism_words(wk_new)
+from reviewed_hibisk_20261102 import migrate_root_map as migrate_hibisk_roots, migrate_word_pairs as migrate_hibisk_words
+authority = migrate_hibisk_roots(authority)
+wk_new = migrate_hibisk_words(wk_new)
+from reviewed_four_assignments_20261106 import migrate_root_map as migrate_four_20261106_roots, migrate_word_pairs as migrate_four_20261106_words
+authority = migrate_four_20261106_roots(authority)
+wk_new = migrate_four_20261106_words(wk_new)
+from reviewed_three_assignments_20261107 import migrate_root_map as migrate_three_20261107_roots, migrate_word_pairs as migrate_three_20261107_words
+authority = migrate_three_20261107_roots(authority)
+wk_new = migrate_three_20261107_words(wk_new)
+from reviewed_five_assignments_20261107 import migrate_root_map as migrate_five_20261107_roots, migrate_word_pairs as migrate_five_20261107_words
+authority = migrate_five_20261107_roots(authority)
+wk_new = migrate_five_20261107_words(wk_new)
+from reviewed_three_shared_assignments_20261107 import migrate_root_map as migrate_three_shared_20261107_roots, migrate_word_pairs as migrate_three_shared_20261107_words
+authority = migrate_three_shared_20261107_roots(authority)
+wk_new = migrate_three_shared_20261107_words(wk_new)
+from reviewed_infest_20261107 import migrate_root_map as migrate_infest_20261107_roots, migrate_word_pairs as migrate_infest_20261107_words
+authority = migrate_infest_20261107_roots(authority)
+wk_new = migrate_infest_20261107_words(wk_new)
+from reviewed_frog_20261107 import migrate_root_map as migrate_frog_20261107_roots, migrate_word_pairs as migrate_frog_20261107_words
+authority = migrate_frog_20261107_roots(authority)
+wk_new = migrate_frog_20261107_words(wk_new)
+from reviewed_mitoz_20261108 import migrate_root_map as migrate_mitoz_20261108_roots, migrate_word_pairs as migrate_mitoz_20261108_words
+authority = migrate_mitoz_20261108_roots(authority)
+wk_new = migrate_mitoz_20261108_words(wk_new)
+from reviewed_spekulativ_20261108 import migrate_root_map as migrate_spekulativ_20261108_roots, migrate_word_pairs as migrate_spekulativ_20261108_words
+authority = migrate_spekulativ_20261108_roots(authority)
+wk_new = migrate_spekulativ_20261108_words(wk_new)
+from reviewed_invit_20261111 import migrate_root_map as migrate_invit_20261111_roots, migrate_word_pairs as migrate_invit_20261111_words
+authority = migrate_invit_20261111_roots(authority)
+wk_new = migrate_invit_20261111_words(wk_new)
+from reviewed_vermicel_pivot_20261112 import migrate_root_map as migrate_vermicel_pivot_20261112_roots, migrate_word_pairs as migrate_vermicel_pivot_20261112_words
+authority = migrate_vermicel_pivot_20261112_roots(authority)
+wk_new = migrate_vermicel_pivot_20261112_words(wk_new)
+from reviewed_admir_20261113 import migrate_root_map as migrate_admir_20261113_roots, migrate_word_pairs as migrate_admir_20261113_words
+authority = migrate_admir_20261113_roots(authority)
+wk_new = migrate_admir_20261113_words(wk_new)
+from reviewed_inteligent_20261113 import migrate_root_map as migrate_inteligent_20261113_roots, migrate_word_pairs as migrate_inteligent_20261113_words
+authority = migrate_inteligent_20261113_roots(authority)
+wk_new = migrate_inteligent_20261113_words(wk_new)
+from reviewed_inund_20261113 import migrate_root_map as migrate_inund_20261113_roots, migrate_word_pairs as migrate_inund_20261113_words
+authority = migrate_inund_20261113_roots(authority)
+wk_new = migrate_inund_20261113_words(wk_new)
+from reviewed_masag_pauz_20261114 import migrate_root_map as migrate_masag_pauz_20261114_roots, migrate_word_pairs as migrate_masag_pauz_20261114_words
+authority = migrate_masag_pauz_20261114_roots(authority)
+wk_new = migrate_masag_pauz_20261114_words(wk_new)
+from reviewed_gajn_sor_20261114 import migrate_root_map as migrate_gajn_sor_20261114_roots, migrate_word_pairs as migrate_gajn_sor_20261114_words
+authority = migrate_gajn_sor_20261114_roots(authority)
+wk_new = migrate_gajn_sor_20261114_words(wk_new)
+from reviewed_sakristi_sambuk_svarm_20261114 import migrate_root_map as migrate_sakristi_sambuk_svarm_20261114_roots, migrate_word_pairs as migrate_sakristi_sambuk_svarm_20261114_words
+authority = migrate_sakristi_sambuk_svarm_20261114_roots(authority)
+wk_new = migrate_sakristi_sambuk_svarm_20261114_words(wk_new)
+from reviewed_beton_20261114 import migrate_root_map as migrate_beton_20261114_roots, migrate_word_pairs as migrate_beton_20261114_words
+authority = migrate_beton_20261114_roots(authority)
+wk_new = migrate_beton_20261114_words(wk_new)
+from reviewed_ego_20261115 import migrate_root_map as migrate_ego_20261115_roots, migrate_word_pairs as migrate_ego_20261115_words
+authority = migrate_ego_20261115_roots(authority)
+wk_new = migrate_ego_20261115_words(wk_new)
+from reviewed_rekrut_20261115 import migrate_root_map as migrate_rekrut_20261115_roots, migrate_word_pairs as migrate_rekrut_20261115_words
+authority = migrate_rekrut_20261115_roots(authority)
+wk_new = migrate_rekrut_20261115_words(wk_new)
+from reviewed_grenat_20261115 import migrate_root_map as migrate_grenat_20261115_roots, migrate_word_pairs as migrate_grenat_20261115_words
+authority = migrate_grenat_20261115_roots(authority)
+wk_new = migrate_grenat_20261115_words(wk_new)
+from reviewed_saum_ampol_20261115 import migrate_root_map as migrate_saum_ampol_20261115_roots, migrate_word_pairs as migrate_saum_ampol_20261115_words
+authority = migrate_saum_ampol_20261115_roots(authority)
+wk_new = migrate_saum_ampol_20261115_words(wk_new)
+from reviewed_kvorum_20261115 import migrate_root_map as migrate_kvorum_20261115_roots, migrate_word_pairs as migrate_kvorum_20261115_words
+authority = migrate_kvorum_20261115_roots(authority)
+wk_new = migrate_kvorum_20261115_words(wk_new)
+from reviewed_desegn_piktur_20261116 import migrate_root_map as migrate_desegn_piktur_20261116_roots, migrate_word_pairs as migrate_desegn_piktur_20261116_words
+authority = migrate_desegn_piktur_20261116_roots(authority)
+wk_new = migrate_desegn_piktur_20261116_words(wk_new)
+from reviewed_flan_20261118 import migrate_root_map as migrate_flan_20261118_roots, migrate_word_pairs as migrate_flan_20261118_words
+authority = migrate_flan_20261118_roots(authority)
+wk_new = migrate_flan_20261118_words(wk_new)
+from reviewed_aline_ekvator_20261118 import migrate_root_map as migrate_aline_ekvator_20261118_roots, migrate_word_pairs as migrate_aline_ekvator_20261118_words
+authority = migrate_aline_ekvator_20261118_roots(authority)
+wk_new = migrate_aline_ekvator_20261118_words(wk_new)
+from reviewed_halofit_deodar_20261120 import migrate_root_map as migrate_halofit_deodar_20261120_roots, migrate_word_pairs as migrate_halofit_deodar_20261120_words
+authority = migrate_halofit_deodar_20261120_roots(authority)
+wk_new = migrate_halofit_deodar_20261120_words(wk_new)
+from reviewed_duk_20261120 import migrate_root_map as migrate_duk_20261120_roots, migrate_word_pairs as migrate_duk_20261120_words
+authority = migrate_duk_20261120_roots(authority)
+wk_new = migrate_duk_20261120_words(wk_new)
+from reviewed_hektar_dig_20261120 import migrate_root_map as migrate_hektar_dig_20261120_roots, migrate_word_pairs as migrate_hektar_dig_20261120_words
+authority = migrate_hektar_dig_20261120_roots(authority)
+wk_new = migrate_hektar_dig_20261120_words(wk_new)
+from reviewed_korsak_hematit_20261121 import migrate_root_map as migrate_korsak_hematit_20261121_roots, migrate_word_pairs as migrate_korsak_hematit_20261121_words
+authority = migrate_korsak_hematit_20261121_roots(authority)
+wk_new = migrate_korsak_hematit_20261121_words(wk_new)
+from reviewed_unci_fenikopter_20261123 import migrate_root_map as migrate_unci_fenikopter_20261123_roots, migrate_word_pairs as migrate_unci_fenikopter_20261123_words
+authority = migrate_unci_fenikopter_20261123_roots(authority)
+wk_new = migrate_unci_fenikopter_20261123_words(wk_new)
+from reviewed_polen_otari_pakiderm_20261123 import migrate_root_map as migrate_polen_otari_pakiderm_20261123_roots, migrate_word_pairs as migrate_polen_otari_pakiderm_20261123_words
+authority = migrate_polen_otari_pakiderm_20261123_roots(authority)
+wk_new = migrate_polen_otari_pakiderm_20261123_words(wk_new)
+from reviewed_singleton_identifiers_20261123 import migrate_root_map as migrate_singleton_identifiers_20261123_roots, migrate_word_pairs as migrate_singleton_identifiers_20261123_words
+authority = migrate_singleton_identifiers_20261123_roots(authority)
+wk_new = migrate_singleton_identifiers_20261123_words(wk_new)
+from reviewed_five_root_displays_20261123 import migrate_root_map as migrate_five_root_displays_20261123_roots, migrate_word_pairs as migrate_five_root_displays_20261123_words
+authority = migrate_five_root_displays_20261123_roots(authority)
+wk_new = migrate_five_root_displays_20261123_words(wk_new)
+from reviewed_university_reindeer_20261123 import migrate_root_map as migrate_university_reindeer_20261123_roots, migrate_word_pairs as migrate_university_reindeer_20261123_words
+authority = migrate_university_reindeer_20261123_roots(authority)
+wk_new = migrate_university_reindeer_20261123_words(wk_new)
+from reviewed_apotek_20261124 import migrate_root_map as migrate_apotek_20261124_roots, migrate_word_pairs as migrate_apotek_20261124_words
+authority = migrate_apotek_20261124_roots(authority)
+wk_new = migrate_apotek_20261124_words(wk_new)
+from reviewed_banjan_farmaci_20261124 import migrate_root_map as migrate_banjan_farmaci_20261124_roots, migrate_word_pairs as migrate_banjan_farmaci_20261124_words
+authority = migrate_banjan_farmaci_20261124_roots(authority)
+wk_new = migrate_banjan_farmaci_20261124_words(wk_new)
+from reviewed_kari_karton_20261124 import migrate_root_map as migrate_kari_karton_20261124_roots, migrate_word_pairs as migrate_kari_karton_20261124_words
+authority = migrate_kari_karton_20261124_roots(authority)
+wk_new = migrate_kari_karton_20261124_words(wk_new)
+from reviewed_antarkt_20261125 import migrate_root_map as migrate_antarkt_20261125_roots, migrate_word_pairs as migrate_antarkt_20261125_words
+authority = migrate_antarkt_20261125_roots(authority)
+wk_new = migrate_antarkt_20261125_words(wk_new)
+from reviewed_strob_miceli_bradip_20261125 import migrate_root_map as migrate_strob_miceli_bradip_20261125_roots, migrate_word_pairs as migrate_strob_miceli_bradip_20261125_words
+authority = migrate_strob_miceli_bradip_20261125_roots(authority)
+wk_new = migrate_strob_miceli_bradip_20261125_words(wk_new)
+from reviewed_robur_futbal_20261127 import migrate_root_map as migrate_robur_futbal_20261127_roots, migrate_word_pairs as migrate_robur_futbal_20261127_words
+authority = migrate_robur_futbal_20261127_roots(authority)
+wk_new = migrate_robur_futbal_20261127_words(wk_new)
+from reviewed_dafodil_kontralt_20261128 import migrate_root_map as migrate_dafodil_kontralt_20261128_roots, migrate_word_pairs as migrate_dafodil_kontralt_20261128_words
+authority = migrate_dafodil_kontralt_20261128_roots(authority)
+wk_new = migrate_dafodil_kontralt_20261128_words(wk_new)
+from reviewed_aplaud_satelit_licen_20261128 import migrate_root_map as migrate_aplaud_satelit_licen_20261128_roots, migrate_word_pairs as migrate_aplaud_satelit_licen_20261128_words
+authority = migrate_aplaud_satelit_licen_20261128_roots(authority)
+wk_new = migrate_aplaud_satelit_licen_20261128_words(wk_new)
+from reviewed_bibliotek_20261128 import migrate_root_map as migrate_bibliotek_20261128_roots, migrate_word_pairs as migrate_bibliotek_20261128_words
+authority = migrate_bibliotek_20261128_roots(authority)
+wk_new = migrate_bibliotek_20261128_words(wk_new)
+from reviewed_kastane_four_20261128 import migrate_root_map as migrate_kastane_four_20261128_roots, migrate_word_pairs as migrate_kastane_four_20261128_words
+from reviewed_malus_four_20261128 import migrate_root_map as migrate_malus_four_20261128_roots, migrate_word_pairs as migrate_malus_four_20261128_words
+from reviewed_gosipi_legend_20261128 import migrate_root_map as migrate_gosipi_legend_20261128_roots, migrate_word_pairs as migrate_gosipi_legend_20261128_words
+from reviewed_tazet_six_20261128 import migrate_root_map as migrate_tazet_six_20261128_roots, migrate_word_pairs as migrate_tazet_six_20261128_words
+from reviewed_karcin_four_20261129 import migrate_root_map as migrate_karcin_four_20261129_roots, migrate_word_pairs as migrate_karcin_four_20261129_words
+from reviewed_teleskop_eleven_20261129 import migrate_root_map as migrate_teleskop_eleven_20261129_roots, migrate_word_pairs as migrate_teleskop_eleven_20261129_words
+from reviewed_centimetr_three_20261129 import migrate_root_map as migrate_centimetr_three_20261129_roots, migrate_word_pairs as migrate_centimetr_three_20261129_words
+from reviewed_rose_pine_eight_20261129 import migrate_root_map as migrate_rose_pine_eight_20261129_roots, migrate_word_pairs as migrate_rose_pine_eight_20261129_words
+from reviewed_instinkt_moth_eleven_20261129 import migrate_root_map as migrate_instinkt_moth_eleven_20261129_roots, migrate_word_pairs as migrate_instinkt_moth_eleven_20261129_words
+from reviewed_mushrooms_20261201 import migrate_root_map as migrate_mushrooms_20261201_roots, migrate_word_pairs as migrate_mushrooms_20261201_words
+authority = migrate_kastane_four_20261128_roots(authority)
+authority = migrate_malus_four_20261128_roots(authority)
+authority = migrate_gosipi_legend_20261128_roots(authority)
+authority = migrate_tazet_six_20261128_roots(authority)
+authority = migrate_karcin_four_20261129_roots(authority)
+authority = migrate_teleskop_eleven_20261129_roots(authority)
+authority = migrate_centimetr_three_20261129_roots(authority)
+authority = migrate_rose_pine_eight_20261129_roots(authority)
+authority = migrate_instinkt_moth_eleven_20261129_roots(authority)
+authority = migrate_mushrooms_20261201_roots(authority)
+wk_new = migrate_kastane_four_20261128_words(wk_new)
+wk_new = migrate_malus_four_20261128_words(wk_new)
+wk_new = migrate_gosipi_legend_20261128_words(wk_new)
+wk_new = migrate_tazet_six_20261128_words(wk_new)
+wk_new = migrate_karcin_four_20261129_words(wk_new)
+wk_new = migrate_teleskop_eleven_20261129_words(wk_new)
+wk_new = migrate_centimetr_three_20261129_words(wk_new)
+wk_new = migrate_rose_pine_eight_20261129_words(wk_new)
+wk_new = migrate_instinkt_moth_eleven_20261129_words(wk_new)
+wk_new = migrate_mushrooms_20261201_words(wk_new)
+
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv
     hdr = None

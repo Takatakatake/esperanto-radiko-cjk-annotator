@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-16",
+  "assignments": {
+    "desegn": {
+      "before": "绘",
+      "after": "描ᴰ"
+    },
+    "piktur": {
+      "before": "描ᴾᴷ",
+      "after": "绘"
+    }
+  },
+  "preserved": {
+    "pentr": "描",
+    "ukij": "浮世绘",
+    "kvorum": "够数",
+    "sufiĉ": "够",
+    "ŝaŭm": "泡",
+    "ampol": "泡ᴬ",
+    "grenat": "榴石",
+    "rekrut": "新兵",
+    "ego": "我ᴱ",
+    "egoist": "我ᴱ家",
+    "klorofil": "叶绿",
+    "ven": "来"
+  },
+  "reason": "Explicit user adoption: retain pentr=描, share 描 with desegn=描ᴰ, and assign 绘 to piktur. Preserve root labels, original segmentation and all learning glosses. Current unmarked 绘 restores piktur; fixed legacy retains desegn and old 描ᴾᴷ inverse compatibility is maintained separately.",
+  "invariants": [
+    "fixed legacy frozen",
+    "annotations unchanged",
+    "all rule keys, order and placeholders unchanged",
+    "runtime modules and custom JSON unchanged",
+    "two-letter boundary 12 rounds, ego exact helper, ven and svarmaj fixes preserved"
+  ]
+}

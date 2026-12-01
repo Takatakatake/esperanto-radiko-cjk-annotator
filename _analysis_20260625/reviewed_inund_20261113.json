@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-13",
+  "assignments": {
+    "inund": {
+      "before": "淹",
+      "after": "洪"
+    },
+    "diluv": {
+      "before": "洪",
+      "after": "洪ᴰ"
+    }
+  },
+  "preserved": {
+    "inteligent": "智ᴵᴳ",
+    "saĝ": "智",
+    "sprit": "智ˢᴾ",
+    "intelekt": "智ᴵ",
+    "teozof": "神智",
+    "admir": "赏",
+    "aprez": "赏ᴬᴾ",
+    "arorut": "葛",
+    "pivot": "轴ᴾ",
+    "piruet": "旋ᴾ"
+  },
+  "reason": "Explicit user adoption of inund=洪 and linked diluv=洪ᴰ after explanation of bare 洪 owner change. Share flood-water character 洪 with diluv, remove dedicated 淹, reduce inund base-character strokes from 11 to 9. This is a reuse choice rather than declaring 淹 mistranslated. Existing identifier algorithm unchanged; fixed legacy remains unchanged.",
+  "invariants": [
+    "legacy frozen",
+    "learning annotations unchanged",
+    "all rule/decomposition keys unchanged",
+    "user JSON handling unchanged",
+    "occurrence-sense helper and data unchanged"
+  ]
+}

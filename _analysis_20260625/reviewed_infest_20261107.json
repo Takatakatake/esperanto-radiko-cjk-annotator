@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-07",
+  "assignments": {
+    "infest": {
+      "before": "患",
+      "after": "侵ᴵᶠ"
+    }
+  },
+  "preserved": {
+    "invad": "侵",
+    "lind": "娇",
+    "tard": "迟",
+    "rikan": "讥",
+    "sponsor": "援",
+    "kompuls": "迫ᴷ",
+    "langvor": "疲ᴸᴺ",
+    "setl": "住ˢ"
+  },
+  "rationale": {
+    "infest": "English infest and PIV svarme invadi describe harmful animals or parasites entering/overrunning a place or host. Share 侵 with invad; 11 to 9 strokes, one exclusive character removed. Preserve infestation nuances in learning annotations."
+  },
+  "invariants": [
+    "fixed legacy unchanged",
+    "all original annotations unchanged",
+    "all rule keys and segmentation unchanged",
+    "only infest root-labelled displays change",
+    "existing invad owner and all outside identifiers unchanged",
+    "lind and tard retained by explicit user decision"
+  ]
+}

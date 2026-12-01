@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-07",
+  "assignments": {
+    "arbitr": {
+      "before": "擅",
+      "after": "任ᴬᴿ"
+    },
+    "eklektik": {
+      "before": "折衷",
+      "after": "折中"
+    },
+    "kalejdoskop": {
+      "before": "万花筒",
+      "after": "万花镜"
+    }
+  },
+  "preserved": {
+    "ajn": "任",
+    "kapric": "任ᴷ",
+    "investitur": "任ᴵ",
+    "akredit": "信任",
+    "fald": "折",
+    "mez": "中",
+    "spegul": "镜",
+    "slum": "贫区",
+    "mastik": "胶ᴹ",
+    "ekspektor": "咳出",
+    "kokle": "耳螺"
+  },
+  "rationale": {
+    "arbitr": "Use 任 for will-dependent arbitrary choice and share with kapric; preserve ajn bare ownership. Remove dedicated 擅; 16 to 6 strokes. Original annotations remain unchanged.",
+    "eklektik": "折中 is an established alternate spelling of 折衷; retain selection and synthesis meaning, reuse 中 and remove dedicated 衷; 17 to 11 strokes.",
+    "kalejdoskop": "Use the familiar Japanese 万華鏡 image with existing 万, 花 and 镜. User accepts 22 to 26 strokes and removes dedicated 筒. Preserve the optical kaleidoscope meaning."
+  },
+  "invariants": [
+    "fixed legacy unchanged",
+    "all original annotations unchanged",
+    "all rule keys and segmentation unchanged",
+    "only three exact root-labelled kanji displays change",
+    "no existing bare owner or outside identifier changes"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "baseline": "5d887bac74e247e72e5a7636bcb2fc92085a5ea0",
+  "new_assignments": {
+    "strut": {"before": "鸵鸟", "after": "鸵"},
+    "sinergi": {"before": "协同作用", "after": "协同"},
+    "oliv": {"before": "橄榄", "after": "榄"}
+  },
+  "stale_existing_roots": {
+    "limak": {"before": "蜗牛", "after": "螺ᴸ"},
+    "orkidit": {"before": "兰炎", "after": "丸炎"},
+    "orkidektomi": {"before": "兰除", "after": "丸除"},
+    "orkidoterapi": {"before": "兰疗", "after": "丸疗"},
+    "testikit": {"before": "丸炎", "after": "丸炎ᵀ"},
+    "paniklit": {"before": "圆锥炎", "after": "脂炎"},
+    "kuriterapi": {"before": "廷疗", "after": "kuri疗"},
+    "litografi": {"before": "石志", "after": "石ᴸᵀ志ᴳ"},
+    "fotolitografi": {"before": "拍石志", "after": "拍石ᴸᵀ志ᴳ"},
+    "kromolitografi": {"before": "色石志", "after": "色ᴷᴹ石ᴸᵀ志ᴳ"}
+  },
+  "policy": "Patch exact source-root labels and existing CSV/root-pair cells only. Preserve keys, ordering, source spelling, placeholders, fine-grained analyses, annotation text and every unlisted root. No new local roots.",
+  "evidence": [
+    "canonical _identifier_sidecar.tsv at baseline: the ten stale roots already have the after values",
+    "漢字化方針_v2_作業ログ§14_20260727.md: limak, medical orkid/testikit/paniklit, kuriterapi decisions",
+    "漢字化方針_v2_20260613.md: mirror/component identifiers and kuri Latin preservation",
+    "2026-10-17 user-approved strut=鸵, sinergi=协同, oliv=榄; oval/elips unchanged"
+  ]
+}

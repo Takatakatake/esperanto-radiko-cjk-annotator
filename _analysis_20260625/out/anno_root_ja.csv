@@ -401,7 +401,7 @@ akcidenc,偶有性
 akcident,事故
 akcipitr,タカ
 akciz,消費税
-ake,アカイア人
+ake,ナマケモノ
 akebi,アケビ
 aken,痩果
 akeron,アケロン
@@ -3424,7 +3424,7 @@ dorote,ドロテア
 dors,背
 dortmund,ドルトムント
 dosier,一件書類
-dot,持参金
+dot,持参金・婚姻財産／（転義）資質などを与える
 dover,ドーバー
 dovr,ドヴレ山地
 doz,用量
@@ -4817,7 +4817,7 @@ fortalez,フォルタレザ
 fortepian,グランドピアノ
 fortik,堅固な
 fortran,フォートラン
-fortres,要塞
+fortres,大規模で堅固な要塞
 fortun,幸運
 fortunat,フォルトゥナトゥス
 fortunel,キンカン属
@@ -4851,7 +4851,7 @@ fragari,オランダイチゴ属
 fragil,脆性
 fragment,断片
 fragmit,ヨシ
-fraj,産卵する
+fraj,魚・カエルなどの卵の集まり
 frajt,運賃
 frak,燕尾服
 frakas,音をたてて打ち砕く
@@ -5540,7 +5540,7 @@ graŭbind,グラウビュンデン
 graŭl,唸る
 graŭvak,硬砂岩
 greb,カイツブリ
-greft,移植
+greft,接ぎ木／組織・器官の移植
 greg,群れ
 gregarin,グレガリナ類
 gregori,グレゴリオ
@@ -7393,7 +7393,7 @@ karbunkol,赤宝石
 karbur,浸炭
 karburator,気化器
 karcer,独房
-karcin,イソガニ属
+karcin,ミドリガニの仲間
 karcinom,癌腫
 kard,すく
 kardamin,タネツケバナ
@@ -11137,7 +11137,7 @@ normand,ノルマン
 norn,ノルン
 norveg,ノルウェー
 noskapin,ノスカピン
-nostalgi,郷愁
+nostalgi,郷愁・懐かしさや憧れに伴う悲しさ
 nostok,ネンジュモ属
 not,覚え書
 notaci,表記法
@@ -11469,7 +11469,7 @@ oniks,シマメノウ
 onim,名称
 onisk,ワラジムシ
 onj,おばちゃん
-onk,腫瘍
+onk,腫瘍（特に悪性）
 onkl,おじ
 onkocerk,オンコセルカ
 onobrik,イガマメ
@@ -13200,7 +13200,7 @@ pulĉinel,プルチネッラ
 pum,どすん
 pum!,どすん!
 pumik,軽石
-pumili,ハイマツ
+pumili,ムゴマツ
 pump,ポンプ
 pumpernikl,プンパニッケル
 pun,罰する
@@ -14832,10 +14832,10 @@ spele,洞穴
 spelt,スペルト小麦
 spergul,オオツメクサ属
 spergulari,ウシオツメクサ属
-sperm,精子
+sperm,精液
 spermacet,鯨蝋
-spermat,精子
-spermati,精子
+spermat,精子／種子（複合語要素）
+spermati,植物の不動性生殖細胞
 spermatid,精子細胞
 spermatofit,種子植物
 spermatogoni,精原細胞
@@ -17583,3 +17583,5 @@ zurik,チューリッヒ
 α-radi,α-光線
 β-radi,β-光線
 γ-radi,γ-光線
+spermatocit,精母細胞
+spermatogenez,精子形成

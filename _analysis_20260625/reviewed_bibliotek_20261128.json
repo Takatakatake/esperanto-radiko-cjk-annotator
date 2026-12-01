@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "assignments": {
+    "bibliotek": {
+      "before": "库ᴮ",
+      "after": "书库"
+    }
+  },
+  "reason": "Share 书 with libr and 库 with kas. Both the books and the place or collection that holds them are recognisable in 书库. Retain the existing multilingual glosses for the wider sense of a library."
+}

@@ -62,6 +62,7 @@ class WordAnnoBoundaryTransitionTests(unittest.TestCase):
     # Phase 619 の封印されたポリシーは変えず、同じ注釈名前空間に1件だけ重ねた分を
     # ここで明示的に数える(黙って +1 して通さない)。
     R88_ADDED_KEYS = {"@phase619-ruby:mukoz"}
+    SPERM_DISTINCTION_ADDED_KEYS = {"spermat"}
 
     def test_active_manifest_is_candidate_plus_phase619_sidecar(self):
         active = json.loads(
@@ -73,8 +74,8 @@ class WordAnnoBoundaryTransitionTests(unittest.TestCase):
             | set(phase619_policy.split_context_annotations())
         )
         self.assertEqual(len(added_keys), 7)
-        total_added = added_keys | self.R88_ADDED_KEYS
-        self.assertEqual(len(total_added), 8)
+        total_added = added_keys | self.R88_ADDED_KEYS | self.SPERM_DISTINCTION_ADDED_KEYS
+        self.assertEqual(len(total_added), 9)
         self.assertEqual(
             active["authority_keys"],
             candidate["authority_keys"] + len(total_added),
@@ -89,8 +90,19 @@ class WordAnnoBoundaryTransitionTests(unittest.TestCase):
         )
         self.assertEqual(
             active["authority_sha256"],
-            "386FD7889E2074271D619D526F510F5FB9712964E51410145F30D7AA5F2B83A3",
+            "18DE4851B56ED13660171F69507796EF01437C836F14D396365FB7ED9113F312",
         )
+
+    def test_sperm_addition_keeps_every_existing_boundary(self):
+        maps = {
+            language: json.loads((HERE / "out" / f"word_anno_{language}.json").read_text(encoding="utf-8"))
+            for language in boundary.LANGUAGES
+        }
+        for mapping in maps.values():
+            self.assertEqual(boundary.word_anno_boundary_signature("spermat", mapping.pop("spermat")), ("spermat",))
+        previous = boundary.build(maps)
+        self.assertEqual(previous["authority_sha256"], "386FD7889E2074271D619D526F510F5FB9712964E51410145F30D7AA5F2B83A3")
+        self.assertEqual(previous["expected_key_counts"], {"ja": 49317, "zh": 49356, "ko": 49356})
 
     def test_only_six_authority_keys_retire(self):
         parent = self.ledger["parent"]

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "assignments": {
+    "aplaŭd": {
+      "before": "鼓ᴬ",
+      "after": "拍手"
+    },
+    "satelit": {
+      "before": "星ˢᵀ",
+      "after": "卫星"
+    },
+    "licen": {
+      "before": "虫ᴸᶜ",
+      "after": "蝶ᴸᶜ"
+    }
+  },
+  "reason": "Represent applause and satellites with their established Chinese and Japanese terms, and use the butterfly character for Lycaena and related butterflies while preserving lepidopter=蝶ᴸ and kand=糖ᴷᴰ."
+}

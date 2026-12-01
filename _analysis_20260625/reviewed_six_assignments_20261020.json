@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "revision": "six-reviewed-assignments-20261020",
+  "assignments": {
+    "bedaŭr": {"before": "憾", "after": "惜ᴮ"},
+    "raŭk": {"before": "沙哑", "after": "哑ᴿ"},
+    "buf": {"before": "蛤蟆", "after": "蟆"},
+    "lofi": {"before": "蛤蟆鱼", "after": "蟆鱼"},
+    "aŭtomat": {"before": "动ᴬ", "after": "自动"},
+    "aŭtomaci": {"before": "动ᴬᶜ", "after": "自动ᴬᶜ"}
+  },
+  "rationale": {
+    "bedaŭr": "User adopted sharing 惜 with domaĝ: related regret/loss meaning, 16 to 11 strokes, removes exclusive 憾. The original gloss is retained.",
+    "raŭk": "哑 independently denotes a hoarse voice. Share the character while preserving the distinction from mut in identifiers and glosses; 16 to 9 strokes.",
+    "buf": "User adopted 蟆 as representative of 蛤蟆; preserve the toad meaning in glosses; 28 to 16 strokes.",
+    "lofi": "Use the same representative 蟆 and retain 鱼. Preserve the Lophius/anglerfish gloss; 36 to 24 strokes.",
+    "aŭtomat": "自 contributes automatic operation beyond general movement; both characters already used. Preserve device/automaton meanings; 6 to 12 strokes.",
+    "aŭtomaci": "Share 自动 with aŭtomat while retaining the automation/process meaning and AC identifier. Canonical spelling remains au^tomaci; application spelling remains aŭtomaci."
+  },
+  "maintained": {"gelaten": "明胶", "ŝakal": "胡狼"},
+  "deferred": ["mikrob", "diafragm"],
+  "constraints": "Only existing root-labelled display cells change. Preserve rule keys, ordering, placeholders, component spellings, annotations, custom JSON behavior, and every fixed legacy asset. No additional intermediate edition."
+}

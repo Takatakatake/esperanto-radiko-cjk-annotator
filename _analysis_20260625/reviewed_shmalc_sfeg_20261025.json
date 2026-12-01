@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "approved_at": "2026-10-25",
+  "assignments": {
+    "ŝmalc": {
+      "before": "猪油",
+      "after": "脂ˢ̂"
+    },
+    "sfeg": {
+      "before": "虫ˢ",
+      "after": "蜂ˢ"
+    },
+    "simuli": {
+      "before": "虫ˢᴹ",
+      "after": "虫ˢ"
+    }
+  },
+  "preserved": {
+    "klarion": "嘹",
+    "numer": "号",
+    "klab": "棍",
+    "babord": "船左"
+  },
+  "reason": "User adopted ŝmalc=脂ˢ̂ and sfeg=蜂ˢ. Rendered animal fat need not be pork-only; specific wasp meaning is better represented by 蜂. Current identifier algorithm also changes simuli=虫ˢᴹ to 虫ˢ after sfeg leaves the 虫 group. Preserve all spellings, splitting, annotations, custom JSON, frozen legacy and all unrelated identifiers."
+}

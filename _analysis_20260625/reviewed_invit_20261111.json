@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-11",
+  "assignments": {
+    "invit": {
+      "before": "邀",
+      "after": "招"
+    }
+  },
+  "preserved": {
+    "nekromanci": "招魂",
+    "nefrit": "肾ᴺ炎ᵀ"
+  },
+  "reason": "Explicit user adoption. 招 expresses inviting/calling, reuses the character in 招魂, and removes dedicated 邀. Existing nephritis mapping remains; mineral occurrence selection is a separate feature.",
+  "invariants": [
+    "legacy frozen",
+    "learning annotations unchanged",
+    "all rule/decomposition keys unchanged",
+    "user JSON handling unchanged",
+    "no changes to nefrit assignment"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "approved_at": "2026-10-26",
+  "assignments": {
+    "stal": {
+      "before": "马棚",
+      "after": "畜棚"
+    }
+  },
+  "preserved": {
+    "knedlik": "面团",
+    "dizel": "柴油",
+    "disel": "柴油ᴰˢ",
+    "sozi": "肖ˢ",
+    "fobi": "怕ᶠ",
+    "fob": "怕ᶠᴼ",
+    "simptom": "症",
+    "paprik": "甜椒",
+    "falĉ": "收割",
+    "semajn": "周"
+  },
+  "reason": "User adopts stal=畜棚: a stall or stable houses livestock including cattle, sheep and pigs, rather than horses alone. Both characters contribute (livestock and shelter). Keep the established root boundaries, all annotation meanings, fixed legacy and custom JSON. No other assignment or identifier moves. Knedlik, dizel and disel remain as selected by the user."
+}

@@ -83,6 +83,11 @@ ENDSET={'','o','on','oj','ojn','a','aj','an','ajn','e','en','i','as','is','os','
 def rebuild(src, wp, kp, M, cw, FMT):
     """src(実表記) を wp の各断片字数でスライス。kp が語尾(=断片と同一表記)なら平文、それ以外はruby(main=漢字,rt=エス断片)。"""
     stem=''.join(wp)
+    # ven is the independent root "come", not the interjection ve + n.
+    # Keep the generated ven/Ven/VEN row from its authoritative CSV.
+    # This maintenance pass must not overwrite that root as an accusative.
+    if stem.lower() == 've' and src.lower() == 'ven':
+        return None
     if len(src)<len(stem) or src.lower()[:len(stem)]!=stem.lower(): return None
     ending=src[len(stem):]
     if ending.lower() not in ENDSET: return None

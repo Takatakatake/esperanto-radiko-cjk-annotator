@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-25",
+  "assignments": {
+    "antarkt": {
+      "before": "南ᴬ",
+      "after": "反ᴬ极ᴬ"
+    }
+  },
+  "reason": "Represent Antarctic as opposite the Arctic, reusing the internal markings in antonim and arkt. Keep the single stored Esperanto root and the geographic annotation."
+}

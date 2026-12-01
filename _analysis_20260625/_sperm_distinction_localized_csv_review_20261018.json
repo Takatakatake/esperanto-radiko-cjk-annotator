@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "scope": "Exactly two existing-cell gloss refinements and two appended complete-root glosses. Contextual local renderings preserve prior component boundaries. Historical source bytes recovered by closed reverse patch.",
+  "changes": [
+    {
+      "language": "ja",
+      "csv": "Esperanto-Kanji-Ruby-JA/app_data/エスペラント語根-日本語訳ルビ対応リスト.csv",
+      "old_csv_sha256": "BD5191DA078D6A8923269C81F896A1A3E074CF10C4E94E35326E51A2D4B7746A",
+      "new_csv_sha256": "C7A0357F5C778F1BFB331C0B53CFF1E8B45E3674B14C973A57353E990E818738",
+      "cells": [
+        {
+          "old_row": "spermat,精子",
+          "new_row": "spermat,精子／種子（複合語要素）"
+        },
+        {
+          "old_row": "spermati,精子",
+          "new_row": "spermati,植物の不動性生殖細胞"
+        }
+      ],
+      "appended_rows": [
+        "spermatocit,精母細胞",
+        "spermatogenez,精子形成"
+      ],
+      "old_csv_rows": 49037,
+      "new_csv_rows": 49039
+    },
+    {
+      "language": "zh",
+      "csv": "Esperanto-Kanji-Ruby-ZH/app_data/世界语词根-中文注释对应列表.csv",
+      "old_csv_sha256": "D03EA98938820A14DED0EEA0291B88C9E10191707981471E9B5EA9F40E92C184",
+      "new_csv_sha256": "EE5A67C89525E32521422B6ED7D9AB81AAFB4EACA744E1A00C2DB21AA55E59FF",
+      "cells": [
+        {
+          "old_row": "spermat,精子",
+          "new_row": "spermat,精子／种子（复合词成分）"
+        },
+        {
+          "old_row": "spermati,精胞",
+          "new_row": "spermati,植物的不动生殖细胞"
+        }
+      ],
+      "appended_rows": [
+        "spermatocit,精母细胞",
+        "spermatogenez,精子形成"
+      ],
+      "old_csv_rows": 49072,
+      "new_csv_rows": 49074
+    },
+    {
+      "language": "ko",
+      "csv": "Esperanto-Kanji-Ruby-KO/app_data/에스페란토 어근-한국어 번역 루비 대응 목록.csv",
+      "old_csv_sha256": "CFC7DDD482B89B78B1B0D8E859BEE59B48068851CE1927BE95B3290556C840AF",
+      "new_csv_sha256": "4ABAE9F5BAF529A7131C20D6136724FAD276B59B20069C6625B35231EBC74372",
+      "cells": [
+        {
+          "old_row": "spermat,정자",
+          "new_row": "spermat,정자／종자（복합어 요소）"
+        },
+        {
+          "old_row": "spermati,정자",
+          "new_row": "spermati,식물의 비운동성 생식세포"
+        }
+      ],
+      "appended_rows": [
+        "spermatocit,정모세포",
+        "spermatogenez,정자 형성"
+      ],
+      "old_csv_rows": 49072,
+      "new_csv_rows": 49074
+    }
+  ]
+}

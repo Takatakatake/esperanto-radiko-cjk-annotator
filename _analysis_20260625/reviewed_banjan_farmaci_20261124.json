@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-24",
+  "assignments": {
+    "banjan": {
+      "before": "木ᴮᴺ",
+      "after": "榕ᴮ"
+    },
+    "koriz": {
+      "before": "炎ᴷᴿ",
+      "after": "鼻炎"
+    },
+    "knot": {
+      "before": "结ᴷᵀ",
+      "after": "节ᴷ"
+    },
+    "farmaci": {
+      "before": "药ᶠᶜ",
+      "after": "药学"
+    },
+    "eksterm": {
+      "before": "歼",
+      "after": "灭ᴱᴷ"
+    }
+  },
+  "reason": "Use the existing fig-tree character for banyan, the nasal condition for coryza, the established speed unit for the knot, the name of the discipline for pharmacy, and the existing eradication character for ekstermi. Keep physics and both quinoa spellings."
+}

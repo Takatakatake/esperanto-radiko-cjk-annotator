@@ -669,7 +669,7 @@ muel,빻다
 nutr,먹이다
 odor,냄새나다
 rajd,타다
-solv,해결하다
+solv,해결하다;녹이다
 taks,평가하다
 teks,짜다
 tent,유혹하다
@@ -1398,7 +1398,7 @@ vitr,유리
 angul,각
 daŭr,지속
 dolor,통증
-gazet,잡지
+gazet,신문;잡지
 kaŭz,원인
 kutim,습관
 minut,분
@@ -1470,7 +1470,7 @@ ombr,그림자
 paĝ,페이지
 pork,돼지
 poŝ,주머니
-radi,선(線)
+radi,광선;무선
 reĝ,왕
 senc,의미
 stel,별
@@ -2103,7 +2103,7 @@ bet,비트
 buk,버클
 cep,양파
 cir,구두약
-dot,지참금
+dot,지참금·혼인 재산／（비유）자질 등을 부여하다
 eĥ,메아리
 fab,잠두
 fac,면
@@ -2115,7 +2115,7 @@ gum,고무
 hal,홀
 jug,멍에
 kal,티눈
-kaz,격
+kaz,격;사례
 kub,입방체
 lad,금속판
 lak,락카
@@ -2455,7 +2455,7 @@ tumult,소동
 turism,관광
 turist,관광객
 vertic,정점
-viktim,희생자
+viktim,제물;희생자
 violon,바이올린
 vulkan,화산
 vultur,독수리
@@ -2591,7 +2591,7 @@ najtingal,나이팅게일
 ortografi,철자법
 parlament,국회
 proletari,프롤레타리아
-propozici,명제
+propozici,절;명제
 psikologi,심리학
 suplement,보충
 termometr,온도계
@@ -2704,7 +2704,7 @@ fibr,섬유
 flan,플란
 flok,조각
 flut,플루트
-fraj,알
+fraj,물고기·개구리 등의 알 덩어리
 ftiz,폐결핵
 gajl,오배자
 gips,석고
@@ -4294,7 +4294,7 @@ nekrolog,부고
 nepotism,족벌주의
 nihilism,허무주의
 nihilist,허무주의자
-nostalgi,향수
+nostalgi,향수·그리움·갈망의 슬픔
 numismat,화폐학자
 obligaci,채권
 oligarĥ,과두자
@@ -4570,7 +4570,7 @@ dum##,dum##
 anstataŭ,대신에
 anstataŭ##,anstataŭ##
 kiu##,kiu##
-kiu,누구
+kiu,누구;어느 것
 tiu##,tiu##
 tiu,그것
 ĉiu,각~
@@ -4617,7 +4617,7 @@ arm##,arm##
 arm,무기
 fos,파다
 fos##,fos##
-plant,심다
+plant,식물;심다
 plant##,plant##
 orient##,orient##
 orient,동쪽
@@ -4728,7 +4728,7 @@ si,자기
 te,차
 uj,그릇
 ul,사람
-um,없음
+um,의미 불특정
 ur,들소
 us,가정법
 uz,쓰다
@@ -7531,7 +7531,7 @@ solfatar,솔파타라
 somateri,솜털오리속
 spargani,흑삼릉속
 specifik,명시
-spermati,정자
+spermati,식물의 비운동성 생식세포
 spermore,정액루
 spicberg,스피츠베르겐
 spirator,흡입기
@@ -8308,7 +8308,7 @@ forming,포르밍크스
 forniks,궁륭
 forsiti,개나리
 fortran,포트란
-fortres,요새
+fortres,크고 견고한 요새
 fosfoni,포스포늄
 fragari,딸기속
 fragmit,갈대
@@ -8751,7 +8751,7 @@ kongest,울혈
 konifer,침엽수
 konklav,콘클라베
 konsign,위탁판매
-konsili,조언하다
+konsili,평의회
 konsome,콩소메
 konstip,변비
 kontoid,자음적음
@@ -9501,7 +9501,7 @@ spaniel,스패니얼
 spartak,스파르타쿠스
 spatang,염통성게속
 spergul,들별꽃속
-spermat,정자
+spermat,정자／종자（복합어 요소）
 spermin,스페르민
 spindel,스핀들
 spionit,스파이망상
@@ -11717,7 +11717,7 @@ public,시사평론
 pudend,음부
 pulard,비육암탉
 pulman,풀먼차
-pumili,눈잣나무
+pumili,무고소나무
 punkci,천자
 putrin,푸트레신
 puŝkin,푸시킨
@@ -13032,7 +13032,7 @@ grajp,만곡재
 grakk,그라쿠스형제
 grapl,갈고리닻
 graŭl,으르렁
-greft,이식
+greft,접목／조직·기관 이식
 grejs,사암
 griot,신체리
 grizu,갱내가스
@@ -13630,7 +13630,7 @@ meteo,기상
 metil,메틸
 metop,메토프
 metri,측정
-metro,미터
+metro,지하철
 meĥan,기계
 micel,미셀
 micen,애주름버섯
@@ -14000,7 +14000,7 @@ rabet,턱홈
 racem,라세미
 racin,라신
 radar,기어장치
-radio,광선
+radio,광선;무선
 radon,라돈
 rajon,레이온
 raked,라켓
@@ -16328,7 +16328,7 @@ aha,아하
 ain,아이누
 air,은수염풀
 ais,국제과학원
-ake,아카이아인
+ake,나무늘보
 alb,알바
 alf,깃털풀
 alm,웨브
@@ -16691,7 +16691,7 @@ old,늙은
 olg,올가
 oms,세계보건기구
 onj,아주머니
-onk,종양
+onk,종양（특히 악성）
 opo,장기
 opt,시력
 orb,궤도면
@@ -16952,3 +16952,5 @@ zo,동물원
 ŝŝ,쉿
 ŭo,Ŭ자
 iĉ,남성
+spermatocit,정모세포
+spermatogenez,정자 형성

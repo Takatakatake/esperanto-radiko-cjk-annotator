@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-10-16",
+  "baseline_commit": "4ec5d4d",
+  "scope": "Only semajn and ŝakist; reuse deployed renderings, never change kanji assignments.",
+  "modified_sources": ["semajn", "Semajn", "SEMAJN"],
+  "added_sources": [" semajn ", " Semajn ", " SEMAJN ", "ŝakist", "Ŝakist", "ŜAKIST"],
+  "semajn": {
+    "root_anchor": "semajno",
+    "adjective_anchor": "semo",
+    "standalone_policy": "Preserve sem+a+j+n. Use @semajn@ to explicitly request the week root.",
+    "compound_policy": "Reuse the semajno rendering for the bare productive stem after earlier whole-word rules. This is a lexical choice for the reviewed semajn collision, not a global collision-precedence change."
+  },
+  "ŝakist": {
+    "root_anchor": "ŝak",
+    "suffix_anchor": "isto",
+    "precede_sources": ["kistojn", "kiston", "kistoj", "kisto", "kist", "ŝakis", "ŝaki", "ŝak"],
+    "policy": "A productive ŝak+ist stem precedes the existing kist and ŝakis substring collisions. Independent kist, ist and the past tense ŝakis retain their original rules."
+  },
+  "week_targets": ["semajntago", "semajntagoj", "semajntagon", "semajntagojn", "semajntaga", "semajntagaj", "semajntagan", "semajntagajn", "semajntage", "semajntageco", "semajntagaro", "semajntaglibro", "semajntaskaro", "semajnlaboro", "semajnlaboroj", "semajnlaboristo"],
+  "chess_targets": ["ŝakist", "ŝakisto", "ŝakistoj", "ŝakiston", "ŝakistojn", "ŝakista", "ŝakistaj", "ŝakistan", "ŝakistajn", "ŝakiste", "ŝakistino", "ŝakistinoj", "ŝakistinon", "ŝakistinojn", "ŝakistina", "ŝakistaro", "ŝakistaroj", "ŝakistareto", "ŝakistklubo"],
+  "controls": ["sem", "semo", "semoj", "semon", "semojn", "sema", "semaj", "seman", "semajn", "semaĵo", "semaĵoj", "semado", "semi", "semis", "semas", "dissemi", "dissemajn", "semajno", "semajnoj", "semajnon", "semajnojn", "semajna", "semajnaj", "semajnan", "dusemajnan", "dusemajna", "dusemajntaga", "semajnfino", "semajnofino", "semajnotago", "ŝak", "ŝako", "ŝakoj", "ŝaki", "ŝakis", "ŝakas", "ŝakos", "ŝakus", "ŝakado", "kist", "kisto", "kistoj", "kiston", "kistojn", "kista", "ist", "isto", "istoj", "iston", "istojn", "sakisto", "futbalisto", "kuracisto", "instruistino", "ananaso", "las", "lasi"]
+}

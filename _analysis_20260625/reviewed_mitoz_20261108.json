@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-08",
+  "assignments": {
+    "mitoz": {
+      "before": "等分",
+      "after": "丝分"
+    },
+    "kariokinez": {
+      "before": "等分ᴷ",
+      "after": "丝分ᴷ"
+    },
+    "ambl": {
+      "before": "踱",
+      "after": "对侧步"
+    }
+  },
+  "preserved": {
+    "frog": "轨叉"
+  },
+  "reason": "User adopted mitoz=丝分 and synonymous kariokinez=丝分ᴷ, then explicitly adopted ambl=对侧步. 丝/分 express thread-like chromosomes/division; 对/侧/步 express paired same-side legs/gait. Keep all meanings, decomposition and identifiers.",
+  "invariants": [
+    "legacy frozen",
+    "learning annotations unchanged",
+    "all rule/decomposition keys unchanged",
+    "user JSON handling unchanged"
+  ]
+}

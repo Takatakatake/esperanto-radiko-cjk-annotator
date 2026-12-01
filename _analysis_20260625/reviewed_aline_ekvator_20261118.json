@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-18",
+  "assignments": {
+    "aline": {
+      "before": "换行",
+      "after": "段ᴬ"
+    },
+    "ekvator": {
+      "before": "赤",
+      "after": "赤道"
+    }
+  },
+  "preserved": {
+    "larik": "落松",
+    "orgen": "琴ᴼ",
+    "viadukt": "旱桥",
+    "komut": "换",
+    "ad": "行",
+    "etap": "段",
+    "segment": "段ˢ",
+    "epizod": "段ᴱᴾ",
+    "metamer": "段ᴹ",
+    "avenu": "道",
+    "ruf": "赤褐",
+    "arid": "旱",
+    "flan": "饼ᶠ",
+    "sufle": "蛋奶酥"
+  },
+  "reason": "The main noun sense of aline is a paragraph. 段 recalls paragraphs and shares a character with other segment words. 赤道 names the equator in Japanese and Chinese and distinguishes it from the color red."
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "assignments": {
+    "teleskop": {
+      "before": "镜ᵀ",
+      "after": "远镜ˢᴷ"
+    },
+    "kiang": {
+      "before": "兽ᴷ",
+      "after": "驴ᴷ"
+    },
+    "stratus": {
+      "before": "层ˢ",
+      "after": "层云"
+    },
+    "balot": {
+      "before": "票ᴮᴬ",
+      "after": "投票"
+    },
+    "bantam": {
+      "before": "鸟ᴮᴺ",
+      "after": "鸡ᴮ"
+    },
+    "vanes": {
+      "before": "虫ⱽᴺ",
+      "after": "蝶ⱽ"
+    },
+    "pumik": {
+      "before": "磨ᴾᴹ",
+      "after": "浮石"
+    },
+    "kilometr": {
+      "before": "千ᴷ",
+      "after": "千ᴷᴵ米"
+    },
+    "milimetr": {
+      "before": "毫ᴹᴹ",
+      "after": "毫米"
+    },
+    "pinastr": {
+      "before": "木ᴾᴿ",
+      "after": "松ᴾˢ"
+    },
+    "pipistrel": {
+      "before": "兽ᴾᴾ",
+      "after": "蝠ᴾ"
+    }
+  },
+  "reason": "Use the approved material, unit, taxonomic and voting terms on the independent root labels while preserving the learner decompositions. Keep fabl as 寓ᶠ."
+}

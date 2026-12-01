@@ -27,3 +27,5 @@
 /Esperanto-Kanji-Ruby-*/app_data/char_widths.json text eol=lf
 /Esperanto-Kanji-Ruby-*/app_data/user_corrections.json text eol=lf
 /Esperanto-Kanji-Ruby-*/app_data/*.csv text eol=lf
+/assignment_editions/legacy/** -text
+/references/** -text

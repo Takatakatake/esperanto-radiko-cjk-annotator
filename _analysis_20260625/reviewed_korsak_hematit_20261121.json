@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-21",
+  "assignments": {
+    "korsak": {
+      "before": "兽ᴷˢ",
+      "after": "狐ᴷ"
+    },
+    "hematit": {
+      "before": "矿ᴴ",
+      "after": "赤铁矿"
+    },
+    "kolokazi": {
+      "before": "草ᴷᶻ",
+      "after": "芋"
+    },
+    "kolokasi": {
+      "before": "草ᴷᴼᴸ",
+      "after": "芋ᴷˢ"
+    },
+    "orcin": {
+      "before": "兽ᴼᴿ",
+      "after": "虎鲸ᴼᶜ"
+    },
+    "grosulari": {
+      "before": "木ᴳˢ",
+      "after": "醋栗ᴳᴸ"
+    }
+  },
+  "preserved": {
+    "vulp": "狐",
+    "izatis": "狐ᴵ",
+    "fer": "铁",
+    "min": "矿",
+    "tigr": "虎",
+    "balen": "鲸",
+    "ork": "虎鲸",
+    "gros": "醋栗ᴳ",
+    "rib": "醋栗",
+    "acet": "醋",
+    "kaŝtan": "栗",
+    "amorfofal": "魔芋"
+  },
+  "reason": "Reviewed distinctions between the three fox roots, two taro spellings, orcin and ork, and the grossularia/rib/gros group. Migrate only labelled root fragments; preserve grosulari/ac morphology."
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "approved_at": "2026-10-25",
+  "assignments": {
+    "letargi": {
+      "before": "嗜睡",
+      "after": "昏睡"
+    }
+  },
+  "preserved": {
+    "emerit": "退",
+    "emeritur": "退休金"
+  },
+  "reason": "User accepted letargi=昏睡 after original PIV and Chinese meaning review. 昏 is already shared; the change saves five strokes and removes the dedicated 嗜 character. Existing annotations retain medical and figurative meanings. emerit=退 and emeritur=退休金 remain unchanged, following the user request to retain 退. Root spellings, segmentation, annotations, custom JSON, and frozen legacy are unchanged."
+}

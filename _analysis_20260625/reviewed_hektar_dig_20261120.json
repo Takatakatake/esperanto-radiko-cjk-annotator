@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-20",
+  "assignments": {
+    "dig": {
+      "before": "拦",
+      "after": "堤"
+    },
+    "ĝet": {
+      "before": "堤",
+      "after": "堤ᴳ̂"
+    },
+    "izatis": {
+      "before": "兽ᴵ",
+      "after": "狐ᴵ"
+    },
+    "mug": {
+      "before": "木ᴹᵁ",
+      "after": "松ᴹ"
+    },
+    "klementin": {
+      "before": "木ᴷᴸᴱ",
+      "after": "橘ᴷ"
+    },
+    "hektar": {
+      "before": "公顷",
+      "after": "百亩ᴴ"
+    }
+  },
+  "preserved": {
+    "mole": "堤ᴹ",
+    "baron": "爵",
+    "duk": "爵ᴰ",
+    "kalitris": "木ᴷᴬᴸ",
+    "kalam": "木ᴷᴬᴸᴬ",
+    "klerodendr": "木ᴷᴸᴱᴿ",
+    "mandarin": "橘",
+    "pin": "松",
+    "vulp": "狐",
+    "hekto": "百ᴴ",
+    "cent": "百",
+    "ar": "群"
+  },
+  "reason": "Use 堤 for the general flood embankment and distinguish the harbor jetty; identify arctic fox, mountain pine and clementine from the existing fox/pine/mandarin glyphs; show a hundred ares as 百亩, with terminal H for the independent hektar. Apply only to already labelled root fragments."
+}

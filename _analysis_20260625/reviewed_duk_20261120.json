@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-20",
+  "assignments": {
+    "duk": {
+      "before": "公爵",
+      "after": "爵ᴰ"
+    }
+  },
+  "preserved": {
+    "baron": "爵",
+    "publik": "公",
+    "just": "公ᴶ",
+    "public": "公ᴾᶜ",
+    "markiz": "侯ᴹ",
+    "graf": "记ᴳ",
+    "alumet": "柴",
+    "aŭtism": "自ᴬ主义",
+    "cedr": "雪松",
+    "halofit": "盐ᴴ植ᶠ",
+    "deodar": "雪松ᴰ"
+  },
+  "reason": "Use the existing rank character 爵 for duk and baron. The canonical base override reserves the unmarked 爵 for baron; the initial D distinguishes duk. 公爵 stays a historic reverse key. The new root uses 17 instead of 21 strokes. Preserve the original learning glosses, spellings, compound splits, custom JSON, and all fixed legacy forward data."
+}
