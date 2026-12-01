@@ -29,3 +29,4 @@
 /Esperanto-Kanji-Ruby-*/app_data/*.csv text eol=lf
 /assignment_editions/legacy/** -text
 /references/** -text
+/tests/manual_csv_71_completion.json text eol=lf

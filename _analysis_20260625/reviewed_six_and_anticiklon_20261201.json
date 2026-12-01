@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "assignments": {
+    "kriptomeri": {
+      "before": "木ᴷᴿᴵ",
+      "after": "杉ᴷ"
+    },
+    "kubeb": {
+      "before": "木ᴷᴱ",
+      "after": "椒ᴷ"
+    },
+    "bagatel": {
+      "before": "琐",
+      "after": "小事"
+    },
+    "ciklon": {
+      "before": "旋ᶜ",
+      "after": "气旋"
+    },
+    "kairin": {
+      "before": "鸟ᴷᴺ",
+      "after": "鸭ᴷᴬ"
+    },
+    "haliaet": {
+      "before": "鸟ᴴᴸ",
+      "after": "海雕"
+    },
+    "anticiklon": {
+      "before": "抗ᴬ旋ᶜ",
+      "after": "抗ᴬ气旋"
+    }
+  },
+  "reason": "2026年12月1日、キノコ49語根の次の版で、別途採用済みの6語根と連動1語根を反映する。kriptomeri＝杉ᴷ。スギ属を既存の杉と結び付ける。 kubeb＝椒ᴷ。実際にコショウ属で、椒の字から仲間を連想できる。 bagatel＝小事。取るに足りない事柄が分かり、専用字の琐を減らせる。 ciklon＝气旋。気象のサイクロンに気と旋がそれぞれ寄与する。 kairin＝鸭ᴷᴬ。カモの仲間を鸭で示す。既存のカモの識別子を優先し、新たに加わるkairinをᴷᴬとする。 haliaet＝海雕。ウミワシの既成名そのもので海とワシの両方が伝わる。 anticiklon＝抗ᴬ气旋。ciklonの採用に伴う表記の連動。学習者版のanti/ciklonと学術版のanticiklonの境界は各版に従う。 atom＝子ᴬ、oriz・giĉet・longan・konsciencおよび49件のキノコの表記を継承する。7つの旧表記を保持する。"
+}
