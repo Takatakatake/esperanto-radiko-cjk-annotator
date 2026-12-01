@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-27",
+  "assignments": {
+    "robur": {
+      "before": "木ᴿᴮ",
+      "after": "橡ᴿ"
+    },
+    "aŭrikulari": {
+      "before": "菌ᴬᵁ̆",
+      "after": "木耳"
+    },
+    "futbal": {
+      "before": "球ᶠ",
+      "after": "足球"
+    },
+    "negund": {
+      "before": "木ᴺᴳ",
+      "after": "枫ᴺ"
+    },
+    "citron": {
+      "before": "果ᶜ",
+      "after": "柠ᶜ"
+    }
+  },
+  "reason": "Use the established tree groups for robur and negund, the ear-like fruiting body on wood for aŭrikulari, the foot and ball for futbal, and the lemon family for citron. Preserve unmarked limon, all root boundaries, and all learning glosses."
+}

@@ -1650,6 +1650,12 @@ def transactional_json_writes(rows, *, replace=os.replace):
 
 
 def main():
+    from reviewed_fraj_annotations import migrate_word_annotations
+    from reviewed_nostalgi_onk_fortres_annotations import migrate_word_annotations as migrate_nof_annotations
+    from reviewed_sperm_distinction_annotations import migrate_word_annotations as migrate_sperm_annotations
+    from reviewed_dot_greft_annotations import migrate_word_annotations as migrate_dot_greft_annotations
+    from reviewed_elegi_annotation_20261101 import migrate_word_annotations as migrate_elegi_annotations
+    from reviewed_ake_annotations import migrate_word_annotations as migrate_ake_annotations
     pending_writes = []
     pending_word_anno = {}
     for language, entries in ANNOTATIONS.items():
@@ -1715,6 +1721,12 @@ def main():
         di_semantic_changes = apply_reviewed_theological_di_glosses(
             data, language,
         )
+        data = migrate_word_annotations(data, language)
+        data = migrate_nof_annotations(data, language)
+        data = migrate_sperm_annotations(data, language)
+        data = migrate_dot_greft_annotations(data, language)
+        data = migrate_elegi_annotations(data, language)
+        data = migrate_ake_annotations(data, language)
         for path in target_paths:
             if WRITE:
                 pending_writes.append((path, data, None))

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "assignments": {
+    "malus": {
+      "before": "木ᴹˢ",
+      "after": "苹ᴹ"
+    },
+    "kolibr": {
+      "before": "鸟ᴷᴮ",
+      "after": "蜂鸟"
+    },
+    "unaŭ": {
+      "before": "兽ᵁ",
+      "after": "树懒ᵁ"
+    },
+    "mebl": {
+      "before": "具ᴹ",
+      "after": "家具"
+    }
+  },
+  "reason": "Use 苹 with pom for the apple-tree genus, 蜂鸟 for the hummingbird, 树懒 with ake and bradip for the two-toed sloth, and 家具 for household furniture. Retain pru, its reading and all existing segmentations and glosses."
+}

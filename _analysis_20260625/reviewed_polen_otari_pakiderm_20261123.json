@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-23",
+  "assignments": {
+    "polen": {
+      "before": "粉ᴾᴺ",
+      "after": "花粉ᴾᴸ"
+    },
+    "otari": {
+      "before": "兽ᴼ",
+      "after": "海狮ᴼ"
+    },
+    "pakiderm": {
+      "before": "兽ᴾᴷ",
+      "after": "厚皮ᴾᴷ"
+    },
+    "polenolog": {
+      "before": "粉ᴾᴺ学家",
+      "after": "花粉ᴾᴸ学家"
+    },
+    "polenologi": {
+      "before": "粉ᴾᴺ学ᴸᴳ",
+      "after": "花粉ᴾᴸ学ᴸᴳ"
+    },
+    "polenoz": {
+      "before": "粉ᴾᴺ症ᴼ",
+      "after": "花粉ᴾᴸ症ᴼ"
+    }
+  },
+  "preserved": {
+    "flor": "花",
+    "farun": "粉",
+    "pulvor": "粉ᴾ",
+    "pudr": "粉ᴾᴰ",
+    "mar": "海",
+    "leon": "狮",
+    "dik": "厚",
+    "haŭt": "皮",
+    "pelt": "皮ᴾ",
+    "unci": "豹ᵁ",
+    "fenikopter": "火烈鸟ᶠᴱ"
+  },
+  "reason": "Show pollen and its existing derived spellings with 花粉, the South American sea lion with 海狮, and the historical pachyderm group with the etymological components 厚皮. Protect the existing readings of component sequences and their identifiers."
+}

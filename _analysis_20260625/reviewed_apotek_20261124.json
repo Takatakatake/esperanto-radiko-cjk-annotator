@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-24",
+  "assignments": {
+    "apotek": {
+      "before": "药ᴬ",
+      "after": "药店"
+    }
+  },
+  "reason": "In apoteko the shop or pharmacy is essential. 药 denotes medicine and 店 the premises. 药店 conveys both using two existing characters; 药 remains available for the medicine itself and the stored 药ᴬ remains readable."
+}

@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "assignments": {
+    "truf": {
+      "before": "菌ᵀ",
+      "after": "茸ᵀ"
+    },
+    "agarik": {
+      "before": "菌ᴬᴳ",
+      "after": "茸"
+    },
+    "helvel": {
+      "before": "菌ᴴᴸ",
+      "after": "茸ᴴᴸ"
+    },
+    "hidn": {
+      "before": "菌ᴴ",
+      "after": "茸ᴴ"
+    },
+    "micen": {
+      "before": "菌ᴹᴺ",
+      "after": "茸ᴹᴺ"
+    },
+    "astre": {
+      "before": "菌ᴬ",
+      "after": "茸ᴬ"
+    },
+    "klatr": {
+      "before": "菌ᴷ",
+      "after": "茸ᴷ"
+    },
+    "peziz": {
+      "before": "菌ᴾ",
+      "after": "茸ᴾ"
+    },
+    "plute": {
+      "before": "菌ᴾᴸ",
+      "after": "茸ᴾᴸ"
+    },
+    "rusul": {
+      "before": "菌ᴿ",
+      "after": "茸ᴿ"
+    },
+    "foliot": {
+      "before": "菌ᶠᴸ",
+      "after": "茸ᶠᴸ"
+    },
+    "geastr": {
+      "before": "菌ᴳ",
+      "after": "茸ᴳ"
+    },
+    "inocib": {
+      "before": "菌ᴵ",
+      "after": "茸ᴵ"
+    },
+    "kolibi": {
+      "before": "菌ᴷᴮ",
+      "after": "茸ᴷᴮ"
+    },
+    "kopren": {
+      "before": "菌ᴷᴾ",
+      "after": "茸ᴷᴾ"
+    },
+    "lakari": {
+      "before": "菌ᴸ",
+      "after": "茸ᴸ"
+    },
+    "lepiot": {
+      "before": "菌ᴸᴾ",
+      "after": "茸ᴸᴾ"
+    },
+    "lepist": {
+      "before": "菌ᴸˢ",
+      "after": "茸ᴸˢ"
+    },
+    "meruli": {
+      "before": "菌ᴹᴸ",
+      "after": "茸ᴹᴸ"
+    },
+    "paksil": {
+      "before": "菌ᴾᴷ",
+      "after": "茸ᴾᴷ"
+    },
+    "tremel": {
+      "before": "菌ᵀᴹ",
+      "after": "茸ᵀᴹ"
+    },
+    "boviste": {
+      "before": "菌ᴮⱽ",
+      "after": "茸ᴮⱽ"
+    },
+    "entolom": {
+      "before": "菌ᴱᴺ",
+      "after": "茸ᴱᴺ"
+    },
+    "hifolom": {
+      "before": "菌ᴴᶠ",
+      "after": "茸ᴴᶠ"
+    },
+    "klavari": {
+      "before": "菌ᴷⱽ",
+      "after": "茸ᴷⱽ"
+    },
+    "kortici": {
+      "before": "菌ᴷᴿ",
+      "after": "茸ᴷᴿ"
+    },
+    "laktari": {
+      "before": "菌ᴸᴿ",
+      "after": "茸ᴸᴿ"
+    },
+    "marasmi": {
+      "before": "菌ᴹˢ",
+      "after": "茸ᴹˢ"
+    },
+    "pleŭrot": {
+      "before": "菌ᴾᵁ̆",
+      "after": "茸ᴾᵁ̆"
+    },
+    "polipor": {
+      "before": "菌ᴾᴾ",
+      "after": "茸ᴾᴾ"
+    },
+    "armilari": {
+      "before": "菌ᴬᴿ",
+      "after": "茸ᴬᴿ"
+    },
+    "fistulin": {
+      "before": "菌ᶠᵀ",
+      "after": "茸ᶠᵀ"
+    },
+    "giromitr": {
+      "before": "菌ᴳᴿ",
+      "after": "茸ᴳᴿ"
+    },
+    "higrocib": {
+      "before": "菌ᴴᴳ",
+      "after": "茸ᴴᴳ"
+    },
+    "higrofor": {
+      "before": "菌ᴴᴿ",
+      "after": "茸ᴴᴿ"
+    },
+    "klitocib": {
+      "before": "菌ᴷᴸ",
+      "after": "茸ᴷᴸ"
+    },
+    "kraterel": {
+      "before": "菌ᴷᵀ",
+      "after": "茸ᴷᵀ"
+    },
+    "likoperd": {
+      "before": "菌ᴸᴷ",
+      "after": "茸ᴸᴷ"
+    },
+    "strofari": {
+      "before": "菌ˢᵀ",
+      "after": "茸ˢᵀ"
+    },
+    "trikolom": {
+      "before": "菌ᵀᴷ",
+      "after": "茸ᵀᴷ"
+    },
+    "ĉampinjon": {
+      "before": "菌ᶜ̂",
+      "after": "茸ᶜ̂"
+    },
+    "kortinari": {
+      "before": "菌ᴷᴼ",
+      "after": "茸ᴷᴼ"
+    },
+    "volvariel": {
+      "before": "菌ⱽᴸ",
+      "after": "茸ⱽᴸ"
+    },
+    "ŝitak": {
+      "before": "菌ˢ̂",
+      "after": "茸ˢ̂"
+    },
+    "morkel": {
+      "before": "菌ᴹᴷ",
+      "after": "茸ᴹᴷ"
+    },
+    "macutak": {
+      "before": "菌ᴹᵀ",
+      "after": "松茸"
+    },
+    "bolet": {
+      "before": "菇",
+      "after": "茸ᴮ"
+    },
+    "kantarel": {
+      "before": "鸡油菌",
+      "after": "茸ᴷᴺ"
+    },
+    "amanit": {
+      "before": "鹅膏",
+      "after": "茸ᴬᴹ"
+    }
+  },
+  "reason": "Use 茸 for named mushrooms according to the approved 49-root list, including micen for Mycena. Keep macutak as 松茸, the bare 茸 for agarik and the existing readings of 木耳 and compound 菌; preserve glosses, rule order and genuine decompositions."
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "assignments": {
+    "tazet": {
+      "before": "草ᵀᶻ",
+      "after": "水仙ᵀ"
+    },
+    "makaon": {
+      "before": "虫ᴹᴷ",
+      "after": "蝶ᴹ"
+    },
+    "turbot": {
+      "before": "鱼ᵀᴮ",
+      "after": "比目鱼ᵀ"
+    },
+    "uter": {
+      "before": "宫ᵁ",
+      "after": "子宫"
+    },
+    "pirus": {
+      "before": "木ᴾᴵ",
+      "after": "梨ᴾˢ"
+    },
+    "eklezi": {
+      "before": "教ᴱ",
+      "after": "教会"
+    },
+    "uterit": {
+      "before": "宫ᵁ炎ᵀ",
+      "after": "子宫炎ᵀ"
+    }
+  },
+  "reason": "Use 水仙 for the daffodil species, 蝶 for the swallowtail, 比目鱼 for the flatfish, 子宫 for the uterus, 梨 for the pear genus and 教会 for the religious community. Apply the same uter spelling in uterit and retain the distinct roots pir and garaĝ."
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "scope": "Two existing dot/greft gloss cells per selected locale CSV; unchanged rows, keys and source-root counts. Complete old bytes recoverable by closed reverse patch.",
+  "changes": [
+    {
+      "language": "ja",
+      "csv": "Esperanto-Kanji-Ruby-JA/app_data/エスペラント語根-日本語訳ルビ対応リスト.csv",
+      "old_csv_sha256": "C7A0357F5C778F1BFB331C0B53CFF1E8B45E3674B14C973A57353E990E818738",
+      "new_csv_sha256": "9CA45ED392676DBC82A4E0A3C415DA6AA436A12CE6F661297C6848640EB0812D",
+      "cells": [
+        {
+          "old_row": "dot,持参金",
+          "new_row": "dot,持参金・婚姻財産／（転義）資質などを与える"
+        },
+        {
+          "old_row": "greft,移植",
+          "new_row": "greft,接ぎ木／組織・器官の移植"
+        }
+      ]
+    },
+    {
+      "language": "zh",
+      "csv": "Esperanto-Kanji-Ruby-ZH/app_data/世界语词根-中文注释对应列表.csv",
+      "old_csv_sha256": "EE5A67C89525E32521422B6ED7D9AB81AAFB4EACA744E1A00C2DB21AA55E59FF",
+      "new_csv_sha256": "F98BEB1F6E096936850A479CF10A9563DF5B815B4970D5959D356E47A3B83F2C",
+      "cells": [
+        {
+          "old_row": "dot,嫁妆",
+          "new_row": "dot,嫁妆、婚姻财产／（转义）赋予资质等"
+        },
+        {
+          "old_row": "greft,嫁接",
+          "new_row": "greft,嫁接／组织、器官移植"
+        }
+      ]
+    },
+    {
+      "language": "ko",
+      "csv": "Esperanto-Kanji-Ruby-KO/app_data/에스페란토 어근-한국어 번역 루비 대응 목록.csv",
+      "old_csv_sha256": "4ABAE9F5BAF529A7131C20D6136724FAD276B59B20069C6625B35231EBC74372",
+      "new_csv_sha256": "5A868C02499AE7447710DAC0D894542AACB2303CEC125CC53978D280F5E172AB",
+      "cells": [
+        {
+          "old_row": "dot,지참금",
+          "new_row": "dot,지참금·혼인 재산／（비유）자질 등을 부여하다"
+        },
+        {
+          "old_row": "greft,이식",
+          "new_row": "greft,접목／조직·기관 이식"
+        }
+      ]
+    }
+  ]
+}

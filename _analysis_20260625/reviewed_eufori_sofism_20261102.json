@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-02",
+  "assignments": {
+    "eŭfori": {
+      "before": "欣快",
+      "after": "快ᴱ"
+    },
+    "sofism": {
+      "before": "诡辩",
+      "after": "伪辩"
+    }
+  },
+  "preserved": {
+    "agrabl": "快",
+    "alegr": "快ᴬᴸ",
+    "hibisk": "芙蓉",
+    "fals": "伪",
+    "pseŭdo": "伪ᴾ"
+  },
+  "rationale": {
+    "eŭfori": "Existing 快 conveys pleasant feeling; dedicated 欣 adds little for this less frequent root. Share 快 and reduce the body from 15 to 7 strokes.",
+    "sofism": "Share 伪 for falsehood and retain 辩 for reasoning; remove dedicated 诡 and reduce 24 to 22 strokes."
+  },
+  "invariants": [
+    "fixed legacy unchanged",
+    "annotation meanings unchanged",
+    "decomposition and rule keys unchanged",
+    "only exact root-labelled kanji display changes",
+    "hibisk remains unadopted"
+  ]
+}

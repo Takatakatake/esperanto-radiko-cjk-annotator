@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-20",
+  "assignments": {
+    "halofit": {
+      "before": "草ᴴᶠ",
+      "after": "盐ᴴ植ᶠ"
+    },
+    "deodar": {
+      "before": "木ᴰᴰ",
+      "after": "雪松ᴰ"
+    }
+  },
+  "preserved": {
+    "duk": "公爵",
+    "alumet": "柴",
+    "aŭtism": "自ᴬ主义",
+    "cedr": "雪松",
+    "halo": "晕",
+    "fit": "植ᶠ",
+    "plant": "植",
+    "sal": "盐",
+    "aline": "段ᴬ",
+    "ekvator": "赤道"
+  },
+  "reason": "Saline habitat and plant morphology are both visible in 盐ᴴ植ᶠ, already used by the split normal route. 雪松 is the Chinese botanical name of Cedrus deodara and the stem of the name for Cedrus, allowing the species to share its genus display with a distinct identifier."
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-14",
+  "assignments": {
+    "gajn": {
+      "before": "赢",
+      "after": "获ᴳ"
+    },
+    "sor": {
+      "before": "腾",
+      "after": "升ˢ"
+    }
+  },
+  "preserved": {
+    "akir": "获",
+    "rikolt": "获ᴿ",
+    "obten": "获ᴼ",
+    "litr": "升",
+    "his": "升ᴴ",
+    "promoci": "升ᴾ",
+    "dies": "升ᴰ",
+    "parvenu": "升ᴾⱽ",
+    "pinĉ": "掐",
+    "kramp": "夹",
+    "ĉantaĝ": "讹",
+    "cinik": "冷笑",
+    "redoks": "氧减",
+    "masaĝ": "揉ᴹ",
+    "paŭz": "停ᴾ",
+    "inteligent": "智ᴵᴳ",
+    "inund": "洪",
+    "diluv": "洪ᴰ"
+  },
+  "reason": "Explicit user adoption of gajn=获ᴳ and sor=升ˢ. Share the acquisition/gain character 获 and upward-movement character 升, retire dedicated 赢 and 腾, reduce base strokes 17→10 and 13→4. Earlier characters were meaningful; this decision prioritizes reuse and fewer character types/strokes while retaining precise learning annotations. Existing identifier algorithm, bare owners akir/litr and all other root identifiers are preserved.",
+  "invariants": [
+    "legacy frozen",
+    "learning annotations unchanged",
+    "all rule/decomposition keys unchanged",
+    "user JSON handling unchanged",
+    "occurrence-sense helper and data unchanged"
+  ],
+  "preserved_homonym_displays": {
+    "sor": [
+      "胞ˢ"
+    ]
+  },
+  "preserved_homonym_reason": "The existing botanical sor/o override means a sorus (胞子嚢群). Preserve its 胞ˢ display; only existing flight-labelled 腾 pieces migrate to 升ˢ. Default root and manual CSV remain flight-labelled."
+}

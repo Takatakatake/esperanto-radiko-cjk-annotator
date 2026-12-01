@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "approved_at": "2026-10-31",
+  "assignments": {
+    "ligatur": {
+      "before": "结扎",
+      "after": "结ᴸᵀ"
+    }
+  },
+  "preserved": {
+    "lig": "结",
+    "nod": "结ᴺ",
+    "bant": "结ᴮ",
+    "konklud": "结ᴷ",
+    "vrak": "残船",
+    "ekzempler": "册ᴱ",
+    "panak": "草ᴾᴺ",
+    "ginseng": "草ᴳᴳ",
+    "fuz": "燃ᶠᶻ",
+    "fuel": "燃ᶠ",
+    "brul": "燃",
+    "fuzi": "聚变",
+    "semajn": "周"
+  },
+  "reason": "User adopts ligatur=结ᴸᵀ as a shared representative character for binding, medical ligature and typographical ligature. Preserve prior word decomposition and annotation meanings; do not change vrak, ekzempler, panak/ginseng or fixed legacy. Only the current exact root label ligatur changes."
+}

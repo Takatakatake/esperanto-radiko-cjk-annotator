@@ -1,0 +1,23 @@
+{
+ "schema_version": 1,
+ "review_date": "2026-10-16",
+ "scope": "Only two reviewed annotation cells already used by the shipped Ruby JSON. Preserve the historical transition/Phase 532 authority manifests unchanged.",
+ "changes": [
+  {
+   "language": "zh",
+   "csv": "Esperanto-Kanji-Ruby-ZH/app_data/世界语词根-中文注释对应列表.csv",
+   "old_csv_sha256": "13D248DACD526F7028A35BE28AA846E42FBBF17B718CE824A2AF7D22BC1903E6",
+   "new_csv_sha256": "6B8255B364F8D7D8D76A8D32FC4B1F931E24DC2D8ACCAEBFA244107814C723AC",
+   "old_row": "akuzativ,対格",
+   "new_row": "akuzativ,宾格"
+  },
+  {
+   "language": "ko",
+   "csv": "Esperanto-Kanji-Ruby-KO/app_data/에스페란토 어근-한국어 번역 루비 대응 목록.csv",
+   "old_csv_sha256": "29383FEB4A852818F3BEA424E65215A72FD28B302A3E38FEE1CC25599AC6F307",
+   "new_csv_sha256": "A5A2BA458907D5B6A3512BD7FE5D6A9C7BB6D6A84A1B23DC6652A32A0FB9866E",
+   "old_row": "um,없음",
+   "new_row": "um,다의적"
+  }
+ ]
+}

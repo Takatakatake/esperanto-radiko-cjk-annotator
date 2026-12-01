@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "assignments": {
+    "ŝtip": {
+      "before": "圆木",
+      "after": "木块"
+    },
+    "pensi": {
+      "before": "养老",
+      "after": "年金"
+    },
+    "sankci": {
+      "before": "制裁",
+      "after": "裁ˢ"
+    }
+  },
+  "user_approved": true,
+  "date": "2026-10-24",
+  "preserve": [
+    "all decomposition keys",
+    "annotations",
+    "fixed legacy",
+    "all non-target identifiers",
+    "custom JSON behavior"
+  ]
+}

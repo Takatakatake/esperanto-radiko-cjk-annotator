@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "assignments": {
+    "eglanteri": {
+      "before": "草ᴱᴬ",
+      "after": "玫ᴱ"
+    },
+    "ocelot": {
+      "before": "兽ᴼᶜ",
+      "after": "猫ᴼ"
+    },
+    "skvaten": {
+      "before": "鱼ˢⱽ",
+      "after": "鲨ˢᵀ"
+    },
+    "larici": {
+      "before": "木ᴸᴿ",
+      "after": "松ᴸ"
+    },
+    "pterop": {
+      "before": "兽ᴾᵀ",
+      "after": "蝠ᴾᵀ"
+    },
+    "valabi": {
+      "before": "兽ⱽᴸ",
+      "after": "袋鼠ⱽ"
+    },
+    "filatel": {
+      "before": "邮ᶠ",
+      "after": "集邮"
+    },
+    "filateli": {
+      "before": "邮ᶠᴵ",
+      "after": "集邮ᶠᴵ"
+    }
+  },
+  "reason": "Use the existing rose, cat, shark, pine, bat and kangaroo characters for the identified taxa. For both philately roots use 集邮 (stamp collecting). Preserve earlier readings, distinctions, root boundaries and learning annotations."
+}

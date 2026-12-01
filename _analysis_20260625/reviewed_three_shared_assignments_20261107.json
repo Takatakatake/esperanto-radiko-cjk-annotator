@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-07",
+  "assignments": {
+    "kompuls": {
+      "before": "逼",
+      "after": "迫ᴷ"
+    },
+    "langvor": {
+      "before": "倦",
+      "after": "疲ᴸᴺ"
+    },
+    "setl": {
+      "before": "居",
+      "after": "住ˢ"
+    }
+  },
+  "preserved": {
+    "persekut": "迫",
+    "opres": "迫ᴼ",
+    "lac": "疲",
+    "loĝ": "住",
+    "domicil": "住所",
+    "aŭtokton": "原住",
+    "rikan": "讥",
+    "sponsor": "援",
+    "streb": "努ˢ",
+    "vind": "包ⱽ",
+    "steg": "支ˢ",
+    "fotel": "肘椅",
+    "deprim": "消沉"
+  },
+  "rationale": {
+    "kompuls": "Share 迫 for compelling performance of duties with persekut/opres; preserve annotations and remove exclusive 逼, 12 to 8 strokes.",
+    "langvor": "Share 疲 with lac, preserving cause-unspecified languor and mental/physical low energy in annotations; remove exclusive 倦, 10 to 10 strokes.",
+    "setl": "Share 住 with loĝ/domicil/aŭtokton, preserving a group settling in a new place in annotations; remove exclusive 居, 8 to 7 strokes."
+  },
+  "invariants": [
+    "fixed legacy unchanged",
+    "all original annotations unchanged",
+    "all rule keys and segmentation unchanged",
+    "only three exact root-labelled kanji displays change",
+    "no existing bare owner or outside identifier changes",
+    "rikan and sponsor remain unchanged"
+  ]
+}

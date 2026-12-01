@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-15",
+  "assignments": {
+    "rekrut": {
+      "before": "征募",
+      "after": "新兵"
+    }
+  },
+  "preserved": {
+    "ego": "我ᴱ",
+    "egoist": "我ᴱ家",
+    "klorofil": "叶绿",
+    "nov": "新",
+    "soldat": "兵",
+    "milit": "战",
+    "varb": "募",
+    "ven": "来"
+  },
+  "reason": "Explicit user adoption: rekrut is a new military recruit (also a new member), so 新兵 makes the person noun clear rather than the act of recruitment 征募. Reuse existing 新 and 兵; preserve original glosses, root segmentation, identifiers, fixed legacy, and old 征募 reverse compatibility.",
+  "invariants": [
+    "fixed legacy frozen",
+    "annotations unchanged",
+    "all rule keys, order and placeholders unchanged",
+    "runtime modules and user JSON handling unchanged",
+    "ego exact helper and augmentative protection, ven and svarmaj reviewed fixes preserved"
+  ]
+}

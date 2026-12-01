@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-06",
+  "assignments": {
+    "slum": {
+      "before": "贫窟",
+      "after": "贫区"
+    },
+    "mastik": {
+      "before": "腻子",
+      "after": "胶ᴹ"
+    },
+    "ekspektor": {
+      "before": "咳痰",
+      "after": "咳出"
+    },
+    "kokle": {
+      "before": "耳蜗",
+      "after": "耳螺"
+    }
+  },
+  "preserved": {
+    "glu": "胶",
+    "tus": "咳",
+    "helik": "螺ᴴ",
+    "ŝraŭb": "螺",
+    "hibisk": "芙",
+    "eŭfori": "快ᴱ",
+    "sofism": "伪辩"
+  },
+  "rationale": {
+    "slum": "Prefer the poor district image and shared 区; preserve slum and poor urban housing meaning in annotations. Remove exclusive 窟.",
+    "mastik": "Use existing shared 胶 for resin, binding and putty/filler; remove exclusive 腻. Preserve original detailed meanings and short annotations.",
+    "ekspektor": "咳 contributes coughing and 出 expulsion. Preserve the mucus/phlegm object in original annotations. Remove exclusive 痰.",
+    "kokle": "耳 locates the organ; 螺 supplies spiral shape and shares with helik, whose PIV sense 2 is kokleo. User explicitly accepts four additional strokes. Preserve anatomical cochlea meaning."
+  },
+  "invariants": [
+    "fixed legacy unchanged",
+    "all original annotations unchanged",
+    "all rule keys and segmentation unchanged",
+    "only four exact root-labelled kanji displays change",
+    "no existing bare owner or outside identifier changes"
+  ]
+}

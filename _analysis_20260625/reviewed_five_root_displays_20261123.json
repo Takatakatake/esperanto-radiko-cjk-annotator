@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-23",
+  "assignments": {
+    "impertinent": {
+      "before": "放肆",
+      "after": "无礼"
+    },
+    "supermarkt": {
+      "before": "市ˢ",
+      "after": "超市"
+    },
+    "manat": {
+      "before": "兽ᴹᴬ",
+      "after": "海牛"
+    },
+    "dugong": {
+      "before": "兽ᴰᴳ",
+      "after": "海牛ᴰ"
+    },
+    "rosmar": {
+      "before": "海豹ᴿ",
+      "after": "海象"
+    }
+  },
+  "reason": "The approved bare root displays identify rudeness, supermarkets, manatees and walruses. Dugong shares the manatee base with its own root identifier. Productive compounds retain their independent segments."
+}

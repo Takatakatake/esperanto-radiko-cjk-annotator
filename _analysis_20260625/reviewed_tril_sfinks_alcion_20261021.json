@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "assignments": {
+    "tril": {
+      "before": "颤歌",
+      "after": "颤音"
+    },
+    "sfinks": {
+      "before": "狮面",
+      "after": "人面狮"
+    },
+    "alcion": {
+      "before": "翠鸟",
+      "after": "鸟ᴬᴸ"
+    },
+    "alced": {
+      "before": "鸟ᴬᴸ",
+      "after": "鸟ᴬᴰ"
+    }
+  },
+  "user_approved": true,
+  "date": "2026-10-21",
+  "preserve": [
+    "all decomposition keys",
+    "annotations",
+    "fixed legacy",
+    "grifel",
+    "brav",
+    "frivol",
+    "animal"
+  ],
+  "identifier_followup": [
+    "alced"
+  ]
+}

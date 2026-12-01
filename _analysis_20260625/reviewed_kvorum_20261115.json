@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-15",
+  "assignments": {
+    "kvorum": {
+      "before": "足数",
+      "after": "够数"
+    }
+  },
+  "preserved": {
+    "sufiĉ": "够",
+    "pied": "足",
+    "ŝaŭm": "泡",
+    "ampol": "泡ᴬ",
+    "bobel": "泡ᴮ",
+    "infuz": "泡ᴵ",
+    "blaz": "泡ᴮᴸ",
+    "efervesk": "泡ᴱ",
+    "grenat": "榴石",
+    "rekrut": "新兵",
+    "ego": "我ᴱ",
+    "egoist": "我ᴱ家",
+    "klorofil": "叶绿",
+    "ven": "来"
+  },
+  "reason": "Explicit final user adoption after comparison: kvorum is the minimum number of members present required for valid decisions. 够数 uses the sufficient-quantity sense of 够 shared with sufiĉ; user explicitly rejects 足 in this sense. It is a mnemonic assignment, not a claim that 够数 is the formal Chinese term. Preserve original identifiers, glosses, decomposition, fixed legacy, custom JSON handling, and old 足数 inverse alias.",
+  "invariants": [
+    "fixed legacy frozen",
+    "annotations unchanged",
+    "all rule keys, order and placeholders unchanged",
+    "runtime modules and user JSON handling unchanged",
+    "ego exact helper and augmentative protection, ven and svarmaj reviewed fixes preserved",
+    "prior ŝaŭm/ampol and all other identifiers preserved"
+  ],
+  "authorization_history": {
+    "earlier_preparation": "Paused before product apply because adoption was not yet final.",
+    "final_adoption": "2026-11-15 explicit user choice kvorum=够数; implementation resumed.",
+    "rejected_assignment_character": "足 in the quorum sense; this does not change pied=足."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "approved_at": "2026-10-29",
+  "assignments": {
+    "fuz": {
+      "before": "信管",
+      "after": "燃ᶠᶻ"
+    }
+  },
+  "preserved": {
+    "fuel": "燃ᶠ",
+    "brul": "燃",
+    "fuzi": "聚变",
+    "stal": "畜棚",
+    "knedlik": "面团",
+    "dizel": "柴油",
+    "disel": "柴油ᴰˢ",
+    "semajn": "周"
+  },
+  "reason": "User adopts the shared fire/burning character for fuz while retaining fuel=燃ᶠ and brul=燃. Canonical priority keeps fuel ownership and gives fuz=燃ᶠᶻ. Preserve all decomposition boundaries, annotation meanings, fixed legacy and custom JSON. In particular ordinary fuzi=fuz+i and localized @fuzi@=fuzi (nuclear fusion) remain distinct."
+}

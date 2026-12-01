@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-23",
+  "assignments": {
+    "universitat": {
+      "before": "学ᵁ",
+      "after": "大学"
+    },
+    "boac": {
+      "before": "鹿ᴮ",
+      "after": "驯鹿ᴮ"
+    },
+    "karibu": {
+      "before": "兽ᴷᴿ",
+      "after": "驯鹿ᴷ"
+    }
+  },
+  "preserved": {
+    "rangifer": "驯鹿"
+  },
+  "reason": "Represent a university by its recognized Chinese and Japanese name. Use the same reindeer spelling for Rangifer, boaco and karibuo, keeping rangifer unmarked and distinguishing the two other roots."
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-10-17",
+  "description": "User-approved las reassignment and canonical identifier consequence. Preserve all other roots, decompositions, rule keys, placeholders and order.",
+  "private_baseline": "4c16c8937c601fdc149ccb8cbba1b6085cc94692",
+  "public_baseline": "130d168d9cd0a04b9d91b65bdbf1a3b72a820f6d",
+  "assignments": {
+    "las": {"before": "留", "after": "放"},
+    "emancip": {"before": "放", "after": "放ᴱ"}
+  },
+  "unchanged_roots": ["ananas", "prioritat", "impertinent", "lasagn", "last", "lastr", "laser", "klas", "glas", "elast", "semajn", "sem", "ŝak", "ist", "kist"],
+  "unchanged_tracks": ["JA annotation ruby", "ZH annotation ruby", "KO annotation ruby"],
+  "notes": [
+    "Canonical identifier calculation confirmed las=放 and emancip=放ᴱ; all other identifiers unchanged.",
+    "This is a reviewed transformation after historical generation inputs; historical manifests remain frozen.",
+    "The ordinary resync and Kanji generator invoke the same transformation so old pinned inputs cannot restore the superseded assignments.",
+    "This review does not certify the currently blocked historical full-regeneration pipeline."
+  ]
+}

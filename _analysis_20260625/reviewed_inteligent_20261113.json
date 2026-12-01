@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-13",
+  "assignments": {
+    "inteligent": {
+      "before": "聪",
+      "after": "智ᴵᴳ"
+    }
+  },
+  "preserved": {
+    "saĝ": "智",
+    "sprit": "智ˢᴾ",
+    "intelekt": "智ᴵ",
+    "teozof": "神智",
+    "inund": "淹",
+    "diluv": "洪",
+    "admir": "赏",
+    "aprez": "赏ᴬᴾ",
+    "arorut": "葛",
+    "pivot": "轴ᴾ",
+    "piruet": "旋ᴾ"
+  },
+  "reason": "Explicit user adoption of inteligent=智ᴵᴳ. 智 represents comprehension and intelligent thought and is already shared by saĝ, sprit, intelekt and teozof. Remove dedicated 聪, reduce base-character strokes from 15 to 12; identifier algorithm unchanged. inund/diluv remain unchanged pending further discussion.",
+  "invariants": [
+    "legacy frozen",
+    "learning annotations unchanged",
+    "all rule/decomposition keys unchanged",
+    "user JSON handling unchanged",
+    "occurrence-sense helper and data unchanged"
+  ]
+}

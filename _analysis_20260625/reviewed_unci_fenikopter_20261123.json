@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-23",
+  "assignments": {
+    "unci": {
+      "before": "兽ᵁᶜ",
+      "after": "豹ᵁ"
+    },
+    "fenikopter": {
+      "before": "鸟ᶠᴾ",
+      "after": "火烈鸟ᶠᴱ"
+    }
+  },
+  "preserved": {
+    "panter": "豹",
+    "leopard": "豹ᴸ",
+    "flameng": "火烈鸟",
+    "fenikur": "鸟ᶠᴺ",
+    "fajr": "火",
+    "intens": "烈",
+    "neĝ": "雪"
+  },
+  "reason": "Use the same leopard character family for the snow leopard and the same established Chinese flamingo name for synonymous bird roots. Retain bare 火烈鸟 for flameng and both historical root displays as reverse aliases."
+}

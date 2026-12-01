@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "assignments": {
+    "centimetr": {
+      "before": "厘ᶜᴹ",
+      "after": "厘米"
+    },
+    "mikoriz": {
+      "before": "菌ᴹᶻ",
+      "after": "菌根"
+    },
+    "ding": {
+      "before": "兽ᴰ",
+      "after": "犬ᴰᴺ"
+    }
+  },
+  "reason": "Use centi plus metre (厘米), fungus plus root (菌根), and the Australian wild dog (犬ᴰᴺ). Keep independent pneŭmoni as 肺ᴾᴵ, pneŭmonit as 肺ᴾᴺ炎ᵀ and all existing decompositions and glosses."
+}

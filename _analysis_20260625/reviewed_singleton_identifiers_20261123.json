@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-23",
+  "assignments": {
+    "otari": {
+      "before": "海狮ᴼ",
+      "after": "海狮"
+    },
+    "pakiderm": {
+      "before": "厚皮ᴾᴷ",
+      "after": "厚皮"
+    },
+    "polen": {
+      "before": "花粉ᴾᴸ",
+      "after": "花粉"
+    },
+    "hektar": {
+      "before": "百亩ᴴ",
+      "after": "百亩"
+    },
+    "tripanosom": {
+      "before": "原兽ᵀ",
+      "after": "原兽"
+    },
+    "deism": {
+      "before": "神主义ᴰ",
+      "after": "神主义"
+    },
+    "deist": {
+      "before": "神家ᴰ",
+      "after": "神家"
+    },
+    "dodekaedr": {
+      "before": "十二面ᴱᴰ",
+      "after": "十二面ᴱ"
+    },
+    "kseroftalmi": {
+      "before": "干ᴷ目ᴼᶠᴷ",
+      "after": "干ᴷ目ᴼᶠ"
+    },
+    "metapsiki": {
+      "before": "超ᴹ心ᴾˢᴹ",
+      "after": "超ᴹ心ᴾˢ"
+    },
+    "pedofili": {
+      "before": "童ᴾ爱ᶠᴾ",
+      "after": "童ᴾ爱ᶠ"
+    },
+    "polifoni": {
+      "before": "多ᴾ声ᶠᴼᴾ",
+      "after": "多ᴾ声ᶠᴼ"
+    },
+    "polipodi": {
+      "before": "多ᴾ足ᴾᴼᴾ",
+      "after": "多ᴾ足ᴾᴼ"
+    },
+    "polenolog": {
+      "before": "花粉ᴾᴸ学家",
+      "after": "花粉学家"
+    },
+    "polenologi": {
+      "before": "花粉ᴾᴸ学ᴸᴳ",
+      "after": "花粉学ᴸᴳ"
+    },
+    "polenoz": {
+      "before": "花粉ᴾᴸ症ᴼ",
+      "after": "花粉症ᴼ"
+    }
+  },
+  "reason": "A sole independently assigned root owns its bare display. Components retain their own identifiers and productive compounds retain their ordinary segmentation. Remove the inherited pollen tag in three derivative displays."
+}

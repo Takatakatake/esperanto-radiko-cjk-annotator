@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-12",
+  "assignments": {
+    "vermiĉel": {
+      "before": "粉丝",
+      "after": "细面"
+    },
+    "pivot": {
+      "before": "旋ᴾ",
+      "after": "轴ᴾ"
+    },
+    "piruet": {
+      "before": "旋ᴾᴿ",
+      "after": "旋ᴾ"
+    }
+  },
+  "preserved": {
+    "ŝutr": "百叶窗",
+    "aks": "轴",
+    "invit": "招",
+    "nefrit": "肾ᴺ炎ᵀ",
+    "nekromanci": "招魂"
+  },
+  "reason": "Explicit adoption of vermiĉel=细面 and pivot=轴ᴾ; piruet identifier becomes 旋ᴾ under the existing algorithm. ŝutr=百叶窗 explicitly retained.",
+  "invariants": [
+    "legacy frozen",
+    "learning annotations unchanged",
+    "all rule/decomposition keys unchanged",
+    "user JSON handling unchanged",
+    "occurrence-sense helper and data unchanged"
+  ]
+}

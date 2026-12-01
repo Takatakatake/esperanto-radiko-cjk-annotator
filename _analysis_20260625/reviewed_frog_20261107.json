@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-07",
+  "assignments": {
+    "frog": {
+      "before": "辙叉",
+      "after": "轨叉"
+    }
+  },
+  "preserved": {
+    "top": "帆楼",
+    "rel": "轨",
+    "fork": "叉",
+    "podi": "台",
+    "vel": "帆",
+    "infest": "侵ᴵᶠ",
+    "lind": "娇",
+    "tard": "迟",
+    "rikan": "讥",
+    "sponsor": "援"
+  },
+  "rationale": {
+    "frog": "Rails and crossing shape: share existing 轨 with rel/trak, retain 叉, reduce 19 to 9 strokes and one exclusive character 辙. User explicitly adopted after considering established Chinese 辙叉.",
+    "top": "User explicitly retains 帆楼 because the elevated structure recalls English top; do not adopt 帆台."
+  },
+  "invariants": [
+    "fixed legacy unchanged",
+    "all original annotations unchanged",
+    "all rule keys and segmentation unchanged",
+    "only frog root-labelled displays change",
+    "top and Greek -top- stay distinct and unchanged",
+    "existing identifiers unchanged"
+  ]
+}

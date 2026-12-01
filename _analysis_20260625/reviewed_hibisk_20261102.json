@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-02",
+  "assignments": {
+    "hibisk": {
+      "before": "芙蓉",
+      "after": "芙"
+    }
+  },
+  "preserved": {
+    "eŭfori": "快ᴱ",
+    "sofism": "伪辩",
+    "agrabl": "快",
+    "alegr": "快ᴬᴸ",
+    "fals": "伪",
+    "pseŭdo": "伪ᴾ"
+  },
+  "rationale": {
+    "hibisk": "Retain 芙 as the representative character of the existing name 芙蓉 and its plant radical. Reduce 20 to 7 strokes and remove dedicated 蓉. 芙 remains used by one root; preserve the Hibiscus-genus meaning, annotations and segmentation."
+  },
+  "invariants": [
+    "fixed legacy unchanged",
+    "annotation meanings unchanged",
+    "decomposition and rule keys unchanged",
+    "only exact root-labelled hibisk kanji display changes",
+    "all other candidates remain review-only"
+  ]
+}

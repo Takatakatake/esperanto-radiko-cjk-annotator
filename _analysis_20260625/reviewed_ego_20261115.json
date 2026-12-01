@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-14",
+  "assignments": {
+    "ego": {
+      "before": "吾",
+      "after": "我ᴱ"
+    },
+    "egoist": {
+      "before": "己ᴱ",
+      "after": "我ᴱ家"
+    }
+  },
+  "preserved": {
+    "klorofil": "叶绿",
+    "mi": "我",
+    "atm": "我ᴬ",
+    "ni": "我们",
+    "si": "己",
+    "propr": "己ᴾ",
+    "propriet": "己ᴾᵀ"
+  },
+  "reason": "Explicit user adoption: ego shares 我 with existing self/I assignments; egoist uses ego+ist as 我ᴱ家. Keep klorofil=叶绿. Preserve source segmentation and annotations, fixed legacy and old 吾 inverse compatibility.",
+  "invariants": [
+    "fixed legacy frozen",
+    "annotations unchanged",
+    "all rule keys, order and placeholders unchanged",
+    "user JSON handling unchanged",
+    "ven and svarmaj reviewed fixes preserved"
+  ],
+  "release_id": "ego-20261115"
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "assignments": {
+    "dafodil": {
+      "before": "草ᴰᶠ",
+      "after": "水仙ᴰ"
+    },
+    "pumili": {
+      "before": "木ᴾᴹ",
+      "after": "松ᴾᴹ"
+    },
+    "labrusk": {
+      "before": "草ᴸᴮ",
+      "after": "葡ᴸ"
+    },
+    "kontralt": {
+      "before": "女低",
+      "after": "女低音"
+    }
+  },
+  "reason": "Share the narcissus, mountain pine and grape assignments with their relatives; identify the contralto singing voice by 音."
+}

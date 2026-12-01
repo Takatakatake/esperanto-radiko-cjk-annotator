@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "approved_at": "2026-10-25",
+  "assignments": {
+    "almenaŭ": {
+      "before": "至ᴬ",
+      "after": "至少"
+    },
+    "forniks": {
+      "before": "脑弓",
+      "after": "拱ᶠ"
+    },
+    "karen": {
+      "before": "龙骨ᴷᴿ",
+      "after": "船底"
+    },
+    "naŭz": {
+      "before": "呕",
+      "after": "恶心"
+    }
+  },
+  "preserved": {
+    "ŝagrin": "鲨皮"
+  },
+  "reason": "User adoption after meaning, character reuse, strokes and identifier trial review; annotations/decomposition/legacy unchanged."
+}

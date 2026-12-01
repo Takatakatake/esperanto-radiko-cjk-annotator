@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "assignments": {
+    "kastane": {
+      "before": "木ᴷᴬˢ",
+      "after": "栗ᴷˢ"
+    },
+    "hipermetrop": {
+      "before": "远ᴴ",
+      "after": "远视"
+    },
+    "kalson": {
+      "before": "裤ᴷ",
+      "after": "内裤"
+    },
+    "streptopeli": {
+      "before": "鸟ˢᴱ",
+      "after": "鸽ˢ"
+    }
+  },
+  "reason": "Use栗 for Castanea, 远视 for farsightedness, 内裤 for underpants and 鸽 for Streptopelia doves. Retain the existing readings and glosses of miop and tron."
+}

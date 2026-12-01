@@ -21,6 +21,10 @@ import no_worsening_audit as boundary_audit
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 DEFAULT_MANIFEST = HERE / "_fake_coarse_transition_app_review.json"
+LOCALIZED_CSV_REVIEW = HERE / "_localized_csv_review_20261016.json"
+LOCALIZED_CSV_REVIEW_SHA256 = (
+    "36A3489CC5F20D089196E3AAB221A0871B1856C5B3AD06135145374B81F07F85"
+)
 TRANSITION_MANIFEST = HERE / "_fake_coarse_transition_review.json"
 FAKE_AUTHORITY_MANIFEST = (
     HERE / "_phase513_fake_coarse_reference_manifest.json"
@@ -115,6 +119,185 @@ def transition_by_surface():
     for row in payload["entries"]:
         rows[row["surface"]].append(row)
     return payload, rows
+
+
+
+FRAJ_CSV_REVIEW = HERE / "_fraj_localized_csv_review_20261017.json"
+FRAJ_CSV_REVIEW_SHA256 = "8C7B44A914EE4D5E268815CE6D4E3697342123F754B4BE29EF380DA335C321DA"
+
+def normalize_reviewed_fraj_sources(current, reviewed_source_bytes=None):
+    raw=FRAJ_CSV_REVIEW.read_bytes()
+    if sha256_bytes(raw)!=FRAJ_CSV_REVIEW_SHA256:
+        raise ValueError("fraj CSV review manifest identity changed")
+    changes=json.loads(raw)["changes"]
+    normalized={language:dict(identity) for language,identity in current.items()}
+    source_bytes={}
+    for change in changes:
+        identity=normalized.get(change["language"],{})
+        if identity.get("csv_sha256")!=change["new_csv_sha256"]:continue
+        if identity.get("csv")!=change["csv"]:
+            raise ValueError("transition localized CSV identity changed outside reviewed cells")
+        try:raw=(reviewed_source_bytes or {}).get(change["csv"]) or (ROOT/change["csv"]).read_bytes()
+        except OSError as exc:raise ValueError("reviewed localized CSV changed during validation") from exc
+        if sha256_bytes(raw)!=change["new_csv_sha256"]:
+            raise ValueError("reviewed localized CSV changed during validation")
+        lines=raw.splitlines(keepends=True);old=change["old_row"].encode("utf-8");new=change["new_row"].encode("utf-8")
+        matches=[i for i,line in enumerate(lines) if line.rstrip(b"\r\n")==new]
+        if len(matches)!=1:raise ValueError("reviewed fraj CSV row is not unique")
+        i=matches[0];lines[i]=old+lines[i][len(new):];prior=b"".join(lines)
+        if sha256_bytes(prior)!=change["old_csv_sha256"]:
+            raise ValueError("reviewed localized CSV reverse patch differs from historical bytes")
+        identity["csv_sha256"]=change["old_csv_sha256"]
+        source_bytes[change["csv"]]=prior
+    return normalized,source_bytes
+
+
+NOF_CSV_REVIEW = HERE / "_nostalgi_onk_fortres_localized_csv_review_20261017.json"
+NOF_CSV_REVIEW_SHA256 = "B954A8F997B5D1D7F2590B9125119B9A680B6830619305F6B1A3F432CA8A5986"
+
+def normalize_reviewed_nof_sources(current, reviewed_source_bytes=None):
+    raw=NOF_CSV_REVIEW.read_bytes()
+    if sha256_bytes(raw)!=NOF_CSV_REVIEW_SHA256:
+        raise ValueError("nostalgi/onk/fortres CSV review manifest identity changed")
+    normalized={language:dict(identity) for language,identity in current.items()}
+    source_bytes={}
+    for change in json.loads(raw)["changes"]:
+        identity=normalized.get(change["language"],{})
+        if identity.get("csv_sha256")!=change["new_csv_sha256"]:continue
+        if identity.get("csv")!=change["csv"]:
+            raise ValueError("transition localized CSV identity changed outside reviewed cells")
+        try:raw=(reviewed_source_bytes or {}).get(change["csv"]) or (ROOT/change["csv"]).read_bytes()
+        except OSError as exc:raise ValueError("reviewed localized CSV changed during validation") from exc
+        if sha256_bytes(raw)!=change["new_csv_sha256"]:
+            raise ValueError("reviewed localized CSV changed during validation")
+        lines=raw.splitlines(keepends=True)
+        for cell in change["cells"]:
+            old=cell["old_row"].encode("utf-8");new=cell["new_row"].encode("utf-8")
+            matches=[i for i,line in enumerate(lines) if line.rstrip(b"\r\n")==new]
+            if len(matches)!=1:raise ValueError("reviewed root CSV row is not unique")
+            i=matches[0];lines[i]=old+lines[i][len(new):]
+        prior=b"".join(lines)
+        if sha256_bytes(prior)!=change["old_csv_sha256"]:
+            raise ValueError("reviewed localized CSV reverse patch differs from historical bytes")
+        identity["csv_sha256"]=change["old_csv_sha256"]
+        source_bytes[change["csv"]]=prior
+    return normalized,source_bytes
+
+SPERM_CSV_REVIEW = HERE / "_sperm_distinction_localized_csv_review_20261018.json"
+SPERM_CSV_REVIEW_SHA256 = "5225FE67F88ED2A7258034946D1F5D1AA5A660D6A708DF18C86626475449DE0D"
+
+DOT_GREFT_CSV_REVIEW = HERE / "_dot_greft_localized_csv_review_20261018.json"
+DOT_GREFT_CSV_REVIEW_SHA256 = "D95D1A5F5F99655C0EA3011137C4FC3F9E179AB37C8439B8F448E8F1CC4AF4A0"
+
+def normalize_reviewed_dot_greft_sources(current):
+    raw=DOT_GREFT_CSV_REVIEW.read_bytes()
+    if sha256_bytes(raw)!=DOT_GREFT_CSV_REVIEW_SHA256:raise ValueError("dot/greft CSV review manifest identity changed")
+    normalized={language:dict(identity) for language,identity in current.items()};source_bytes={}
+    for change in json.loads(raw)["changes"]:
+        identity=normalized.get(change["language"],{})
+        if identity.get("csv_sha256")!=change["new_csv_sha256"]:continue
+        if identity.get("csv")!=change["csv"]:raise ValueError("transition localized CSV identity changed outside reviewed cells")
+        try:raw=(ROOT/change["csv"]).read_bytes()
+        except OSError as exc:raise ValueError("reviewed localized CSV changed during validation") from exc
+        if sha256_bytes(raw)!=change["new_csv_sha256"]:raise ValueError("reviewed localized CSV changed during validation")
+        lines=raw.splitlines(keepends=True)
+        for cell in change["cells"]:
+            old=cell["old_row"].encode("utf-8");new=cell["new_row"].encode("utf-8")
+            matches=[i for i,line in enumerate(lines) if line.rstrip(b"\r\n")==new]
+            if len(matches)!=1:raise ValueError("reviewed root CSV row is not unique")
+            i=matches[0];lines[i]=old+lines[i][len(new):]
+        prior=b"".join(lines)
+        if sha256_bytes(prior)!=change["old_csv_sha256"]:raise ValueError("reviewed localized CSV reverse patch differs from historical bytes")
+        identity["csv_sha256"]=change["old_csv_sha256"];source_bytes[change["csv"]]=prior
+    return normalized,source_bytes
+
+def normalize_reviewed_sperm_sources(current, reviewed_source_bytes=None):
+    raw=SPERM_CSV_REVIEW.read_bytes()
+    if sha256_bytes(raw)!=SPERM_CSV_REVIEW_SHA256:
+        raise ValueError("sperm distinction CSV review manifest identity changed")
+    normalized={language:dict(identity) for language,identity in current.items()}
+    source_bytes={}
+    for change in json.loads(raw)["changes"]:
+        identity=normalized.get(change["language"],{})
+        if identity.get("csv_sha256")!=change["new_csv_sha256"]:continue
+        if identity.get("csv")!=change["csv"] or identity.get("csv_rows")!=change["new_csv_rows"]:
+            raise ValueError("transition localized CSV identity changed outside reviewed cells")
+        try:raw=(reviewed_source_bytes or {}).get(change["csv"]) or (ROOT/change["csv"]).read_bytes()
+        except OSError as exc:raise ValueError("reviewed localized CSV changed during validation") from exc
+        if sha256_bytes(raw)!=change["new_csv_sha256"]:
+            raise ValueError("reviewed localized CSV changed during validation")
+        lines=raw.splitlines(keepends=True)
+        for cell in change["cells"]:
+            old=cell["old_row"].encode("utf-8");new=cell["new_row"].encode("utf-8")
+            matches=[i for i,line in enumerate(lines) if line.rstrip(b"\r\n")==new]
+            if len(matches)!=1:raise ValueError("reviewed root CSV row is not unique")
+            i=matches[0];lines[i]=old+lines[i][len(new):]
+        for addition in change.get("appended_rows",[]):
+            value=addition.encode("utf-8")
+            matches=[i for i,line in enumerate(lines) if line.rstrip(b"\r\n")==value]
+            if len(matches)!=1:raise ValueError("reviewed appended CSV root is not unique")
+            lines.pop(matches[0])
+        prior=b"".join(lines)
+        if sha256_bytes(prior)!=change["old_csv_sha256"]:
+            raise ValueError("reviewed localized CSV reverse patch differs from historical bytes")
+        identity["csv_sha256"]=change["old_csv_sha256"]
+        identity["csv_rows"]=change["old_csv_rows"]
+        source_bytes[change["csv"]]=prior
+    return normalized,source_bytes
+
+def validate_localized_source_identity(expected, current):
+    """Keep frozen authority bytes while admitting only explicitly reviewed cells.
+
+    The new CSV must match its reviewed full-file hash, and reversing exactly
+    one reviewed row must reconstruct the historical full-file hash. Neither
+    root-count/path drift nor edits elsewhere in the CSV are accepted.
+    """
+    if expected == current:
+        return
+    if not isinstance(expected, dict) or not isinstance(current, dict):
+        raise ValueError("transition localized CSV identity is missing")
+    current, dot_greft_source_bytes = normalize_reviewed_dot_greft_sources(current)
+    current, sperm_source_bytes = normalize_reviewed_sperm_sources(current, dot_greft_source_bytes)
+    sperm_source_bytes = {**dot_greft_source_bytes, **sperm_source_bytes}
+    current, nof_source_bytes = normalize_reviewed_nof_sources(current, sperm_source_bytes)
+    nof_source_bytes = {**sperm_source_bytes, **nof_source_bytes}
+    current, fraj_source_bytes = normalize_reviewed_fraj_sources(current, nof_source_bytes)
+    fraj_source_bytes = {**nof_source_bytes, **fraj_source_bytes}
+    raw_review = LOCALIZED_CSV_REVIEW.read_bytes()
+    if sha256_bytes(raw_review) != LOCALIZED_CSV_REVIEW_SHA256:
+        raise ValueError("localized CSV review manifest identity changed")
+    review = json.loads(raw_review)
+    normalized = {language: dict(identity) for language, identity in current.items()}
+    for change in review["changes"]:
+        language = change["language"]
+        before, after = expected.get(language, {}), current.get(language, {})
+        if before == after:
+            continue
+        if (
+            before.get("csv") != change["csv"]
+            or after.get("csv") != change["csv"]
+            or before.get("csv_sha256") != change["old_csv_sha256"]
+            or after.get("csv_sha256") != change["new_csv_sha256"]
+        ):
+            raise ValueError("transition localized CSV identity changed outside reviewed cells")
+        raw = fraj_source_bytes.get(change["csv"])
+        if raw is None:
+            raw = (ROOT / change["csv"]).read_bytes()
+        if sha256_bytes(raw) != change["new_csv_sha256"]:
+            raise ValueError("reviewed localized CSV changed during validation")
+        lines = raw.splitlines(keepends=True)
+        old_row, new_row = change["old_row"].encode("utf-8"), change["new_row"].encode("utf-8")
+        matches = [index for index, line in enumerate(lines)
+                   if line.rstrip(b"\r\n") == new_row]
+        if len(matches) != 1:
+            raise ValueError("reviewed localized CSV row is not unique")
+        index = matches[0]
+        lines[index] = old_row + lines[index][len(new_row):]
+        if sha256_bytes(b"".join(lines)) != change["old_csv_sha256"]:
+            raise ValueError("reviewed localized CSV reverse patch differs from historical bytes")
+        normalized[language]["csv_sha256"] = change["old_csv_sha256"]
+    if normalized != expected:
+        raise ValueError("transition localized CSV identity changed outside reviewed cells")
 
 
 def build(audit_path):
@@ -287,8 +470,7 @@ def validate(payload):
     if len(entries) != 85 or len({row.get("surface") for row in entries}) != 85:
         raise ValueError("transition app review must contain exactly 85 surfaces")
     root_sets, gloss_sources = localized_root_sets()
-    if payload.get("localized_sources") != gloss_sources:
-        raise ValueError("transition localized CSV identity changed")
+    validate_localized_source_identity(payload.get("localized_sources"), gloss_sources)
     explicit_used = set()
     for row in entries:
         surface = row.get("surface")
@@ -355,6 +537,18 @@ def main(argv=None):
     mode.add_argument("--check", action="store_true")
     args = parser.parse_args(argv)
     if args.write_from_audit:
+        # build() records the current CSV identities. After a reviewed CSV
+        # update, persisting that payload would rewrite the frozen authority
+        # hash expected by Phase 532. The adapter licenses read-only checks,
+        # not a new historical manifest, even when --manifest names a copy.
+        historical_sources = load_json(DEFAULT_MANIFEST).get("localized_sources")
+        _roots, current_sources = localized_root_sets()
+        validate_localized_source_identity(historical_sources, current_sources)
+        if historical_sources != current_sources:
+            raise ValueError(
+                "historical app-review manifest is frozen after reviewed CSV "
+                "changes; use --check instead of --write-from-audit"
+            )
         payload = build(args.write_from_audit.resolve())
         validate(payload)
         atomic_json_dump(args.manifest, payload, indent=1)

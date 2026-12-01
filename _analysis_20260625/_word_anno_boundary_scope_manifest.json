@@ -6,12 +6,12 @@
   "ko"
  ],
  "expected_key_counts": {
-  "ja": 49317,
-  "zh": 49356,
-  "ko": 49356
+  "ja": 49325,
+  "zh": 49364,
+  "ko": 49364
  },
- "authority_keys": 49356,
- "authority_sha256": "386FD7889E2074271D619D526F510F5FB9712964E51410145F30D7AA5F2B83A3",
+ "authority_keys": 49364,
+ "authority_sha256": "08026D772898496F6F2EB8DE325F849565B63E69BADB399C84FAFF16295D9EC3",
  "expected_missing_by_language": {
   "ja": [
    "anstataŭ",
@@ -57,5 +57,5 @@
   "zh": [],
   "ko": []
  },
- "note": "Boundary keys/pieces are shared authority; gloss values remain language-local and are intentionally not hashed here."
+ "note": "Boundary keys/pieces are shared authority; gloss values remain language-local and are intentionally not hashed here. Approved 2026-11-01: seven context annotations distinguish tense as from ace; existing boundaries unchanged."
 }

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-13",
+  "assignments": {
+    "admir": {
+      "before": "佩",
+      "after": "赏"
+    },
+    "aprez": {
+      "before": "赏",
+      "after": "赏ᴬᴾ"
+    }
+  },
+  "preserved": {
+    "arorut": "葛",
+    "aprec": "赏ᴬᶜ",
+    "gratifik": "赏ᴳ",
+    "gratif": "赏ᴳᴿ",
+    "gratifikaci": "赏ᴳᶜ",
+    "vermiĉel": "细面",
+    "pivot": "轴ᴾ",
+    "piruet": "旋ᴾ",
+    "ŝutr": "百叶窗",
+    "nefrit": "肾ᴺ炎ᵀ"
+  },
+  "reason": "Explicit adoption of admir=赏; aprez receives 赏ᴬᴾ under the unchanged identifier algorithm. Appreciation and admiration may share 赏; dedicated 佩 is removed despite four extra strokes. arorut=葛 explicitly retained.",
+  "invariants": [
+    "legacy frozen",
+    "learning annotations unchanged",
+    "all rule/decomposition keys unchanged",
+    "user JSON handling unchanged",
+    "occurrence-sense helper and data unchanged"
+  ]
+}

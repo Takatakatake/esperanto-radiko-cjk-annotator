@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "approved_at": "2026-10-26",
+  "assignments": {
+    "sozi": {
+      "before": "替身",
+      "after": "肖ˢ"
+    },
+    "fobi": {
+      "before": "症",
+      "after": "怕ᶠ"
+    },
+    "fob": {
+      "before": "怕ᶠ",
+      "after": "怕ᶠᴼ"
+    },
+    "simptom": {
+      "before": "症ˢ",
+      "after": "症"
+    },
+    "agorafobi": {
+      "before": "场ᴬ症",
+      "after": "场ᴬ怕ᶠ"
+    },
+    "hidrofobi": {
+      "before": "水ᴴ症",
+      "after": "水ᴴ怕ᶠ"
+    },
+    "ksenofobi": {
+      "before": "外ᴷˢ症",
+      "after": "外ᴷˢ怕ᶠ"
+    },
+    "hidrofob": {
+      "before": "水ᴴ怕ᶠ",
+      "after": "水ᴴ怕ᶠᴼ"
+    },
+    "ksenofob": {
+      "before": "外ᴷˢ怕ᶠ",
+      "after": "外ᴷˢ怕ᶠᴼ"
+    },
+    "simptomologi": {
+      "before": "症ˢ学ᴸᴳ",
+      "after": "症学ᴸᴳ"
+    }
+  },
+  "preserved": {
+    "paprik": "甜椒",
+    "sokl": "墩",
+    "piedestal": "墩ᴾ",
+    "postament": "墩ᴾˢ",
+    "falĉ": "收割",
+    "serp": "割",
+    "portret": "肖",
+    "tim": "怕",
+    "grifel": "石笔",
+    "semajn": "周"
+  },
+  "reason": "User adopts sozi=肖ˢ and fobi=怕ᶠ. Existing priority algorithm moves fob to 怕ᶠᴼ and simptom to 症; six canonical mirror roots follow existing decompositions. Preserve all root boundaries, all annotation meanings, fixed legacy and custom JSON. No intermediate edition or alias. Paprik, all three pedestal roots and falĉ remain unchanged."
+}

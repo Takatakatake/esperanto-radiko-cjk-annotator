@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "approved_at": "2026-10-26",
+  "assignments": {
+    "klarion": {
+      "before": "嘹",
+      "after": "军号"
+    }
+  },
+  "preserved": {
+    "numer": "号",
+    "fanfar": "号角",
+    "trumpet": "小号",
+    "grifel": "石笔",
+    "semajn": "周"
+  },
+  "reason": "User adopts klarion=军号: emphasize its typical military signaling use without narrowing the original broad brass-wind-instrument annotation. 15 to 11 body strokes; existing 军/号; remove unique 嘹. Preserve every other root, identifier, decomposition, annotation, engine, fixed legacy and custom JSON. No intermediate edition or alias."
+}

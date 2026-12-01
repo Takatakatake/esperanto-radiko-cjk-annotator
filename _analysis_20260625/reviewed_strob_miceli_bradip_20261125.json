@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-25",
+  "assignments": {
+    "strob": {
+      "before": "木ˢᵀ",
+      "after": "松ˢ"
+    },
+    "miceli": {
+      "before": "菌ᴹᴱ",
+      "after": "菌丝体"
+    },
+    "bradip": {
+      "before": "兽ᴮᴿ",
+      "after": "树懒ᴮ"
+    }
+  },
+  "reason": "Recognize a pine species, the fungal mycelium and the synonym of ake, retaining their existing morpheme boundaries."
+}

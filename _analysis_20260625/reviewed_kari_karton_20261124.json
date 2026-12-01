@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-24",
+  "assignments": {
+    "kari": {
+      "before": "蛀牙",
+      "after": "虫牙"
+    },
+    "karton": {
+      "before": "板ᴷ",
+      "after": "纸板"
+    },
+    "kanin": {
+      "before": "齿ᴷ",
+      "after": "犬齿"
+    },
+    "tanka": {
+      "before": "歌ᵀ",
+      "after": "短歌"
+    },
+    "tenis": {
+      "before": "网ᵀ",
+      "after": "网球"
+    }
+  },
+  "reason": "Use the conventional spelling for caries and replace its dedicated character. Identify paperboard by its material, the canine by its tooth type, the Japanese fixed verse by its own name, and tennis by its established sport name."
+}

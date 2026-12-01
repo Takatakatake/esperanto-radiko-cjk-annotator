@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "assignments": {
+    "gosipi": {
+      "before": "草ᴳˢ",
+      "after": "棉ᴳ"
+    },
+    "kupres": {
+      "before": "木ᴷˢ",
+      "after": "柏ᴷ"
+    },
+    "desmod": {
+      "before": "兽ᴰˢ",
+      "after": "蝠ᴰ"
+    },
+    "stakis": {
+      "before": "草ˢᵀᴬ",
+      "after": "水苏ˢˢ"
+    },
+    "legend": {
+      "before": "传ᴸ",
+      "after": "读须"
+    }
+  },
+  "reason": "Share 棉 for the cotton genus, 柏 for Cupressus, 蝠 for vampire bats, and 水苏 with staki for its synonym stakis. Preserve the priority of staki, the botanical distinction from 紫苏 and the staki/oz/o decomposition. For legend, show the Latin etymology of legenda (things to be read), preserving its independent Esperanto root and gloss."
+}

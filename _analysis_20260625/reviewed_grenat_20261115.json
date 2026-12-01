@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-15",
+  "assignments": {
+    "grenat": {
+      "before": "石榴",
+      "after": "榴石"
+    }
+  },
+  "preserved": {
+    "granat": "榴",
+    "punik": "榴ᴾ",
+    "ŝton": "石",
+    "grenad": "手雷",
+    "rekrut": "新兵",
+    "ego": "我ᴱ",
+    "egoist": "我ᴱ家",
+    "klorofil": "叶绿",
+    "indign": "愤",
+    "konsol": "慰",
+    "ven": "来"
+  },
+  "reason": "Explicit user adoption: grenat is garnet, a mineral. Established name 榴石 places the mineral component 石 after 榴, avoiding the fruit sense of 石榴. Same 19 strokes and shared character inventory. Preserve granat/punik, all glosses, segmentation, identifiers, fixed legacy and old 石榴 reverse compatibility.",
+  "invariants": [
+    "fixed legacy frozen",
+    "annotations unchanged",
+    "all rule keys, order and placeholders unchanged",
+    "runtime modules and user JSON handling unchanged",
+    "ego exact helper and augmentative protection, ven and svarmaj reviewed fixes preserved"
+  ]
+}

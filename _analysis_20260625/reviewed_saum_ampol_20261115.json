@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-15",
+  "assignments": {
+    "ŝaŭm": {
+      "before": "沫",
+      "after": "泡"
+    },
+    "ampol": {
+      "before": "泡",
+      "after": "泡ᴬ"
+    }
+  },
+  "preserved": {
+    "sufiĉ": "够",
+    "grenat": "榴石",
+    "granat": "榴",
+    "punik": "榴ᴾ",
+    "ŝton": "石",
+    "grenad": "手雷",
+    "rekrut": "新兵",
+    "ego": "我ᴱ",
+    "egoist": "我ᴱ家",
+    "klorofil": "叶绿",
+    "indign": "愤",
+    "konsol": "慰",
+    "ven": "来",
+    "bobel": "泡ᴮ",
+    "infuz": "泡ᴵ",
+    "blaz": "泡ᴮᴸ",
+    "efervesk": "泡ᴱ"
+  },
+  "reason": "Explicit user adoption: ŝaŭm denotes foam, mapped to shared 泡; ampol retains 泡 and receives identifier ᴬ according to the original identifier priority algorithm. Preserve sufiĉ=够, all glosses, decomposition, fixed legacy, and old 沫 reverse compatibility. New unmarked 泡 prioritizes ŝaŭm.",
+  "invariants": [
+    "fixed legacy frozen",
+    "annotations unchanged",
+    "all rule keys, order and placeholders unchanged",
+    "runtime modules and user JSON handling unchanged",
+    "ego exact helper and augmentative protection, ven and svarmaj reviewed fixes preserved"
+  ]
+}

@@ -7,16 +7,18 @@
 필요가 없다.
 
 원리(경량 overlay):
-  - 여기서 저장한 보정은 app_data/user_corrections.json 에 누적된다.
+  - 여기서 저장한 보정은 현재 브라우저 세션에만 적용되며, app_data/user_corrections.json 은 읽기 전용 내장 기준 데이터이다.
   - 메인 페이지(변환)는 시작 시 이 파일을 읽어, 루비(ruby)·한자 두 모드 모두에서 최우선으로 적용한다.
   - 보정은 「그 단어 정확히」에만 적용(고정형)되므로, 부분 문자열을 공유하는 다른 단어
     (예: sportisto)를 깨뜨리지 않는다.
 """
 import streamlit as st
+import esp_assignment_edition as editions
 import json, re, os
 
-# CWD가 저장소 루트여도 './app_data/...'를 해석할 수 있도록 앱(pages의 상위) 디렉터리로 고정.
-os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# Resolve data from this file without changing Streamlit's working directory.
+APP_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.path.join(APP_DIR, "app_data")
 
 from esp_text_replacement_module import (
     import_placeholders,
@@ -24,15 +26,20 @@ from esp_text_replacement_module import (
 )
 from esp_replacement_json_make_module import convert_to_circumflex
 import esp_overlay_module as ov
+import esp_manual_draft as drafts
 
-DATA = "./app_data"
-RUBY_JSON = DATA + "/置換リスト_ルビ.json"
-KANJI_JSON = DATA + "/置換リスト_漢字.json"
+DATA = DATA_DIR
+RUBY_JSON = os.path.join(DATA_DIR, '置換リスト_ルビ.json')
+KANJI_JSON = os.path.join(DATA_DIR, '置換リスト_漢字.json')
 RUBY_FMT = "HTML格式_Ruby文字_大小调整"
 KANJI_FMT = "HTML格式_Ruby文字_大小调整_汉字替换"
 
 st.set_page_config(page_title="어근 분해 수동 보정", page_icon="🔧", layout="wide")
 st.title("어근 분해 수동 보정 (GUI에서 간단히 수정)")
+assignment_edition = editions.select_edition(DATA_DIR)
+KANJI_JSON = str(editions.resolve_path(DATA_DIR, "kanji", assignment_edition))
+st.page_link('pages/2_📦_최신 데이터 다운로드.py', label='재현에 필요한 앱 소스 코드·데이터 저장 방법 보기', icon="📦")
+
 
 with st.expander("사용 방법", expanded=True):
     st.markdown(
@@ -52,25 +59,39 @@ with st.expander("사용 방법", expanded=True):
     )
 
 
-@st.cache_data(show_spinner="치환 리스트를 읽는 중…")
 def _load_lists(path):
-    with open(path, "r", encoding="utf-8") as f:
-        d = json.load(f)
-    return (
-        d.get("局部文字替换用のリスト(列表)型配列(replacements_list_for_localized_string)", []),
-        d.get("二文字词根替换用のリスト(列表)型配列(replacements_list_for_2char)", []),
-        d.get("全域替换用のリスト(列表)型配列(replacements_final_list)", []),
-    )
+    GG, GL, G2 = editions.load_lists_path(path)
+    return GL, G2, GG
 
 
-_PS = import_placeholders(DATA + "/placeholders_skip.txt")
-_PL = import_placeholders(DATA + "/placeholders_localcapture.txt")
+_PS = import_placeholders(os.path.join(DATA_DIR, 'placeholders_skip.txt'))
+_PL = import_placeholders(os.path.join(DATA_DIR, 'placeholders_localcapture.txt'))
 
 
-def _decompose(word, json_path, fmt, mode):
+def _render_probe(word, json_path, fmt, mode):
+    """Use the main page's stored overlays and optional automatic second pass."""
     GL, G2, GG = _load_lists(json_path)
-    GG = ov.merge_overlay(GG, ov.load_overlay_entries(DATA, mode))
-    h = orchestrate_comprehensive_esperanto_text_replacement(" " + word + " ", _PS, GL, _PL, GG, G2, fmt)
+    GG = ov.merge_overlay(GG, ov.load_overlay_entries(DATA, mode, assignment_edition))
+    text = " " + word + " "
+    h = orchestrate_comprehensive_esperanto_text_replacement(
+        text, _PS, GL, _PL, GG, G2, fmt,
+        reviewed_local_decompositions=editions.supports_reviewed_local_decompositions(json_path), assignment_edition=assignment_edition,
+    )
+    try:
+        automatic = ov.auto_overlay_entries(h, DATA, mode, assignment_edition)
+        if automatic:
+            h = orchestrate_comprehensive_esperanto_text_replacement(
+                text, _PS, GL, _PL, ov.merge_overlay(GG, automatic), G2, fmt,
+                reviewed_local_decompositions=editions.supports_reviewed_local_decompositions(json_path), assignment_edition=assignment_edition,
+            )
+    except Exception:
+        pass  # Match main.py: an optional autofix failure retains the first pass.
+    return h
+
+
+def _decompose(word, json_path, fmt, mode, rendered_html=None):
+    """Describe the same final HTML that the preview displays."""
+    h = rendered_html if rendered_html is not None else _render_probe(word, json_path, fmt, mode)
     toks, pos = [], 0
     for mm in re.finditer(r"<ruby>(.*?)<rt[^>]*>.*?</rt></ruby>", h):
         for ch in re.findall(r"[a-zĉĝĥĵŝŭ]+", re.sub(r"<[^>]+>", "", h[pos:mm.start()]), re.I):
@@ -87,34 +108,39 @@ word_in = st.text_input("단어 입력 (예: sporti)", key="word_probe").strip()
 if st.button("현재 분해 보기") and word_in:
     w = convert_to_circumflex(word_in).lower()
     try:
-        rb = _decompose(w, RUBY_JSON, RUBY_FMT, "ruby")
-        kj = _decompose(w, KANJI_JSON, KANJI_FMT, "kanji")
+        _probe_context = drafts.begin_diagnosis(DATA, assignment_edition)
+        _hr = _render_probe(w, RUBY_JSON, RUBY_FMT, "ruby")
+        _hk = _render_probe(w, KANJI_JSON, KANJI_FMT, "kanji")
+        rb = _decompose(w, RUBY_JSON, RUBY_FMT, "ruby", _hr)
+        kj = _decompose(w, KANJI_JSON, KANJI_FMT, "kanji", _hk)
         st.write(f"**루비(ruby) 모드 분해**: `{rb}`")
         st.write(f"**한자 모드 분해**: `{kj}`")
         with st.expander("👀 실제 표시 보기(루비/한자)", expanded=False):
             import streamlit.components.v1 as _components
-            _GLr, _G2r, _GGr = _load_lists(RUBY_JSON)
-            _GGr = ov.merge_overlay(_GGr, ov.load_overlay_entries(DATA, "ruby"))
-            _hr = orchestrate_comprehensive_esperanto_text_replacement(" " + w + " ", _PS, _GLr, _PL, _GGr, _G2r, RUBY_FMT)
             from esp_text_replacement_module import apply_ruby_html_header_and_footer as _hf
+            st.caption("주석 루비")
             _components.html(_hf(_hr, RUBY_FMT), height=90, scrolling=True)
+            st.caption("한자 루비")
+            _components.html(_hf(_hk, KANJI_FMT), height=90, scrolling=True)
         st.session_state["probe_word"] = w
         st.session_state["probe_ruby"] = rb
+        if not drafts.remember_diagnosis(DATA, assignment_edition, w, rb, _probe_context):
+            st.info(drafts.LABELS[editions.language(DATA_DIR)]["context_changed"])
     except Exception as e:
         st.error(f"분해 확인 실패: {e}")
 
 # ============ 2) 올바른 분해 입력 후 저장 ============
 st.header("2. 올바른 분해를 입력하여 보정 저장")
-default_decomp = st.session_state.get("probe_ruby", "")
+drafts.render_import_control(DATA, assignment_edition)
 decomp_in = st.text_input(
-    "올바른 분해 (슬래시 구분, 예: sport/i)", value=default_decomp, key="decomp_in"
+    "올바른 분해 (슬래시 구분, 예: sport/i)", key="decomp_in", on_change=drafts.remember_draft
 ).strip()
 
 if decomp_in:
     norm_decomp = convert_to_circumflex(decomp_in).lower()
     word_of_decomp = norm_decomp.replace("/", "").replace(" ", "")
     try:
-        segs = ov.segment_glosses(norm_decomp, DATA)
+        segs = ov.segment_glosses(norm_decomp, DATA, assignment_edition)
         rows = []
         for seg, rhtml, khtml in segs:
             rgloss = re.sub(r"<[^>]+>", "", rhtml).replace(seg, "", 1) if rhtml else "—(번역 없음)"
@@ -130,8 +156,7 @@ if decomp_in:
     with col2:
         if st.button("✅ 이 보정 저장", type="primary"):
             try:
-                entry = ov.add_correction(DATA, norm_decomp)
-                _load_lists.clear()
+                entry = ov.add_correction(DATA, norm_decomp, assignment_edition)
                 st.success(
                     f"보정을 저장했습니다: `{entry['word']}` → `{entry['decomp']}`  "
                     "(루비·한자 두 모드에 즉시 반영. 메인 페이지(변환)에서 확인 가능)"
@@ -141,6 +166,7 @@ if decomp_in:
 
 # ============ 3) 저장된 보정 목록 ============
 st.header("3. 저장된 보정 목록")
+st.caption('이 목록과 백업은 내장 보정에 현재 세션의 추가·불러오기·삭제를 반영한 현재 유효한 수동 보정입니다. 앱의 자동 보정이나 @ 전용 처리는 포함하지 않습니다. 같은 결과를 재현하려면 해당 버전의 소스 코드·데이터와 같은 설정도 필요합니다.')
 cors = ov.load_corrections(DATA)
 if not cors:
     st.info("아직 보정이 없습니다.")
@@ -155,9 +181,12 @@ else:
             st.rerun()
 
     st.download_button(
-        "⬇ 보정 목록(user_corrections.json) 다운로드",
-        data=json.dumps(cors, ensure_ascii=False, indent=1).encode("utf-8"),
-        file_name="user_corrections.json",
+        "⬇ 현재 적용 중인 수동 보정 백업（user_corrections.json）",
+        data=json.dumps([dict(ov.build_correction(c["decomp"], DATA, assignment_edition),
+                             assignment_edition=assignment_edition,
+                             assignment_signature=editions.edition_signature(DATA_DIR, assignment_edition))
+                         if c.get("decomp") else c for c in cors], ensure_ascii=False, indent=1).encode("utf-8"),
+        file_name=editions.download_filename("user_corrections", editions.result_metadata(DATA_DIR, assignment_edition), "json"),
         mime="application/json",
     )
 
@@ -188,7 +217,7 @@ if up is not None:
             new = []
             for d in decomps:
                 try:
-                    new.append(ov.build_correction(d, DATA))
+                    new.append(ov.build_correction(d, DATA, assignment_edition))
                 except Exception:
                     pass
             if not new:

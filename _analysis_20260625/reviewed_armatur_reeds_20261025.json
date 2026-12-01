@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "approved_at": "2026-10-25",
+  "assignments": {
+    "armatur": {
+      "before": "配筋",
+      "after": "骨架"
+    },
+    "arund": {
+      "before": "草ᴬᴰ",
+      "after": "苇ᴬ"
+    },
+    "donak": {
+      "before": "草ᴰᴷ",
+      "after": "苇ᴰ"
+    },
+    "androzac": {
+      "before": "草ᴬᶜ",
+      "after": "草ᴬᴰ"
+    },
+    "armoraci": {
+      "before": "草ᴬᴿᴹ",
+      "after": "草ᴬᶜ"
+    },
+    "diktamn": {
+      "before": "草ᴰᵀ",
+      "after": "草ᴰᴷ"
+    }
+  },
+  "preserved": {
+    "brusk": "暴躁",
+    "pice": "云杉",
+    "nervoz": "躁"
+  },
+  "reason": "User accepted armatur framework and arund/donak reed representations. Three grass identifier consequences follow the reviewed generator ordering. Root spellings, segmentation, annotations, and frozen legacy are unchanged."
+}

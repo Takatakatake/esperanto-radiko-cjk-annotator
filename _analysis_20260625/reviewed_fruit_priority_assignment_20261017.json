@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-10-17",
+  "baseline": "40f9772",
+  "assignments": {
+    "ananas": {"before": "菠萝", "after": "菠"},
+    "jakv": {"before": "菠萝蜜", "after": "菠蜜"},
+    "prioritat": {"before": null, "after": "优先"}
+  },
+  "derived_coarse_words": {"ananassuk": {"before": "菠萝-汁", "after": "菠-汁"}},
+  "notes": [
+    "User-approved assignments; prioritat was already an independent root in all three annotation dictionaries and root/stem lists.",
+    "Preserve the existing coarse ananassuk rendering and its hyphen; update only its reviewed ananas-derived value.",
+    "Annotation meanings, all other assignments, source spellings, prior, las/emancip and semajn decisions remain unchanged.",
+    "This narrowly reviewed final stage does not certify the blocked historical full-regeneration pipeline."
+  ]
+}

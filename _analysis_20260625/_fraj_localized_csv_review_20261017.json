@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "scope": "Only fraj lexical noun gloss in three language-local CSV files. Reverse exactly one row per file before applying historical frozen guards. Preserve every historical manifest.",
+  "changes": [
+    {
+      "language": "ja",
+      "csv": "Esperanto-Kanji-Ruby-JA/app_data/エスペラント語根-日本語訳ルビ対応リスト.csv",
+      "old_csv_sha256": "33CE469EFCE8D77111C281DF36585E981269409F1D33753DA620D56C6AD5CE0E",
+      "new_csv_sha256": "0C3B4D2DC71F2C458E2ED2D50CAA33F6A4D6887CFDDD732D9B1F8DAA19073F4A",
+      "old_row": "fraj,[生]卵塊",
+      "new_row": "fraj,魚・カエルなどの卵の集まり"
+    },
+    {
+      "language": "zh",
+      "csv": "Esperanto-Kanji-Ruby-ZH/app_data/世界语词根-中文注释对应列表.csv",
+      "old_csv_sha256": "6B8255B364F8D7D8D76A8D32FC4B1F931E24DC2D8ACCAEBFA244107814C723AC",
+      "new_csv_sha256": "7CBD98B2FB545D6D6D3EEDE4D401862CB10A9D89DBF535AE6F28BDC14EF2F673",
+      "old_row": "fraj,卵块",
+      "new_row": "fraj,鱼、蛙等的卵块"
+    },
+    {
+      "language": "ko",
+      "csv": "Esperanto-Kanji-Ruby-KO/app_data/에스페란토 어근-한국어 번역 루비 대응 목록.csv",
+      "old_csv_sha256": "A5A2BA458907D5B6A3512BD7FE5D6A9C7BB6D6A84A1B23DC6652A32A0FB9866E",
+      "new_csv_sha256": "56783EBB5A1A0CE5782E213C0509EAF44E7A37A235A2060A36447ADF8B9A1986",
+      "old_row": "fraj,알",
+      "new_row": "fraj,물고기·개구리 등의 알 덩어리"
+    }
+  ]
+}
