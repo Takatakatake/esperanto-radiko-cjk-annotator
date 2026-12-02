@@ -48,6 +48,10 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'katokal': ('虫ᴷᵀ', '蛾ᴷ'),
+    'kamerops': ('木ᴷᴬᴹ', '棕ᴷ'),
+    'ele': ('木ᴱᴸ', '油棕'),
+    'veter': ('气ⱽ', '天气'),
     'kriptomeri': ('木ᴷᴿᴵ', '杉ᴷ'),
     'kubeb': ('木ᴷᴱ', '椒ᴷ'),
     'bagatel': ('琐', '小事'),
@@ -128,7 +132,6 @@ LATER_CURRENT_ASSIGNMENTS = {
     'ding': ('兽ᴰ', '犬ᴰᴺ'),
     'teleskop': ('镜ᵀ', '远镜ˢᴷ'),
     'kiang': ('兽ᴷ', '驴ᴷ'),
-    'stratus': ('层ˢ', '层云'),
     'balot': ('票ᴮᴬ', '投票'),
     'bantam': ('鸟ᴮᴺ', '鸡ᴮ'),
     'vanes': ('虫ⱽᴺ', '蝶ⱽ'),
