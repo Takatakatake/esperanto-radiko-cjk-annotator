@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "assignments": {
+    "katokal": {
+      "before": "虫ᴷᵀ",
+      "after": "蛾ᴷ"
+    },
+    "kamerops": {
+      "before": "木ᴷᴬᴹ",
+      "after": "棕ᴷ"
+    },
+    "ele": {
+      "before": "木ᴱᴸ",
+      "after": "油棕"
+    },
+    "stratus": {
+      "before": "层云",
+      "after": "层ˢ"
+    },
+    "veter": {
+      "before": "气ⱽ",
+      "after": "天气"
+    }
+  },
+  "reason": "Describe the moth, two palm genera and weather directly. Restore the former simple layer character and identifier for stratus. Keep the original el/e reading, alokazi as 草ᴬᴸᴼ and cloud compounds as independently labelled roots."
+}

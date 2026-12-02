@@ -494,6 +494,7 @@ from reviewed_rose_pine_eight_20261129 import migrate_root_map as migrate_rose_p
 from reviewed_instinkt_moth_eleven_20261129 import migrate_root_map as migrate_instinkt_moth_eleven_20261129_roots, migrate_word_pairs as migrate_instinkt_moth_eleven_20261129_words
 from reviewed_mushrooms_20261201 import migrate_root_map as migrate_mushrooms_20261201_roots, migrate_word_pairs as migrate_mushrooms_20261201_words
 from reviewed_six_and_anticiklon_20261201 import migrate_root_map as migrate_six_and_anticiklon_20261201_roots, migrate_word_pairs as migrate_six_and_anticiklon_20261201_words
+from reviewed_weather_five_20261202 import migrate_root_map as migrate_weather_five_20261202_roots, migrate_word_pairs as migrate_weather_five_20261202_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -505,6 +506,7 @@ authority = migrate_rose_pine_eight_20261129_roots(authority)
 authority = migrate_instinkt_moth_eleven_20261129_roots(authority)
 authority = migrate_mushrooms_20261201_roots(authority)
 authority = migrate_six_and_anticiklon_20261201_roots(authority)
+authority = migrate_weather_five_20261202_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -516,6 +518,7 @@ wk_new = migrate_rose_pine_eight_20261129_words(wk_new)
 wk_new = migrate_instinkt_moth_eleven_20261129_words(wk_new)
 wk_new = migrate_mushrooms_20261201_words(wk_new)
 wk_new = migrate_six_and_anticiklon_20261201_words(wk_new)
+wk_new = migrate_weather_five_20261202_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv
