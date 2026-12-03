@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "assignments": {
+    "kalosom": {
+      "before": "虫ᴷᴸ",
+      "after": "甲ᴷᴹ"
+    },
+    "cimbopogon": {
+      "before": "草ᶜᴮ",
+      "after": "香茅ᶜᴹ"
+    },
+    "spalir": {
+      "before": "系ˢᴾ",
+      "after": "列ˢᴾ"
+    }
+  },
+  "reason": "Calosoma belongs to the beetle family Carabidae. Keep the existing koleopter identifier on 甲. Cymbopogon is the lemongrass genus, including the species citronel that already owns 香茅. Spaliro can be either a row of trained fruit trees or a row of people; preserve the existing vic, seri and procesi readings."
+}
