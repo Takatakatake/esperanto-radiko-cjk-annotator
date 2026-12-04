@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "assignments": {
+    "krizomel": {
+      "before": "虫ᴷᴿ",
+      "after": "叶甲"
+    },
+    "orangutan": {
+      "before": "猴ᴼ",
+      "after": "猩ᴼ"
+    },
+    "orangutang": {
+      "before": "猴ᴼᴳ",
+      "after": "猩ᴼᴳ"
+    },
+    "cetoni": {
+      "before": "虫ᶜᵀ",
+      "after": "甲ᶜ"
+    },
+    "ditisk": {
+      "before": "虫ᴰ",
+      "after": "甲ᴰ"
+    },
+    "dermest": {
+      "before": "虫ᴰᴿ",
+      "after": "甲ᴰᴿ"
+    },
+    "buprest": {
+      "before": "虫ᴮᵀ",
+      "after": "甲ᴮᴿ"
+    },
+    "blapt": {
+      "before": "虫ᴮᴾ",
+      "after": "甲ᴮᴾ"
+    },
+    "temperament": {
+      "before": "禀",
+      "after": "气质"
+    }
+  },
+  "version": "beetles-orangutans-temperament-20261205",
+  "reason": "Chrysomela is a leaf beetle. Cetonia, Dytiscus, Dermestes, Buprestis and Blaps belong to Coleoptera. Orangutan and orangutang name the same great ape; both share 猩 while goril keeps its established bare form. 气质 expresses physiological and psychological disposition. Preserve ordinary and localized roots and contextual glosses; simetri remains unchanged."
+}

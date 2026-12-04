@@ -497,6 +497,7 @@ from reviewed_six_and_anticiklon_20261201 import migrate_root_map as migrate_six
 from reviewed_weather_five_20261202 import migrate_root_map as migrate_weather_five_20261202_roots, migrate_word_pairs as migrate_weather_five_20261202_words
 from reviewed_kalosom_three_20261203 import migrate_root_map as migrate_kalosom_three_20261203_roots, migrate_word_pairs as migrate_kalosom_three_20261203_words
 from reviewed_harpal_three_20261205 import migrate_root_map as migrate_harpal_three_20261205_roots, migrate_word_pairs as migrate_harpal_three_20261205_words
+from reviewed_beetles_orangutans_temperament_20261205 import migrate_root_map as migrate_beetles_orangutans_temperament_20261205_roots, migrate_word_pairs as migrate_beetles_orangutans_temperament_20261205_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -511,6 +512,7 @@ authority = migrate_six_and_anticiklon_20261201_roots(authority)
 authority = migrate_weather_five_20261202_roots(authority)
 authority = migrate_kalosom_three_20261203_roots(authority)
 authority = migrate_harpal_three_20261205_roots(authority)
+authority = migrate_beetles_orangutans_temperament_20261205_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -525,6 +527,7 @@ wk_new = migrate_six_and_anticiklon_20261201_words(wk_new)
 wk_new = migrate_weather_five_20261202_words(wk_new)
 wk_new = migrate_kalosom_three_20261203_words(wk_new)
 wk_new = migrate_harpal_three_20261205_words(wk_new)
+wk_new = migrate_beetles_orangutans_temperament_20261205_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv
