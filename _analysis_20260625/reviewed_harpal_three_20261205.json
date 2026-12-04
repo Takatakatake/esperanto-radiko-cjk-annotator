@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "assignments": {
+    "harpal": {
+      "before": "虫ᴴ",
+      "after": "甲ᴴ"
+    },
+    "spatang": {
+      "before": "虫ˢᴾ",
+      "after": "海胆ˢ"
+    },
+    "tortrik": {
+      "before": "虫ᵀᵀ",
+      "after": "蛾ᵀᴿ"
+    }
+  },
+  "reason": "Harpalus belongs to the beetle family Carabidae. Spatangus belongs to the sea urchin class Echinoidea. Tortrix viridana belongs to the moth family Tortricidae. Keep the primary readings of 甲, 海胆 and 蛾 with kiras, ekin and mote. The existing tine assignment keeps 蛾ᵀ. Retain menu as 单ᴹᴱ; the slip or item-list sense suits both culinary and computer menus. Temperament remains under consideration."
+}
