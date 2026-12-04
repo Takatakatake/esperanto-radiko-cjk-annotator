@@ -48,6 +48,9 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'harpal': ('虫ᴴ', '甲ᴴ'),
+    'spatang': ('虫ˢᴾ', '海胆ˢ'),
+    'tortrik': ('虫ᵀᵀ', '蛾ᵀᴿ'),
     'kalosom': ('虫ᴷᴸ', '甲ᴷᴹ'),
     'cimbopogon': ('草ᶜᴮ', '香茅ᶜᴹ'),
     'spalir': ('系ˢᴾ', '列ˢᴾ'),
