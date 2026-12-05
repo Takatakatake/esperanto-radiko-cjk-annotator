@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "assignments": {
+    "smilodont": {
+      "before": "兽ˢᴹ",
+      "after": "刃齿虎"
+    },
+    "parlament": {
+      "before": "议ᴾᴸ",
+      "after": "议会"
+    }
+  },
+  "version": "smilodont-parlament-20261205",
+  "preserved": {
+    "panoram": "景ᴾᴺ",
+    "sensitiv": "草ˢⱽ",
+    "eŭroparlament": "欧议"
+  },
+  "rationale": {
+    "smilodont": "中国科学院古脊椎動物与古人類研究所が絶滅したネコ科のスミロドン属に「刃齿虎属」を用いる。刃は上犬歯の形、齿は部位、虎は動物全体を思い出す手掛かり。学名に基づく一語根の分解を保つ。",
+    "parlament": "議は審議する働き、会は市民の代表からなる機関を示す。议会は国会と地方議会の両方を表せる。",
+    "panoram": "景一字で広い眺めを想起できる。",
+    "sensitiv": "草で植物であることが分かる。含羞の見立てはオジギソウの名を知って初めて伝わる。"
+  },
+  "source": "https://ivpp.cas.cn/xwdt/kyjz/202107/t20210728_6149349.html"
+}
