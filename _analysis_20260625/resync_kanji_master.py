@@ -500,6 +500,7 @@ from reviewed_harpal_three_20261205 import migrate_root_map as migrate_harpal_th
 from reviewed_beetles_orangutans_temperament_20261205 import migrate_root_map as migrate_beetles_orangutans_temperament_20261205_roots, migrate_word_pairs as migrate_beetles_orangutans_temperament_20261205_words
 from reviewed_smilodont_parlament_20261205 import migrate_root_map as migrate_smilodont_parlament_20261205_roots, migrate_word_pairs as migrate_smilodont_parlament_20261205_words
 from reviewed_taksodi_20261205 import migrate_root_map as migrate_taksodi_20261205_roots, migrate_word_pairs as migrate_taksodi_20261205_words
+from reviewed_ksestobi_20261206 import migrate_root_map as migrate_ksestobi_20261206_roots, migrate_word_pairs as migrate_ksestobi_20261206_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -517,6 +518,7 @@ authority = migrate_harpal_three_20261205_roots(authority)
 authority = migrate_beetles_orangutans_temperament_20261205_roots(authority)
 authority = migrate_smilodont_parlament_20261205_roots(authority)
 authority = migrate_taksodi_20261205_roots(authority)
+authority = migrate_ksestobi_20261206_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -534,6 +536,7 @@ wk_new = migrate_harpal_three_20261205_words(wk_new)
 wk_new = migrate_beetles_orangutans_temperament_20261205_words(wk_new)
 wk_new = migrate_smilodont_parlament_20261205_words(wk_new)
 wk_new = migrate_taksodi_20261205_words(wk_new)
+wk_new = migrate_ksestobi_20261206_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv
