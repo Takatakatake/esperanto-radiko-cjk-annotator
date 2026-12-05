@@ -48,6 +48,7 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'ksestobi': ('虫ᴷˢ', '甲ᴷˢ'),
     'taksodi': ('木ᵀᴷ', '杉ᵀ'),
     'smilodont': ('兽ˢᴹ', '刃齿虎'),
     'parlament': ('议ᴾᴸ', '议会'),

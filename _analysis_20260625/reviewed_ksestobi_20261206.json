@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "assignments": {
+    "ksestobi": {
+      "before": "虫ᴷˢ",
+      "after": "甲ᴷˢ"
+    }
+  },
+  "version": "ksestobi-20261206",
+  "preserved": {
+    "kiras": "甲",
+    "rami": "草ᴿᴹ",
+    "harpun": "叉ᴴ"
+  },
+  "rationale": {
+    "ksestobi": "PIVの ksestobi/o は、枯れ木に孔をあける甲虫の属 Xestobium。一般的な虫から、硬い前ばねを持つ甲虫を示す既存の甲に共用先を移す。漢字本体は6画から5画となる。無印の kiras＝甲（鎧・装甲・甲羅）と区別するために従来の識別子ᴷˢを用い、旧 虫ᴷˢ は過去の文章の復元用に予約する。"
+  },
+  "sources": [
+    "PIV2020.html#k24675",
+    "https://collections.st-andrews.ac.uk/item/xestobium-rufovillosum-degeer/1016628"
+  ]
+}
