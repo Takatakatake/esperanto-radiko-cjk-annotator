@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "assignments": {
+    "taksodi": {
+      "before": "木ᵀᴷ",
+      "after": "杉ᵀ"
+    }
+  },
+  "version": "taksodi-20261205",
+  "preserved": {
+    "sensitiv": "草ˢⱽ",
+    "akonit": "草ᴬᴷᴼ",
+    "inerci": "惯ᴵ"
+  },
+  "unchanged_pending": {
+    "ksestobi": "虫ᴷˢ",
+    "rami": "草ᴿᴹ",
+    "harpun": "叉ᴴ"
+  },
+  "rationale": {
+    "taksodi": "ヌマスギ属 Taxodium の属名は中国語で落羽杉属。日中の名称に共通する杉を用いる。日本のスギ属 Cryptomeria とは別属。旧識別子は過去の文章の復元用に予約する。"
+  },
+  "sources": [
+    "https://www.iplant.cn/foc/fam/132353",
+    "https://www.ffpri.go.jp/kys/business/jumokuen/jumoku/zukan/rakuusyou.html"
+  ]
+}
