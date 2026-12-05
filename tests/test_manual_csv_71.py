@@ -48,6 +48,8 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'smilodont': ('兽ˢᴹ', '刃齿虎'),
+    'parlament': ('议ᴾᴸ', '议会'),
     'krizomel': ('虫ᴷᴿ', '叶甲'),
     'orangutan': ('猴ᴼ', '猩ᴼ'),
     'orangutang': ('猴ᴼᴳ', '猩ᴼᴳ'),
