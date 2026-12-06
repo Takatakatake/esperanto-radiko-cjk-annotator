@@ -51,7 +51,7 @@ LATER_CURRENT_ASSIGNMENTS = {
     'biont': ('生ᴮᴵ将', '生ᴮᴵ在ᴼ'),
     'verbezen': ('草ⱽᶻ', '菊ⱽᶻ'),
     'kokcinel': ('虫ᴷᶜ', '甲ᴷᴷ'),
-    'izopropil': ('等丙', '异丙'),
+    'geotrup': ('虫ᴳ', '甲ᴳ'),
     'antifraz': ('抗ᴬ句', '反ᴬ句'),
     'hemion': ('马ᴴ', '驴ᴴ'),
     'kulan': ('马ᴷ', '驴ᴷᴸ'),
