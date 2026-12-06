@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "assignments": {
+    "sorp": {
+      "before": "木ˢ",
+      "after": "果ˢᴿ"
+    },
+    "okrom": {
+      "before": "木ᴼᴷ",
+      "after": "轻木"
+    },
+    "orikterop": {
+      "before": "兽ᴼᵀ",
+      "after": "土豚"
+    },
+    "orikteropod": {
+      "before": "兽ᴼᴰ",
+      "after": "土豚ᴼᴰ"
+    },
+    "pulmonari": {
+      "before": "草ᴾᵁᴸᴹ",
+      "after": "肺草"
+    },
+    "linĉ": {
+      "before": "刑ᴸ",
+      "after": "私刑"
+    }
+  },
+  "version": "sorp-six-20261206",
+  "preserved": {
+    "silikv": "果ˢ",
+    "alopekur": "草ᴬᴸᴼᴾ"
+  },
+  "rationale": {
+    "sorp": "ナナカマド属の実を指すため果を共用する。従来の silikv＝果ˢ を保ち、ˢᴿ で読み分ける。木を指す sorpujo は sorp/uj/o の分解を保つ。",
+    "okrom": "バルサを含む属。中国語でバルサを表す軽木（轻木）は、軽い材が採れる木という特徴を示す。",
+    "orikterop": "ツチブタの属。中国名の土豚は日本語のツチブタとも対応し、土を掘る動物を連想できる。二つの同義形のうち短い形に無印を置く。",
+    "orikteropod": "同じツチブタを指す別形。土豚を共用して長い形をᴼᴰで区別する。",
+    "pulmonari": "ムラサキ科のプルモナリア属。ラテン語で肺を指す語と結びつく名で、中国語の肺草属や英語 lungwort とも対応する。既存の語根境界を保つ。",
+    "linĉ": "公的な裁判手続を経ず私的に制裁を加える行為。私が裁く主体、刑が制裁を示す。現代日本語でリンチが集団暴行全般に広がることを踏まえ、エスペラントの語義を採用の基準にする。"
+  },
+  "sources": [
+    "PIV2020.html#k41929",
+    "PIV2020.html#k31600",
+    "PIV2020.html#k32181",
+    "PIV2020.html#k36888",
+    "PIV2020.html#k26650",
+    "https://www.reta-vortaro.de/revo/art/sorp.html",
+    "https://www.reta-vortaro.de/revo/art/lincx.html",
+    "https://www.forestry.gov.cn/u/cms/www/202503/19164151jzlw.pdf#page=6",
+    "https://www.iplant.cn/foc/pdf/Boraginaceae.pdf#page=29",
+    "https://ipm.missouri.edu/meg/2023/2/lungwort-DT/"
+  ]
+}
