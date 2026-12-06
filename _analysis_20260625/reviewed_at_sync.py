@@ -77,7 +77,14 @@ def migrate_payload(payload, formatter, widths):
         spelling = BREAK.sub('', match[2]); root = spelling.lower()
         if root not in VALUES:
             return match[0]
-        return formatter(spelling, approved_value(root, match[1]), FORMAT, widths)
+        value = match[1]
+        if root == "kuriterapi":
+            # The generic case expansion capitalizes Latin letters in both ruby layers.
+            # This approved whole-root display keeps its Latin prefix lowercase.
+            current = EXPECTED[root][1]
+            if (spelling, value) in ((root.upper(), current.upper()), (root.capitalize(), current.capitalize())):
+                value = current
+        return formatter(spelling, approved_value(root, value), FORMAT, widths)
     return {group: [[row[0], RUBY.sub(replace, row[1]), *row[2:]] for row in rows]
             for group, rows in payload.items()}
 
