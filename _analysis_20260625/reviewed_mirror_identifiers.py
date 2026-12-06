@@ -6,6 +6,7 @@ historical generation snapshots. Existing alternate senses are explicit.
 import argparse,csv,hashlib,json,re,subprocess,sys
 from pathlib import Path
 from reviewed_flan_20261118 import ROOT_ONLY_DISPLAYS
+from reviewed_biont_four_20261206 import VALUES as BIONT_REVIEW
 from reviewed_polen_otari_pakiderm_20261123 import VALUES as POLLEN_FAMILY_REVIEW
 from reviewed_tazet_six_20261128 import VALUES as TAZET_REVIEW
 from reviewed_las_assignment import BREAK,RUBY,FORMAT,CSV_NAME,load_formatter,pure_payload,atomic_bytes
@@ -34,6 +35,8 @@ PRESERVED={(normalize_root(row['root']),row['display']) for row in SCOPE.get('pr
 def is_current_reviewed_value(root,value):
     """Older review stages must accept, and never roll back, this exact new value."""
     key=normalize_root(root)
+    if key == 'biont' and value == BIONT_REVIEW[key]['after']:
+        return True
     from reviewed_nostalgi_onk_fortres_assignments import is_current_reviewed_value as is_nof_value
     from reviewed_sperm_distinction import is_current_reviewed_value as is_sperm_value
     from reviewed_mikrob_diafragm import is_current_reviewed_value as is_mikrob_diafragm_value
@@ -45,6 +48,8 @@ def is_current_reviewed_value(root,value):
 
 def approved_value(root,value,context=None,primary=False):
     key=normalize_root(root)
+    if key == 'biont' and value == BIONT_REVIEW[key]['after']:
+        return value
     if key not in VALUES:return value
     if key in ROOT_ONLY_DISPLAYS and ROOT_ONLY_DISPLAYS[key] == value:
         return value
