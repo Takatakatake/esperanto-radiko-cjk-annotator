@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "version": "antifraz-three-20261206",
+  "assignments": {
+    "antifraz": {
+      "before": "抗ᴬ句",
+      "after": "反ᴬ句"
+    },
+    "hemion": {
+      "before": "马ᴴ",
+      "after": "驴ᴴ"
+    },
+    "kulan": {
+      "before": "马ᴷ",
+      "after": "驴ᴷᴸ"
+    }
+  },
+  "word_overrides": {
+    "anti/fraz": [
+      [
+        "anti",
+        "反ᴬ"
+      ],
+      [
+        "fraz",
+        "句"
+      ]
+    ]
+  },
+  "preserved": {
+    "anti": "抗ᴬ",
+    "fraz": "句",
+    "kiang": "驴ᴷ",
+    "azen": "驴",
+    "tradici": "统",
+    "flot": "舰",
+    "kronik": "慢"
+  },
+  "rationale": {
+    "antifraz": "反語法では、本心と反対の意味を込めて表現する。「反」は意味の逆転を、「句」はその言い回しを示す。学習者版 anti/fraz のこの用例に限り anti を反ᴬと表示する。",
+    "hemion": "アジアノロバ（Equus hemionus）を指す。驴でロバの仲間であることを示す。",
+    "kulan": "クランはアジアノロバの仲間。驴を共有し、ᴷᴸで既存の kiang＝驴ᴷ と読み分ける。"
+  },
+  "sources": [
+    "PIV2020.html#k2189",
+    "PIV2020.html#k16529",
+    "PIV2020.html#k24813"
+  ]
+}

@@ -48,6 +48,9 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'antifraz': ('抗ᴬ句', '反ᴬ句'),
+    'hemion': ('马ᴴ', '驴ᴴ'),
+    'kulan': ('马ᴷ', '驴ᴷᴸ'),
     'sorp': ('木ˢ', '果ˢᴿ'),
     'okrom': ('木ᴼᴷ', '轻木'),
     'orikterop': ('兽ᴼᵀ', '土豚'),
