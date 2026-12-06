@@ -85,7 +85,8 @@ def migrate_payload(payload,formatter,widths,*,assignments=VALUES):
 
 def encode(value):return json.dumps(value,ensure_ascii=False).encode('utf-8')
 
-def main(argv=None,*,assignments=VALUES,scope_path=SCOPE_PATH,word_assignments=None):
+def main(argv=None,*,assignments=VALUES,scope_path=SCOPE_PATH,word_assignments=None,
+         payload_transform=migrate_payload,word_transform=migrate_word_pairs):
     if word_assignments is None:
         word_assignments = assignments
     parser=argparse.ArgumentParser(description=__doc__)
@@ -102,7 +103,7 @@ def main(argv=None,*,assignments=VALUES,scope_path=SCOPE_PATH,word_assignments=N
     for lang in ('JA','ZH','KO'):
         app=ROOT/f'Esperanto-Kanji-Ruby-{lang}';formatter,widths=load_formatter(app)
         path=app/'app_data/置換リスト_漢字.json';raw=path.read_bytes();before=json.loads(raw)
-        after=migrate_payload(before,formatter,widths,assignments=assignments)
+        after=payload_transform(before,formatter,widths,assignments=assignments)
         payloads.append({'language':lang,'groups':{g:{'rows':len(v),'changed':sum(a!=b for a,b in zip(v,after[g]))} for g,v in before.items()}})
         update(path,raw,encode(after))
         if lang=='JA':
@@ -111,7 +112,7 @@ def main(argv=None,*,assignments=VALUES,scope_path=SCOPE_PATH,word_assignments=N
         path=app/'app_data'/CSV_NAME;raw=path.read_bytes();update(path,raw,migrate_csv(raw,assignments=assignments))
         del before,after,raw;gc.collect()
     path=HERE/'out/kanji_root.csv';raw=path.read_bytes();update(path,raw,migrate_csv(raw,assignments=assignments))
-    path=HERE/'out/word_kanji.json';raw=path.read_bytes();update(path,raw,encode(migrate_word_pairs(json.loads(raw),assignments=word_assignments)))
+    path=HERE/'out/word_kanji.json';raw=path.read_bytes();update(path,raw,encode(word_transform(json.loads(raw),assignments=word_assignments)))
     report={'write':args.write,'scope_sha256':hashlib.sha256(scope_path.read_bytes()).hexdigest(),
             'changed_files':sum(f['changed'] for f in files),'files':files,'payloads':payloads}
     if args.report:args.report.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')

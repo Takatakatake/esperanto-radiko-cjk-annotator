@@ -502,6 +502,7 @@ from reviewed_smilodont_parlament_20261205 import migrate_root_map as migrate_sm
 from reviewed_taksodi_20261205 import migrate_root_map as migrate_taksodi_20261205_roots, migrate_word_pairs as migrate_taksodi_20261205_words
 from reviewed_ksestobi_20261206 import migrate_root_map as migrate_ksestobi_20261206_roots, migrate_word_pairs as migrate_ksestobi_20261206_words
 from reviewed_sorp_six_20261206 import migrate_root_map as migrate_sorp_six_20261206_roots, migrate_word_pairs as migrate_sorp_six_20261206_words
+from reviewed_antifraz_three_20261206 import migrate_root_map as migrate_antifraz_three_20261206_roots, migrate_word_pairs as migrate_antifraz_three_20261206_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -521,6 +522,7 @@ authority = migrate_smilodont_parlament_20261205_roots(authority)
 authority = migrate_taksodi_20261205_roots(authority)
 authority = migrate_ksestobi_20261206_roots(authority)
 authority = migrate_sorp_six_20261206_roots(authority)
+authority = migrate_antifraz_three_20261206_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -540,6 +542,7 @@ wk_new = migrate_smilodont_parlament_20261205_words(wk_new)
 wk_new = migrate_taksodi_20261205_words(wk_new)
 wk_new = migrate_ksestobi_20261206_words(wk_new)
 wk_new = migrate_sorp_six_20261206_words(wk_new)
+wk_new = migrate_antifraz_three_20261206_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv
