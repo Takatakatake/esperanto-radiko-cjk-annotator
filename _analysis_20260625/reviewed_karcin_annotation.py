@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 from reviewed_las_assignment import BREAK, RUBY, atomic_bytes, load_formatter
+from reviewed_izo_meta_leucin_annotations import transform as edition_headwords
 
 HERE = Path(__file__).resolve().parent
 CURRENT = "ミドリガニの仲間"
@@ -131,7 +132,8 @@ def main():
         current = converter(original, "current")
         save(data / name, current, args.write)
         # Carry other shared annotation updates through to both editions.
-        save(archive / legacy_name, converter(current, "legacy"), args.write)
+        legacy = edition_headwords(name, converter(current, "legacy"), "legacy", formatter, widths)
+        save(archive / legacy_name, legacy, args.write)
     for name, converter in (("anno_root_ja.csv", root_csv), ("word_anno_ja.json", annotations)):
         path = HERE / "out" / name
         save(path, converter(path.read_bytes(), CURRENT), args.write)

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "version": "geotrup-izo-20261206",
+  "assignments": {
+    "geotrup": {
+      "before": "虫ᴳ",
+      "after": "甲ᴳ"
+    },
+    "izopropil": {
+      "before": "异丙",
+      "after": "等丙"
+    }
+  },
+  "word_overrides": {
+    "izo/prop/il": {
+      "before": [
+        [
+          "izo",
+          "异ᴵ"
+        ],
+        [
+          "prop",
+          "丙"
+        ],
+        [
+          "il",
+          "基"
+        ]
+      ],
+      "after": [
+        [
+          "izo",
+          "等ᴵ"
+        ],
+        [
+          "prop",
+          "丙"
+        ],
+        [
+          "il",
+          "基"
+        ]
+      ]
+    },
+    "izo/prop/il/benzen": {
+      "before": [
+        [
+          "izo",
+          "异ᴵ"
+        ],
+        [
+          "prop",
+          "丙"
+        ],
+        [
+          "il",
+          "基"
+        ],
+        [
+          "benzen",
+          "benzen"
+        ]
+      ],
+      "after": [
+        [
+          "izo",
+          "等ᴵ"
+        ],
+        [
+          "prop",
+          "丙"
+        ],
+        [
+          "il",
+          "基"
+        ],
+        [
+          "benzen",
+          "benzen"
+        ]
+      ]
+    }
+  }
+}

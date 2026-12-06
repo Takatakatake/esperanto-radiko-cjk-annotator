@@ -12,10 +12,10 @@ SIMPLE = {
     "koleopter": "甲ᴷᴸ", "retort": "锅ᴿ",
 }
 WHOLE = {**SIMPLE, "biont": "生ᴮᴵ在ᴼ", "biontologi": "生ᴮᴵ在ᴼ学ᴸᴳ",
-         "bi": "生ᴮᴵ", "ont": "将", "izopropil": "异丙", "izo": "等ᴵ",
+         "bi": "生ᴮᴵ", "ont": "将", "izopropil": "等丙", "izo": "等ᴵ",
          "propil": "丙", "fremd": "异"}
 BIO = [("生ᴮᴵ", "bi"), ("在ᴼ", "ont")]
-ISO = [("异ᴵ", "izo"), ("丙", "prop"), ("基", "il")]
+ISO = [("等ᴵ", "izo"), ("丙", "prop"), ("基", "il")]
 
 
 class ReviewedAssignments(unittest.TestCase):
