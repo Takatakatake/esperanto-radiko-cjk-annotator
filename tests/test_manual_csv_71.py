@@ -48,6 +48,12 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'sorp': ('木ˢ', '果ˢᴿ'),
+    'okrom': ('木ᴼᴷ', '轻木'),
+    'orikterop': ('兽ᴼᵀ', '土豚'),
+    'orikteropod': ('兽ᴼᴰ', '土豚ᴼᴰ'),
+    'pulmonari': ('草ᴾᵁᴸᴹ', '肺草'),
+    'linĉ': ('刑ᴸ', '私刑'),
     'ksestobi': ('虫ᴷˢ', '甲ᴷˢ'),
     'taksodi': ('木ᵀᴷ', '杉ᵀ'),
     'smilodont': ('兽ˢᴹ', '刃齿虎'),
