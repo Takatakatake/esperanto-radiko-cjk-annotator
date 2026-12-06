@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "version": "biont-four-20261206",
+  "assignments": {
+    "biont": {
+      "before": "生ᴮᴵ将",
+      "after": "生ᴮᴵ在ᴼ"
+    },
+    "verbezen": {
+      "before": "草ⱽᶻ",
+      "after": "菊ⱽᶻ"
+    },
+    "kokcinel": {
+      "before": "虫ᴷᶜ",
+      "after": "甲ᴷᴷ"
+    },
+    "izopropil": {
+      "before": "等丙",
+      "after": "异丙"
+    }
+  },
+  "word_overrides": {
+    "bi/ont": {
+      "before": [
+        [
+          "bi",
+          "生ᴮᴵ"
+        ],
+        [
+          "ont",
+          "将"
+        ]
+      ],
+      "after": [
+        [
+          "bi",
+          "生ᴮᴵ"
+        ],
+        [
+          "ont",
+          "在ᴼ"
+        ]
+      ]
+    },
+    "izo/prop/il": {
+      "before": [
+        [
+          "izo",
+          "等ᴵ"
+        ],
+        [
+          "prop",
+          "丙"
+        ],
+        [
+          "il",
+          "基"
+        ]
+      ],
+      "after": [
+        [
+          "izo",
+          "异ᴵ"
+        ],
+        [
+          "prop",
+          "丙"
+        ],
+        [
+          "il",
+          "基"
+        ]
+      ]
+    },
+    "izo/prop/il/benzen": {
+      "before": [
+        [
+          "izo",
+          "等ᴵ"
+        ],
+        [
+          "prop",
+          "丙"
+        ],
+        [
+          "il",
+          "基"
+        ],
+        [
+          "benzen",
+          "benzen"
+        ]
+      ],
+      "after": [
+        [
+          "izo",
+          "异ᴵ"
+        ],
+        [
+          "prop",
+          "丙"
+        ],
+        [
+          "il",
+          "基"
+        ],
+        [
+          "benzen",
+          "benzen"
+        ]
+      ]
+    }
+  },
+  "preserved": {
+    "bi": "生ᴮᴵ",
+    "ont": "将",
+    "izo": "等ᴵ",
+    "propil": "丙",
+    "fremd": "异",
+    "verbesin": "菊ⱽ",
+    "koleopter": "甲ᴷᴸ",
+    "retort": "锅ᴿ"
+  },
+  "rationale": {
+    "biont": "生きているもの。「在」はこの語の中に限って使う。",
+    "verbezen": "verbesin と同じキク科の属 Verbesina を表す。両語の識別子を区別する。",
+    "kokcinel": "テントウムシが甲虫目に属することを示す。",
+    "izopropil": "この語の異性体としての意味を「异」で示す。等圧・等温の izo は従来どおり。"
+  }
+}
