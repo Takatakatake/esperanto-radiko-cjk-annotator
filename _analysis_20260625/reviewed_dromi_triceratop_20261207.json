@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "assignments": {
+    "dromi": {
+      "before": "虾ᴰᴿ",
+      "after": "蟹ᴰ"
+    },
+    "triceratop": {
+      "before": "龙ᵀ",
+      "after": "三角龙"
+    }
+  },
+  "rationale": {
+    "dromi": "カイカムリ属 Dromia は海綿などを背負うカニ。krab＝蟹 を無印に保ち、蟹に語頭の識別子を添える。",
+    "triceratop": "中国名「三角龙」の三と角は目の上の二本と鼻の上の一本を示し、龙が恐竜名の手掛かりになる。語源の「三・角・顔」を覚えつつ、既存の独立語根 triceratop をそのまま保つ。"
+  },
+  "sources": [
+    "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=98305",
+    "https://ivpp.cas.cn/xwdt/tpxw/201811/t20181103_5153872.html"
+  ]
+}
