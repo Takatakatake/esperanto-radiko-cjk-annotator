@@ -52,6 +52,8 @@ LATER_CURRENT_ASSIGNMENTS = {
     'verbezen': ('草ⱽᶻ', '菊ⱽᶻ'),
     'kokcinel': ('虫ᴷᶜ', '甲ᴷᴷ'),
     'geotrup': ('虫ᴳ', '甲ᴳ'),
+    'dromi': ('虾ᴰᴿ', '蟹ᴰ'),
+    'triceratop': ('龙ᵀ', '三角龙'),
     'antifraz': ('抗ᴬ句', '反ᴬ句'),
     'hemion': ('马ᴴ', '驴ᴴ'),
     'kulan': ('马ᴷ', '驴ᴷᴸ'),
