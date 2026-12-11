@@ -63,6 +63,8 @@ LATER_CURRENT_ASSIGNMENTS = {
     'paleont': ('古ᴾᴺ', '古ᴾ在ᴼ'),
     'paleontolog': ('古ᴾᴺ学家', '古ᴾ在ᴼ学家'),
     'paleontologi': ('古ᴾᴺ学ᴸᴳ', '古ᴾ在ᴼ学ᴸᴳ'),
+    'holoste': ('硬骨', '全ᴴ骨'),
+    'onkocerk': ('盘尾', '丝虫ᴼ'),
     'serval': ('兽ˢ', '猫ˢ'),
     'pudu': ('兽ᴾ', '鹿ᴾ'),
     'ojstr': ('虫ᴼ', '蝇ᴼ'),
