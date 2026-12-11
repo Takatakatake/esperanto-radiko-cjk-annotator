@@ -508,6 +508,7 @@ from reviewed_geotrup_izo_20261206 import migrate_root_map as migrate_geotrup_iz
 from reviewed_dromi_triceratop_20261207 import migrate_root_map as migrate_dromi_triceratop_20261207_roots, migrate_word_pairs as migrate_dromi_triceratop_20261207_words
 from reviewed_muskarden_anodont_20261211 import migrate_root_map as migrate_muskarden_anodont_20261211_roots, migrate_word_pairs as migrate_muskarden_anodont_20261211_words
 from reviewed_serval_anod_20261211 import migrate_root_map as migrate_serval_anod_20261211_roots, migrate_word_pairs as migrate_serval_anod_20261211_words
+from reviewed_spat_tsetse_20261211 import migrate_root_map as migrate_spat_tsetse_20261211_roots, migrate_word_pairs as migrate_spat_tsetse_20261211_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -533,6 +534,7 @@ authority = migrate_geotrup_izo_20261206_roots(authority)
 authority = migrate_dromi_triceratop_20261207_roots(authority)
 authority = migrate_muskarden_anodont_20261211_roots(authority)
 authority = migrate_serval_anod_20261211_roots(authority)
+authority = migrate_spat_tsetse_20261211_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -558,6 +560,7 @@ wk_new = migrate_geotrup_izo_20261206_words(wk_new)
 wk_new = migrate_dromi_triceratop_20261207_words(wk_new)
 wk_new = migrate_muskarden_anodont_20261211_words(wk_new)
 wk_new = migrate_serval_anod_20261211_words(wk_new)
+wk_new = migrate_spat_tsetse_20261211_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv
