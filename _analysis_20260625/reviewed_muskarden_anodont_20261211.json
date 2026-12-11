@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "assignments": {
+    "muskarden": {
+      "before": "鼠ᴹᴿ",
+      "after": "睡鼠ᴹ"
+    },
+    "anodont": {
+      "before": "贝ᴬ",
+      "after": "蚌ᴬ"
+    }
+  },
+  "rationale": {
+    "muskarden": "Muscardinus avellanarius はヤマネ科。中国語の睡鼠と実際の冬眠に対応し、glir＝睡鼠と共用する。",
+    "anodont": "Anodonta は无齿蚌属と呼ばれる淡水二枚貝。既存の蚌を共用し、語根指定のᴬと通常のan/odont/oの分解を保つ。"
+  },
+  "retained": {
+    "bapt": "洗ᴮ",
+    "student": "学ˢ",
+    "koloid": "胶ᴷᴸ"
+  },
+  "sources": [
+    "https://www.mammaldiversity.org/taxon/1001530/",
+    "https://www.tbn.org.tw/taxa/03d4c641-55fb-460a-b49f-c15348a123cf"
+  ]
+}

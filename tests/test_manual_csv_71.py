@@ -54,6 +54,8 @@ LATER_CURRENT_ASSIGNMENTS = {
     'geotrup': ('虫ᴳ', '甲ᴳ'),
     'dromi': ('虾ᴰᴿ', '蟹ᴰ'),
     'triceratop': ('龙ᵀ', '三角龙'),
+    'muskarden': ('鼠ᴹᴿ', '睡鼠ᴹ'),
+    'anodont': ('贝ᴬ', '蚌ᴬ'),
     'antifraz': ('抗ᴬ句', '反ᴬ句'),
     'hemion': ('马ᴴ', '驴ᴴ'),
     'kulan': ('马ᴷ', '驴ᴷᴸ'),
