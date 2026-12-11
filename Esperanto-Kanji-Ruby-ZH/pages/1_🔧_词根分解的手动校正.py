@@ -11,7 +11,9 @@
   - 校正只对「该单词本身」生效(固定形),不会破坏共享子字符串的其他单词(如 sportisto)。
 """
 import streamlit as st
-import esp_assignment_edition as editions
+from esp_deployed_metadata import current_editions
+
+editions = current_editions()
 import json, re, os
 
 # Resolve data from this file without changing Streamlit's working directory.
