@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "assignments": {
+    "serval": {
+      "before": "兽ˢ",
+      "after": "猫ˢ"
+    },
+    "pudu": {
+      "before": "兽ᴾ",
+      "after": "鹿ᴾ"
+    },
+    "ojstr": {
+      "before": "虫ᴼ",
+      "after": "蝇ᴼ"
+    }
+  },
+  "additions": {
+    "anod": "阳ᴬ"
+  },
+  "retained": {
+    "katod": "阴",
+    "sun": "阳"
+  },
+  "rationale": {
+    "serval": "サーバルはネコ科。既存の猫と共用する。",
+    "pudu": "プーズーはシカ科。鹿と同じ画数で分類が伝わる。",
+    "ojstr": "ヒツジバエ属はハエ目ヒツジバエ科。muŝ＝蝇と共用する。",
+    "anod": "独立語根anod（陽極）は、katod＝阴と対になる阳で示す。無印はsun（太陽）に残し頭文字を添える。既存のan/odont/oは独立した別の解析。"
+  },
+  "sources": [
+    "https://db.kahaku.go.jp/exh/detail?cls=col_z1_01&pkey=1747010",
+    "https://www.parks.or.jp/sczoo/guide/000/000338.html",
+    "https://entsoc.org/sheep-bot-fly-1",
+    "https://reta-vortaro.de/revo/art/anod.html"
+  ]
+}

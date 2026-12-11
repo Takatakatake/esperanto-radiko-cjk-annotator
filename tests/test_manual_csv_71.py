@@ -56,6 +56,10 @@ LATER_CURRENT_ASSIGNMENTS = {
     'triceratop': ('龙ᵀ', '三角龙'),
     'muskarden': ('鼠ᴹᴿ', '睡鼠ᴹ'),
     'anodont': ('贝ᴬ', '蚌ᴬ'),
+    'serval': ('兽ˢ', '猫ˢ'),
+    'pudu': ('兽ᴾ', '鹿ᴾ'),
+    'ojstr': ('虫ᴼ', '蝇ᴼ'),
+    'anod': (None, '阳ᴬ'),
     'antifraz': ('抗ᴬ句', '反ᴬ句'),
     'hemion': ('马ᴴ', '驴ᴴ'),
     'kulan': ('马ᴷ', '驴ᴷᴸ'),
@@ -356,6 +360,8 @@ def historical_current_bytes(raw):
             if root in seen or body.decode('utf-8') != root + ',' + new:
                 raise ValueError('Unexpected later assignment row: ' + root)
             seen.add(root)
+            if old is None:
+                continue  # This independent root was added after the historical baseline.
             line = (root + ',' + old).encode('utf-8') + ending
         restored.append(line)
     if seen != set(LATER_CURRENT_ASSIGNMENTS):
@@ -389,7 +395,7 @@ class ManualCsv71Tests(unittest.TestCase):
             self.assertEqual(hashlib.sha256(before).hexdigest(), item['before_sha256'])
             self.assertTrue(raw.startswith(retained_bytes))
             self.assertEqual(len(appended), 71)
-            self.assertEqual(len(rows), item['authority_rows'])
+            self.assertEqual(len(rows), item['authority_rows'] + (1 if item['edition'] == 'current' else 0))
             self.assertEqual(mapping(b''.join(appended)), {r:v[item['edition']] for r,v in ADDED.items()})
             maps[item['edition'], item['lang']] = rows
             REPORT['csv'].append({'edition':item['edition'], 'language':item['lang'],
