@@ -29,20 +29,9 @@ except RuntimeError:
     pass
 
 # 从 esp_text_replacement_module.py 中导入必要函数
-from esp_text_replacement_module import (
-    x_to_circumflex,
-    x_to_hat,
-    hat_to_circumflex,
-    circumflex_to_hat,
+from esp_deployed_engine import current_engine
 
-    replace_esperanto_chars,
-    import_placeholders,
-
-    orchestrate_comprehensive_esperanto_text_replacement,
-    parallel_process,
-    apply_ruby_html_header_and_footer,
-    circumflex_to_x, hat_to_x,
-)
+_engine = current_engine(APP_DIR)
 
 # --------------------------------------------------------------------
 # 通过对函数的结果进行 cache_data，可以加快读取默认的替换用 JSON 文件(可能有 50MB左右)
@@ -324,15 +313,15 @@ def convert_submitted_text(
         except Exception:
             pass
 
-    placeholders_for_skipping_replacements: List[str] = import_placeholders(
+    placeholders_for_skipping_replacements: List[str] = _engine.import_placeholders(
         os.path.join(DATA_DIR, 'placeholders_skip.txt')
     )
-    placeholders_for_localized_replacement: List[str] = import_placeholders(
+    placeholders_for_localized_replacement: List[str] = _engine.import_placeholders(
         os.path.join(DATA_DIR, 'placeholders_localcapture.txt')
     )
 
     if use_parallel:
-        processed_text = parallel_process(
+        processed_text = _engine.parallel_process(
             text=text0,
             num_processes=num_processes,
             placeholders_for_skipping_replacements=placeholders_for_skipping_replacements,
@@ -345,7 +334,7 @@ def convert_submitted_text(
             explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition
         )
     else:
-        processed_text = orchestrate_comprehensive_esperanto_text_replacement(
+        processed_text = _engine.orchestrate_comprehensive_esperanto_text_replacement(
             text=text0,
             placeholders_for_skipping_replacements=placeholders_for_skipping_replacements,
             replacements_list_for_localized_string=replacements_list_for_localized_string,
@@ -370,7 +359,7 @@ def convert_submitted_text(
         if _auto:
             _GGx = _ovx.merge_overlay(replacements_final_list, _auto)
             if use_parallel:
-                processed_text = parallel_process(
+                processed_text = _engine.parallel_process(
                     text=text0, num_processes=num_processes,
                     placeholders_for_skipping_replacements=placeholders_for_skipping_replacements,
                     replacements_list_for_localized_string=replacements_list_for_localized_string,
@@ -381,7 +370,7 @@ def convert_submitted_text(
                     reviewed_local_decompositions=reviewed_local_decompositions,
                     explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition)
             else:
-                processed_text = orchestrate_comprehensive_esperanto_text_replacement(
+                processed_text = _engine.orchestrate_comprehensive_esperanto_text_replacement(
                     text=text0,
                     placeholders_for_skipping_replacements=placeholders_for_skipping_replacements,
                     replacements_list_for_localized_string=replacements_list_for_localized_string,
@@ -396,16 +385,16 @@ def convert_submitted_text(
 
     # 将上标形式等应用到结果中
     if letter_type == 'ĉ ĝ ĥ ĵ ŝ ŭ (标准)':
-        processed_text = replace_esperanto_chars(processed_text, x_to_circumflex)
-        processed_text = replace_esperanto_chars(processed_text, hat_to_circumflex)
+        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.x_to_circumflex)
+        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.hat_to_circumflex)
     elif letter_type == 'cx gx hx jx sx ux (x形式)':
-        processed_text = replace_esperanto_chars(processed_text, circumflex_to_x)
-        processed_text = replace_esperanto_chars(processed_text, hat_to_x)
+        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.circumflex_to_x)
+        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.hat_to_x)
     elif letter_type == 'c^ g^ h^ j^ s^ u^ (^形式)':
-        processed_text = replace_esperanto_chars(processed_text, x_to_hat)
-        processed_text = replace_esperanto_chars(processed_text, circumflex_to_hat)
+        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.x_to_hat)
+        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.circumflex_to_hat)
 
-    return apply_ruby_html_header_and_footer(processed_text, format_type)
+    return _engine.apply_ruby_html_header_and_footer(processed_text, format_type)
 
 
 if submit_btn:
