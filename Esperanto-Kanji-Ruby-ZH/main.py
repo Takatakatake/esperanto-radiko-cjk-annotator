@@ -4,7 +4,9 @@
 # --------------------------------------------------------------------
 
 import streamlit as st
-import esp_assignment_edition as editions
+from esp_deployed_metadata import current_editions
+
+editions = current_editions()
 import esp_input_state as input_state
 import esp_occurrence_senses as occurrence_senses
 import re
