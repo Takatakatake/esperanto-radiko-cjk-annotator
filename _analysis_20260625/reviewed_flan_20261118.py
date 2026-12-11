@@ -86,7 +86,7 @@ def migrate_payload(payload,formatter,widths,*,assignments=VALUES):
 def encode(value):return json.dumps(value,ensure_ascii=False).encode('utf-8')
 
 def main(argv=None,*,assignments=VALUES,scope_path=SCOPE_PATH,word_assignments=None,
-         payload_transform=migrate_payload,word_transform=migrate_word_pairs):
+         payload_transform=migrate_payload,word_transform=migrate_word_pairs,csv_transform=migrate_csv):
     if word_assignments is None:
         word_assignments = assignments
     parser=argparse.ArgumentParser(description=__doc__)
@@ -109,9 +109,9 @@ def main(argv=None,*,assignments=VALUES,scope_path=SCOPE_PATH,word_assignments=N
         if lang=='JA':
             path=app/'app_data/置換リスト_漢字_純粋置換.json'
             update(path,path.read_bytes(),encode(pure_payload(after)))
-        path=app/'app_data'/CSV_NAME;raw=path.read_bytes();update(path,raw,migrate_csv(raw,assignments=assignments))
+        path=app/'app_data'/CSV_NAME;raw=path.read_bytes();update(path,raw,csv_transform(raw,assignments=assignments))
         del before,after,raw;gc.collect()
-    path=HERE/'out/kanji_root.csv';raw=path.read_bytes();update(path,raw,migrate_csv(raw,assignments=assignments))
+    path=HERE/'out/kanji_root.csv';raw=path.read_bytes();update(path,raw,csv_transform(raw,assignments=assignments))
     path=HERE/'out/word_kanji.json';raw=path.read_bytes();update(path,raw,encode(word_transform(json.loads(raw),assignments=word_assignments)))
     report={'write':args.write,'scope_sha256':hashlib.sha256(scope_path.read_bytes()).hexdigest(),
             'changed_files':sum(f['changed'] for f in files),'files':files,'payloads':payloads}
