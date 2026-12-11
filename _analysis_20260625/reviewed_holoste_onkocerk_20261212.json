@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "assignments": {
+    "holoste": {
+      "before": "硬骨",
+      "after": "全ᴴ骨"
+    },
+    "onkocerk": {
+      "before": "盘尾",
+      "after": "丝虫ᴼ"
+    }
+  },
+  "retained": {
+    "fragment": "碎ᶠᴳ",
+    "opilion": "盲蛛",
+    "falangi": "蛛ᶠ",
+    "tegment": "顶ᵀ"
+  },
+  "rationale": {
+    "holoste": "魚の全骨類と植物属 Holosteum の両義に共通する学名の構成（全体＋骨）を表す。holo と ost の表記を生かし、語根の境界を保つ。",
+    "onkocerk": "糸状虫属の仲間と分かる丝虫を優先する。盘尾は属を特定する中国語名に由来するが、字形から生物の姿を思い浮かべにくい。filari の無印と vukeri の ⱽ に対して ᴼ を用いる。",
+    "fragment": "碎はかけら・断片的な状態を想起できる。既存表記の短さと、無印の frakas との区別を保つ。",
+    "opilion": "盲蛛は中国語の属名「盲蛛属」の中核。字面は眼の有無を断定するものではない。",
+    "falangi": "ザトウムシの多くには眼があり、盲を加えると誤解されやすいため、蛛ᶠを保つ。",
+    "tegment": "頂部を表す顶は建物や車両の屋根、比喩に共通する。"
+  },
+  "sources": [
+    "https://www.mobot.org/mobot/latindict/keyDetail.aspx?keyWord=oste",
+    "https://www.vertpala.ac.cn/CN/Y2017/V55/I2/162",
+    "https://www.jstage.jst.go.jp/article/mez/66/2/66_23/_article",
+    "https://www.nmns.edu.tw/scienceimages/no7/b5ac31ee-fb18-11eb-ad5a-47209e113cf8/"
+  ]
+}
