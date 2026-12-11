@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "assignments": {
+    "ŝpat": {
+      "before": "耕ˢ̂",
+      "after": "锹"
+    },
+    "cece": {
+      "before": "虫ᶜ",
+      "after": "蝇ᶜ"
+    },
+    "glosin": {
+      "before": "虫ᴳᴺ",
+      "after": "蝇ᴳ"
+    }
+  },
+  "retained": {
+    "cigared": "烟ᶜ",
+    "lukan": "锹甲"
+  },
+  "rationale": {
+    "ŝpat": "鋤・踏み鋤を指す道具の語根。「锹」で農具自体を表せる。クワガタは既成名の锹甲に保つ。",
+    "cece": "ツェツェバエの通称で、ハエ目ツェツェバエ属を指す。既存の蝇を共用し、通称の頭文字を残す。",
+    "glosin": "Glossina はハエ目ツェツェバエ属。通称 cece と同じ蝇の字で示し、頭文字で読み分ける。",
+    "cigared": "紙巻きたばこは tabak・cigar と烟を共用し、識別子と注釈で区別する。",
+    "lukan": "クワガタムシの Lucanus は中国語で锹甲属。锹は鍬形の特徴、甲は甲虫を表し、農具の锹と読み分けられる。"
+  },
+  "sources": [
+    "https://reta-vortaro.de/revo/art/sxpat.html",
+    "https://reta-vortaro.de/revo/art/cece.html",
+    "https://reta-vortaro.de/revo/art/glosin.html",
+    "https://reta-vortaro.de/revo/art/lukan.html"
+  ]
+}
