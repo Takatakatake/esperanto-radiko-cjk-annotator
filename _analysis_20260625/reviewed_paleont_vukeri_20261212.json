@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "assignments": {
+    "vukeri": {
+      "before": "虫ⱽᴷ",
+      "after": "丝虫ⱽ"
+    },
+    "paleont": {
+      "before": "古ᴾᴺ",
+      "after": "古ᴾ在ᴼ"
+    },
+    "paleontolog": {
+      "before": "古ᴾᴺ学家",
+      "after": "古ᴾ在ᴼ学家"
+    },
+    "paleontologi": {
+      "before": "古ᴾᴺ学ᴸᴳ",
+      "after": "古ᴾ在ᴼ学ᴸᴳ"
+    }
+  },
+  "retained": {
+    "filari": "丝虫",
+    "etiked": "标ᴱ"
+  },
+  "rationale": {
+    "vukeri": "Wuchereria は糸状虫属。糸状の体を丝、虫の仲間を虫で示し、既存の filari＝丝虫 と本体を共用する。",
+    "filari": "糸状虫を表す既存の無印を保つ。",
+    "paleont": "国際的な古生物学の語形の古い時代 (paléo-) と存在するもの (onto-) を、paleo の古ᴾ と biont で使う在ᴼで表す。登録された paleont の境界を維持する。",
+    "paleontolog": "古生物学者。paleont の表示を反映し、既存の学家を保つ。",
+    "paleontologi": "古生物学。paleont の表示を反映し、既存の学ᴸᴳを保つ。",
+    "etiked": "标签にすると13画増える。ラベル等の標識を簡潔に表す既存の标ᴱを維持する。",
+    "reklam": "宣の他の用例と比較して判断するため保留。現行表示を維持する。"
+  },
+  "pending_review": {
+    "reklam": "宣ᴿ"
+  },
+  "sources": [
+    "https://www.mhlw.go.jp/content/10701000/001501598.pdf#page=240",
+    "https://www.dictionnaire-academie.fr/article/A9P0146",
+    "https://github.com/Takatakatake/kanji_assign/blob/main/_homonym.tsv#L102"
+  ]
+}
