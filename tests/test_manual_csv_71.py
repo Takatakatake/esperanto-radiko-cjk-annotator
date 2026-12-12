@@ -71,6 +71,8 @@ LATER_CURRENT_ASSIGNMENTS = {
     'blastocer': ('兽ᴮˢ', '鹿ᴮᴸ'),
     'barbaden': ('西番莲', '蔓ᴮ'),
     'dikotom': ('叉ᴰ', '二ᴰᴷ切ᵀᴼ'),
+    'inĝenier': ('技ᴵ', '技师'),
+    'sakarid': ('糖ˢᴰ', '蔗子'),
     'serval': ('兽ˢ', '猫ˢ'),
     'pudu': ('兽ᴾ', '鹿ᴾ'),
     'ojstr': ('虫ᴼ', '蝇ᴼ'),
