@@ -55,6 +55,25 @@ class EngineerAndSaccharideTests(unittest.TestCase):
                         self.assertEqual(seen, set(expected))
                     del payload
 
+    def test_exact_glosses_allow_partial_dictionaries(self):
+        import importlib.util
+        path = ROOT / "Esperanto-Kanji-Ruby-JA" / "esp_text_replacement_module.py"
+        spec = importlib.util.spec_from_file_location("ja_sugar_probe", path)
+        rt = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(rt)
+        marked = ["sakaroz", "Sakaroz", "SAKAROZ", "sakarid", "monosakarid",
+                  "disakarid", "trisakarid", "polisakarid", "sakar", "id", "xsakaroz"]
+        self.assertEqual(rt._current_sugar_renderings(marked, []), {})
+        sugar = ["sakarid", "<ruby>sakarid<rt>糖類</rt></ruby>", "$1$"]
+        sucrose = [" sakarozo ", " <ruby>sakaroz<rt>ショ糖</rt></ruby>o ", " $2$ "]
+        self.assertEqual(rt._current_sugar_renderings(marked, [sugar]), {"sakarid": sugar[1]})
+        expected = {stem: f"<ruby>{stem}<rt>ショ糖</rt></ruby>" for stem in marked[:3]}
+        self.assertEqual(rt._current_sugar_renderings(marked, [sucrose]), expected)
+        self.assertEqual(rt._current_sugar_renderings(marked, [["sakarozo", "CUSTOM", "$3$"]]), {})
+        for stem in marked[3:8]:
+            self.assertEqual(rt._current_sugar_renderings(marked, [[stem, "CUSTOM", "$3$"]]),
+                             {stem: "CUSTOM"})
+
     def test_japanese_glosses(self):
         app = ROOT / "Esperanto-Kanji-Ruby-JA" / "app_data"
         legacy = ROOT / "assignment_editions/legacy/JA"

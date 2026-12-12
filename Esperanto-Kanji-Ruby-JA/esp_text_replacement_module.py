@@ -517,6 +517,34 @@ _CURRENT_SACCHARIDE_GLOSSES = frozenset(
 )
 
 
+_CURRENT_SUCROSE_GLOSSES = frozenset({"sakaroz", "Sakaroz", "SAKAROZ"})
+
+
+def _current_sugar_renderings(payloads, global_rules):
+    """Only reuse exact annotated stems. Partial dictionaries can omit any of them."""
+    wanted = _CURRENT_SACCHARIDE_GLOSSES.intersection(payloads)
+    sucrose = _CURRENT_SUCROSE_GLOSSES.intersection(payloads)
+    if not (wanted or sucrose):
+        return {}
+    results = {}
+    for old, new, _ in global_rules or ():
+        if not isinstance(old, str) or not isinstance(new, str):
+            continue
+        key = old.strip(' ')
+        if key in wanted and new.strip(' '):
+            results.setdefault(key, new.strip(' '))
+        if key == 'sakarozo' and sucrose:
+            # The typed whole word supplies the gloss, with the final o
+            # outside the ruby. Keep the spelling chosen inside each marker.
+            typed = new.strip(' ')
+            if typed.startswith('<ruby>sakaroz<rt') and typed.endswith('</ruby>o'):
+                for stem in sucrose:
+                    results.setdefault(stem, typed[:-1].replace('>sakaroz<', f'>{stem}<', 1))
+        if len(results) == len(wanted) + len(sucrose):
+            break
+    return results
+
+
 def _render_localized_payload(payload, local_rules, finalized, reviewed, escape):
     if payload in reviewed:
         return reviewed[payload]
@@ -590,10 +618,6 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
     payloads = [text[m.start(1):m.end(1)] for m in matches]
     if reviewed_local_decompositions and assignment_edition == 'current':
         exact_forms = _LOCALIZED_GLOBAL_EXACT_REVIEWED | _CURRENT_PECAJ_INFLECTIONS
-        if format_type == 'HTML格式_Ruby文字_大小调整':
-            # Only a whole marked payload can reuse the annotated global stem.
-            # In particular @sakar@@id@ must remain two separately chosen roots.
-            exact_forms |= _CURRENT_SACCHARIDE_GLOSSES
     else:
         exact_forms = _LOCALIZED_GLOBAL_EXACT_REVIEWED
     finalized = _finalized_global_renderings_for_exact_matches(payloads, global_rules, exact_forms)
@@ -604,13 +628,8 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
     reviewed.update(_reviewed_corpus_renderings(payloads, local_rules, global_rules, reviewed_local_decompositions))
     if reviewed_local_decompositions and assignment_edition == 'current':
         reviewed.update(_explicit_canonical_renderings(payloads, format_type))
-        if format_type == 'HTML格式_Ruby文字_大小调整' and 'sakaroz' in payloads:
-            # Keep the reviewed sucrose headword, without changing sakar + oz.
-            typed = _finalized_global_renderings_for_exact_matches(
-                ['sakarozo'], global_rules, {'sakarozo'}
-            )['sakarozo']
-            if typed.endswith('</ruby>o'):
-                reviewed['sakaroz'] = typed[:-1]
+        if format_type == 'HTML格式_Ruby文字_大小调整':
+            reviewed.update(_current_sugar_renderings(payloads, global_rules))
 
     def render_local(payload):
         return _render_localized_payload(payload, local_rules, finalized, reviewed, escape)
