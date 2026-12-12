@@ -128,6 +128,7 @@ from reviewed_deer_vine_20261212 import migrate_payload as migrate_deer_vine_202
 from reviewed_engineer_saccharide_20261212 import migrate_payload as migrate_engineer_saccharide_20261212_payload, migrate_csv as migrate_engineer_saccharide_20261212_csv, migrate_word_pairs as migrate_engineer_saccharide_20261212_words
 from reviewed_tang_twelve_20261212 import migrate_payload as migrate_tang_twelve_20261212_payload, migrate_csv as migrate_tang_twelve_20261212_csv, migrate_word_pairs as migrate_tang_twelve_20261212_words
 from reviewed_kredit_trilobit_20261213 import migrate_payload as migrate_kredit_trilobit_20261213_payload, migrate_csv as migrate_kredit_trilobit_20261213_csv, migrate_word_pairs as migrate_kredit_trilobit_20261213_words
+from reviewed_kredit_audio_20261213 import migrate_payload as migrate_kredit_audio_20261213_payload, migrate_csv as migrate_kredit_audio_20261213_csv, migrate_word_pairs as migrate_kredit_audio_20261213_words
 from reviewed_ligatur_20261031 import migrate_payload as migrate_ligatur_payload, migrate_csv as migrate_ligatur_csv, migrate_word_pairs as migrate_ligatur_words
 from reviewed_fuz_20261029 import migrate_payload as migrate_fuz_payload, migrate_csv as migrate_fuz_csv, migrate_word_pairs as migrate_fuz_words
 from reviewed_stal import migrate_payload as migrate_stal_payload, migrate_csv as migrate_stal_csv, migrate_word_pairs as migrate_stal_words
@@ -305,6 +306,7 @@ word_kanji = migrate_deer_vine_20261212_words(word_kanji)
 word_kanji = migrate_engineer_saccharide_20261212_words(word_kanji)
 word_kanji = migrate_tang_twelve_20261212_words(word_kanji)
 word_kanji = migrate_kredit_trilobit_20261213_words(word_kanji)
+word_kanji = migrate_kredit_audio_20261213_words(word_kanji)
 print(f"word_kanji {len(word_kanji)}語形 / FMT={FMT}")
 
 # 漢字化「偽分解」(ユーザー方針: 注釈ルビ=コーパス準拠で一体, 漢字=マスター準拠で分解)。
@@ -490,6 +492,8 @@ def process(key, write):
                      migrate_tang_twelve_20261212_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
         atomic_bytes(Path(lp(DATA+KANJI_CSV_NAME)),
                      migrate_kredit_trilobit_20261213_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
+        atomic_bytes(Path(lp(DATA+KANJI_CSV_NAME)),
+                     migrate_kredit_audio_20261213_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
     csvp = DATA+KANJI_CSV_NAME if (write and os.path.exists(lp(DATA+KANJI_CSV_NAME))) else KANJI_CSV_SRC
     kset = _kanji_settings(DATA)
     combined=generate(APPDIR,DATA,csvp,kset,DATA+USER,DATA+ESTEM,DATA+ROOTS,FMT,word_anno=word_kanji,important_stems=IMP)
@@ -607,6 +611,7 @@ def process(key, write):
     combined = migrate_engineer_saccharide_20261212_payload(combined, formatter, widths)
     combined = migrate_tang_twelve_20261212_payload(combined, formatter, widths)
     combined = migrate_kredit_trilobit_20261213_payload(combined, formatter, widths)
+    combined = migrate_kredit_audio_20261213_payload(combined, formatter, widths)
     if write:
         # 大JSONはリポジトリの正規形(改行なし)で保存。
         atomic_json_dump(lp(DATA+KANJI_JSON_NAME), combined)

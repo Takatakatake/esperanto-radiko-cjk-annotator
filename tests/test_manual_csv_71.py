@@ -87,6 +87,8 @@ LATER_CURRENT_ASSIGNMENTS = {
     'antiproton': ('抗ᴬ质子子ᴼ', '反ᴬ质子子ᴼ'),
     'kredit': ('贷', '信受'),
     'trilobit': ('三叶ᴸ受', '三叶ᴸ虫'),
+    'fonograf': ('声ᶠ', '声ᶠᴼ记ᴳ'),
+    'magnetofon': ('磁ᴹᶠ', '磁声ᶠᴼ'),
     'serval': ('兽ˢ', '猫ˢ'),
     'pudu': ('兽ᴾ', '鹿ᴾ'),
     'ojstr': ('虫ᴼ', '蝇ᴼ'),
