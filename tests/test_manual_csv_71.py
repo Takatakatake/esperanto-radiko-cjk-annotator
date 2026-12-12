@@ -85,6 +85,8 @@ LATER_CURRENT_ASSIGNMENTS = {
     'antitez': ('抗ᴬ题ᵀᶻ', '反ᴬ题ᵀᶻ'),
     'antipod': ('抗ᴬ足ᴾᴼ', '反ᴬ足ᴾᴼ'),
     'antiproton': ('抗ᴬ质子子ᴼ', '反ᴬ质子子ᴼ'),
+    'kredit': ('贷', '信受'),
+    'trilobit': ('三叶ᴸ受', '三叶ᴸ虫'),
     'serval': ('兽ˢ', '猫ˢ'),
     'pudu': ('兽ᴾ', '鹿ᴾ'),
     'ojstr': ('虫ᴼ', '蝇ᴼ'),
