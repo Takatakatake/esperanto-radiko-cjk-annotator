@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "assignments": {
+    "skafark": {
+      "before": "贝ˢ",
+      "after": "赤贝"
+    }
+  },
+  "retained": {
+    "kolesterol": "胆醇",
+    "sterol": "固醇"
+  },
+  "rationale": {
+    "skafark": "辞書が指す Scapharca broughtonii はアカガイ。血液や身の色を赤、貝類を贝で示す。中国語でも同じ種を赤贝と呼び、両字とも既存の語根と共用できる。独立語根に同じ表記がなく、識別子は付けない。",
+    "kolesterol": "胆と醇をともに使うのはコレステロールの系列だけで、胆汁とアルコール類の手掛かりが二字で得られる。胆固醇の32画に対し24画で書ける短さを優先する。同義形 kolesterin と血中量を表す kolesterolemi もこの表記にそろえる。",
+    "sterol": "固は語源にある固さを、醇はアルコール類であることを示す。固醇は中国語でもステロールを表し、コレステロールの胆醇と区別できる。"
+  },
+  "sources": [
+    "https://www.knsk-osaka.jp/zukan/zukan_database/osakawan/8050b3250f4abcc/a29c6b40af378de.html",
+    "https://xuebao.dlou.edu.cn/article/2020/2095-1388/202006017.html",
+    "https://www.cfs.gov.hk/sc_chi/nutrient/nutrient.php?id=3",
+    "https://www.pharm.or.jp/words/post-5.html"
+  ]
+}
