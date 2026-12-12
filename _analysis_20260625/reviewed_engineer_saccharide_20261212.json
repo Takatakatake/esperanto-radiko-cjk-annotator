@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "assignments": {
+    "inĝenier": {
+      "before": "技ᴵ",
+      "after": "技师"
+    },
+    "sakarid": {
+      "before": "糖ˢᴰ",
+      "after": "蔗子"
+    }
+  },
+  "retained": {
+    "mirakl": "奇ᴹ",
+    "teknik": "技",
+    "majstr": "师",
+    "sakar": "蔗",
+    "id": "子",
+    "monosakarid": "单蔗子",
+    "disakarid": "二ᴰᴵ蔗子",
+    "trisakarid": "三蔗子",
+    "polisakarid": "多ᴾ蔗子"
+  },
+  "rationale": {
+    "inĝenier": "技は技術、师はその専門家を表す。「技師」で職業が伝わる。teknik と majstr は独立した語根として保持し、複合読みとの区別だけで識別子を付けない。",
+    "sakarid": "sakar と id を学習用に分けた蔗・子を一語根でも同じ順で読めるようにする。糖類であることは日本語注釈で明示し、単糖から多糖まで既存の語根分解を守る。",
+    "mirakl": "奇の一字で並外れた出来事を思い出せるため、既存の上付き識別子を維持する。"
+  },
+  "annotations_ja": {
+    "sakar": "サトウキビ属。複合語では糖",
+    "sakarid": "糖類（単糖・二糖・多糖など）"
+  }
+}

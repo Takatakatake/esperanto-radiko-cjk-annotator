@@ -510,6 +510,13 @@ def _explicit_canonical_renderings(payloads, format_type):
     return {word: output_format(word, labels[word.lower()], format_type, widths) for word in wanted}
 
 
+_CURRENT_SACCHARIDE_GLOSSES = frozenset(
+    spelling
+    for stem in ("sakarid", "monosakarid", "disakarid", "trisakarid", "polisakarid")
+    for spelling in (stem, stem.upper(), stem.capitalize())
+)
+
+
 def _render_localized_payload(payload, local_rules, finalized, reviewed, escape):
     if payload in reviewed:
         return reviewed[payload]
@@ -583,6 +590,10 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
     payloads = [text[m.start(1):m.end(1)] for m in matches]
     if reviewed_local_decompositions and assignment_edition == 'current':
         exact_forms = _LOCALIZED_GLOBAL_EXACT_REVIEWED | _CURRENT_PECAJ_INFLECTIONS
+        if format_type == 'HTML格式_Ruby文字_大小调整':
+            # Only a whole marked payload can reuse the annotated global stem.
+            # In particular @sakar@@id@ must remain two separately chosen roots.
+            exact_forms |= _CURRENT_SACCHARIDE_GLOSSES
     else:
         exact_forms = _LOCALIZED_GLOBAL_EXACT_REVIEWED
     finalized = _finalized_global_renderings_for_exact_matches(payloads, global_rules, exact_forms)
@@ -593,6 +604,13 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
     reviewed.update(_reviewed_corpus_renderings(payloads, local_rules, global_rules, reviewed_local_decompositions))
     if reviewed_local_decompositions and assignment_edition == 'current':
         reviewed.update(_explicit_canonical_renderings(payloads, format_type))
+        if format_type == 'HTML格式_Ruby文字_大小调整' and 'sakaroz' in payloads:
+            # Keep the reviewed sucrose headword, without changing sakar + oz.
+            typed = _finalized_global_renderings_for_exact_matches(
+                ['sakarozo'], global_rules, {'sakarozo'}
+            )['sakarozo']
+            if typed.endswith('</ruby>o'):
+                reviewed['sakaroz'] = typed[:-1]
 
     def render_local(payload):
         return _render_localized_payload(payload, local_rules, finalized, reviewed, escape)
