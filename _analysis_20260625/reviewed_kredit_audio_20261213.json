@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "assignments": {
+    "fonograf": {
+      "before": "声ᶠ",
+      "after": "声ᶠᴼ记ᴳ"
+    },
+    "magnetofon": {
+      "before": "磁ᴹᶠ",
+      "after": "磁声ᶠᴼ"
+    }
+  },
+  "retained": {
+    "prunt": "借",
+    "kredit": "信受",
+    "trilobit": "三叶ᴸ虫",
+    "fon": "底ᶠᴼ",
+    "graf": "记ᴳ",
+    "magnet": "磁",
+    "fon/o/graf": "声ᶠᴼo记ᴳ",
+    "magnet/o/fon": "磁o声ᶠᴼ"
+  },
+  "rationale": {
+    "fonograf": "蓄音機を、音を表す声ᶠᴼと記録を表す记ᴳで示す。通常の fon/o/graf/o は接続母音と注釈を保ち、語根を一括指定した時だけ接続母音を省く。",
+    "magnetofon": "磁気録音機の磁と音の声ᶠᴼを、語根全体の指定時にも見えるようにする。通常の magnet/o/fon/o は分解と接続母音を維持する。"
+  }
+}
