@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "assignments": {
+    "mazam": {
+      "before": "兽ᴹᶻ",
+      "after": "鹿ᴹ"
+    },
+    "gvemul": {
+      "before": "兽ᴳᴹ",
+      "after": "鹿ᴳ"
+    },
+    "blastocer": {
+      "before": "兽ᴮˢ",
+      "after": "鹿ᴮᴸ"
+    },
+    "barbaden": {
+      "before": "西番莲",
+      "after": "蔓ᴮ"
+    },
+    "dikotom": {
+      "before": "叉ᴰ",
+      "after": "二ᴰᴷ切ᵀᴼ"
+    }
+  },
+  "retained": {
+    "prezident": "统ᴾ",
+    "justic": "义",
+    "kilopod": "千ᴷᴵ足ᴾᴼ",
+    "gasteroste": "刺鱼",
+    "literatur": "文ᴸ",
+    "televid": "视"
+  },
+  "rationale": {
+    "mazam": "マザマ属は枝分かれしない角を持つシカの仲間。学名はシカを指すナワトル語に由来し、PIVの同義語 lancocervo とも合う。",
+    "gvemul": "アンデスのウエムル属はシカ科。鹿の字で仲間を示し、種名は注釈で補う。",
+    "blastocer": "ヌマジカはシカ科。学名は芽と角に由来し、枝分かれした角を思い出しやすい。鹿ᴮ は古い boac の復元に残し、鹿ᴮᴸ で書き分ける。",
+    "barbaden": "オオミノトケイソウは太い巻きひげを持つ多年生のつる植物で、その実も指す。蔓で姿を示し、ハスと混同しやすい莲を避ける。barbadenbero の ber は浆果のまま。",
+    "dikotom": "二ᴰᴷ は二つに、切ᵀᴼ は切り分けることを示す。mikrotom の切ᵀᴼとそろえた。二つの目印は一語根の内部に置き、dikotomeco でも dikotom と ec の境界と注釈を守る。",
+    "prezident": "总统は意味の重なる二字で、画数を増やす利点が小さい。统ᴾを維持する。",
+    "justic": "司法行政の意味は英語 justice の語形からも連想できる。道徳上の正義 justeco とは区別する。",
+    "kilopod": "多くの足を連想しやすく、既存の学習者版の分解にもそろう。",
+    "gasteroste": "刺は背びれの棘、鱼は魚を示し、PIVの同義語 dornfiŝo と対応する。",
+    "literatur": "文学にも文献にも使える文を維持する。",
+    "televid": "televizi と視覚の意味で视を共用し、hipermetrop の远视と区別する。"
+  },
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10300653/",
+    "https://www.mammaldiversity.org/taxon/1006292/",
+    "https://www.mammaldiversity.org/taxon/1006290/",
+    "https://www.mammaldiversity.org/taxon/1006289/",
+    "https://www.bfa.fcnym.unlp.edu.ar/catalogo/doc_num.php?explnum_id=4125#page=98",
+    "https://www.iplant.cn/z/frps/8532",
+    "https://ocw.ui.ac.id/pluginfile.php/1102/mod_folder/content/0/Origins%20-%20An%20Etymological%20Dictionary%20of%20Modern%20English.pdf?forcedownload=1#page=826"
+  ]
+}
