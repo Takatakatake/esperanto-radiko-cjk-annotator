@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "assignments": {
+    "kredit": {
+      "before": "贷",
+      "after": "信受"
+    },
+    "trilobit": {
+      "before": "三叶ᴸ受",
+      "after": "三叶ᴸ虫"
+    }
+  },
+  "retained": {
+    "prunt": "借",
+    "mikrokredit": "微信受",
+    "diskredit": "散信受",
+    "kred": "信",
+    "it": "受",
+    "lob": "叶ᴸ",
+    "tri": "三"
+  },
+  "rationale": {
+    "kredit": "通常の kred/it/o の表示「信受o」と、語根を指定した @kredit@o をそろえる。信用と貸借を区別し、prunt は「借」に保つ。",
+    "trilobit": "三葉虫を示す。三と叶ᴸを保ち、語全体で古生物を連想できるよう末尾を虫とする。既存の tri/lob/it の境界と注釈を維持し、個別指定 @tri@@lob@@it@ では it を受のままにする。"
+  }
+}
