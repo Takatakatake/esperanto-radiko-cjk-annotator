@@ -65,6 +65,7 @@ LATER_CURRENT_ASSIGNMENTS = {
     'paleontologi': ('古ᴾᴺ学ᴸᴳ', '古ᴾ在ᴼ学ᴸᴳ'),
     'holoste': ('硬骨', '全ᴴ骨'),
     'onkocerk': ('盘尾', '丝虫ᴼ'),
+    'skafark': ('贝ˢ', '赤贝'),
     'serval': ('兽ˢ', '猫ˢ'),
     'pudu': ('兽ᴾ', '鹿ᴾ'),
     'ojstr': ('虫ᴼ', '蝇ᴼ'),
