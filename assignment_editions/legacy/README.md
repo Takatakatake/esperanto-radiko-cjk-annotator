@@ -28,3 +28,7 @@ python -B -X utf8 assignment_editions/legacy/test_legacy_assets.py
 ### 2026-10-31：手動補正CSVの不足71語根を補完
 
 同じ固定旧版の正本から、不足していた71行だけを追加しました（10,409→10,480行）。既存行の内容・順序は保持しています。`endoskopi＝内ᴱᴰ镜ˢᴷ`、`mikroskopi＝微镜ˢᴷ` も旧版の値を使用し、新版の表記は取り込んでいません。固定正本、通常・@変換のJSON、注釈、識別子、語根分解は変更していません。
+
+### 2026-12-12　tango の版別注釈
+
+中国語と韓国語で両版が共用していた注釈 JSON を、言語別の `ruby.json.gz` に保存しました。展開後の内容は Takatakatake/esperanto-radiko-cjk-annotator のコミット `9a91193a7c9b36904e9d850099b1f0f24db433db` の各 `app_data/置換リスト_ルビ.json` と同一です。これにより新版の tango の注釈だけを更新できます。固定漢字表9ファイルの manifest は維持し、2件の旧注釈は `test_legacy_assets.py` が別に照合します。
