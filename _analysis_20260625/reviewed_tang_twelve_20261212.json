@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-12",
+  "assignments": {
+    "tenebri": {
+      "before": "虫ᵀᴺ",
+      "after": "甲ᵀ"
+    },
+    "cerambik": {
+      "before": "虫ᶜᴹ",
+      "after": "甲ᶜᴿ"
+    },
+    "drozofil": {
+      "before": "虫ᴰᶻ",
+      "after": "蝇ᴰ"
+    },
+    "tang": {
+      "before": "颠",
+      "after": "摇ᵀ"
+    },
+    "beladon": {
+      "before": "颠ᴮ",
+      "after": "茄ᴮ"
+    },
+    "atrop": {
+      "before": "颠ᴬ",
+      "after": "茄ᴬᵀ"
+    },
+    "antipartikl": {
+      "before": "抗ᴬ粒ᴾ",
+      "after": "反ᴬ粒ᴾ"
+    },
+    "antikorpuskl": {
+      "before": "抗ᴬ粒ᴷ",
+      "after": "反ᴬ粒ᴷ"
+    },
+    "antineŭtrin": {
+      "before": "抗ᴬ中微子",
+      "after": "反ᴬ中微子"
+    },
+    "antitez": {
+      "before": "抗ᴬ题ᵀᶻ",
+      "after": "反ᴬ题ᵀᶻ"
+    },
+    "antipod": {
+      "before": "抗ᴬ足ᴾᴼ",
+      "after": "反ᴬ足ᴾᴼ"
+    },
+    "antiproton": {
+      "before": "抗ᴬ质子子ᴼ",
+      "after": "反ᴬ质子子ᴼ"
+    }
+  },
+  "contrast_words": [
+    "anti/korpuskl",
+    "anti/materi",
+    "anti/neŭtrin",
+    "anti/partikl",
+    "anti/pod",
+    "anti/prot/on",
+    "anti/tez",
+    "anti/pod/ul",
+    "anti/neŭtr/on"
+  ],
+  "retained": {
+    "anti": "抗ᴬ",
+    "alkekeng": "茄ᴬ",
+    "sku": "摇",
+    "danc": "舞",
+    "cetoni": "甲ᶜ",
+    "kiras": "甲",
+    "muŝ": "蝇",
+    "tang/o": "舞ᵀo"
+  },
+  "rationale": {
+    "antipod": "地球の反対側では足が逆向きになる。反と足で語源の情景を残す。",
+    "antitez": "修辞の対照法、哲学の反定立。反対の命題を表し、tez の表記を継承。",
+    "antipartikl": "対をなす粒子。「反粒子」の反と partikl の粒ᴾ。",
+    "antikorpuskl": "反粒子の旧称。同じ字面を共用し、korpuskl の識別子を残す。",
+    "antineŭtrin": "中国語の反中微子と一致。neŭtrin の表記を保つ。",
+    "antiproton": "反陽子。prot と物理の -on の双方を表示する。",
+    "tenebri": "PIV 117569行の Tenebrio 属は甲虫。上付きも一字減る。",
+    "cerambik": "PIV 16998行の Cerambyx 属は甲虫。「天牛」より分類が伝わる。甲ᶜ は cetoni に維持。",
+    "drozofil": "PIV 24543–24544行のショウジョウバエ属。ハエの仲間を蝇でまとめ、果実を必須の目印にしない。",
+    "beladon": "ベラドンナ。草冠から植物、茄からナス科を連想できる。属と種でそろえる。",
+    "atrop": "ベラドンナ属。alkekeng＝茄ᴬ は維持。atropino、atropismo も従う。",
+    "tang": "船の縦揺れを中国語の「纵摇」につなげる。摇を既存語根と共用し、専用字を一つ削減する。通常のタンゴは全名詞形を舞ᵀにそろえる。"
+  },
+  "annotations_ja": {
+    "tang": "（船が）縦揺れする、タンゴを踊る",
+    "tango": "タンゴ",
+    "tangado": "縦揺れ"
+  }
+}

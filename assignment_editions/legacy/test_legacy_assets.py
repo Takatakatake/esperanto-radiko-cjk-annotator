@@ -85,6 +85,16 @@ class LegacyAssetTests(unittest.TestCase):
             self.assertLess(item['bytes'],100*1024*1024)
             checked_asset(item,path.read_bytes())
 
+    def test_frozen_gloss_dictionaries_before_tango_split(self):
+        # The nine assignment assets stay pinned by their original manifest.
+        # These annotation tables used to be shared by legacy and current.
+        decoded_hashes = {
+            "ZH": "3f7ea7c017464b36f467b951bb95a8d850d1ad5c20987ed8c4b1f03e443d48d0",
+            "KO": "d514a792e4941317928d8e204eb81ae8060c435d244f4e4250de25ec67fd7790",
+        }
+        for lang, expected in decoded_hashes.items():
+            self.assertEqual(sha(gzip.decompress((HERE / lang / "ruby.json.gz").read_bytes())), expected)
+
     def test_03_rules_identities_local_scope_and_retained_differences(self):
         aliases=defaultdict(list)
         for root,row in self.side.items(): aliases[norm(root)].append(row)
