@@ -48,6 +48,17 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'tadorn': ('鸟ᵀᴰ', '鸭ᵀ'),
+    'somateri': ('鸟ˢᴹ', '鸭ˢ'),
+    'melopsitak': ('鸟ᴹᴸ', '鹦ᴹ'),
+    'akantias': ('鱼ᴬᴷ', '鲨ᴬ'),
+    'falen': ('虫ᶠᴸ', '蛾ᶠ'),
+    'zigen': ('虫ᶻ', '蛾ᶻ'),
+    'kopris': ('虫ᴷᴾ', '甲ᴷᴾ'),
+    'saturni': ('虫ˢᵀ', '蛾ˢᵀ'),
+    'cicindel': ('虫ᶜᶜ', '甲ᶜᶜ'),
+    'nekrofor': ('虫ᴺᴷ', '甲ᴺ'),
+    'termoreguligil': ('热规使具', '热ᵀ规使具'),
     'termometr': ('计ᵀ', '热ᵀ计ᴹ'),
     'safran': ('藏红花', '西红花'),
     'fonetik': ('音ᶠ', '音ᶠᴼ学ᴵ'),

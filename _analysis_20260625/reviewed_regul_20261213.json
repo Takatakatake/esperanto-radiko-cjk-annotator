@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "version": "regul-20261213",
+  "assignments": {
+    "tadorn": {
+      "before": "鸟ᵀᴰ",
+      "after": "鸭ᵀ"
+    },
+    "somateri": {
+      "before": "鸟ˢᴹ",
+      "after": "鸭ˢ"
+    },
+    "melopsitak": {
+      "before": "鸟ᴹᴸ",
+      "after": "鹦ᴹ"
+    },
+    "akantias": {
+      "before": "鱼ᴬᴷ",
+      "after": "鲨ᴬ"
+    },
+    "falen": {
+      "before": "虫ᶠᴸ",
+      "after": "蛾ᶠ"
+    },
+    "zigen": {
+      "before": "虫ᶻ",
+      "after": "蛾ᶻ"
+    },
+    "kopris": {
+      "before": "虫ᴷᴾ",
+      "after": "甲ᴷᴾ"
+    },
+    "saturni": {
+      "before": "虫ˢᵀ",
+      "after": "蛾ˢᵀ"
+    },
+    "cicindel": {
+      "before": "虫ᶜᶜ",
+      "after": "甲ᶜᶜ"
+    },
+    "nekrofor": {
+      "before": "虫ᴺᴷ",
+      "after": "甲ᴺ"
+    },
+    "termoreguligil": {
+      "before": "热规使具",
+      "after": "热ᵀ规使具"
+    }
+  },
+  "retained": {
+    "term": "热ᵀ",
+    "termometr": "热ᵀ计ᴹ",
+    "termoregulig": "热ᵀ规使",
+    "hejt": "热",
+    "kiras": "甲",
+    "koleopter": "甲ᴷᴸ",
+    "karab": "甲ᴷᴮ",
+    "cetoni": "甲ᶜ",
+    "skarab": "甲ˢ",
+    "anas": "鸭",
+    "kairin": "鸭ᴷᴬ",
+    "mote": "蛾",
+    "sfing": "蛾ˢ",
+    "ŝark": "鲨",
+    "skval": "鲨ˢ",
+    "lamn": "鲨ᴸ",
+    "papag": "鹦",
+    "prononc": "音",
+    "safran": "西红花",
+    "fonetik": "音ᶠᴼ学ᴵ",
+    "kambi": "汇ᴷ",
+    "glac^er": "冰川",
+    "eu^roparlament": "欧议",
+    "lingvistik": "学ᴸᴺ",
+    "kardiografi": "心记"
+  },
+  "rationale": {
+    "termoreguligil": "自動温度調節器。この系列で「热ᵀ」は温度を表す term。「规」が調整の基準、「使」がそうさせる働き、「具」がそのための器具。英語の thermoregulator とも対応する。4字すべてを残し、hejt＝热〈加熱する〉と区別する。",
+    "cicindel": "ハンミョウ属 Cicindela。「虫」は昆虫全般。「甲」なら硬い前ばねを持つ甲虫類を想起できる。英語 tiger beetle の虎は足さず、中国語の虎甲にもある「甲」を採る。",
+    "kopris": "ダイコクコガネ属 Copris。コガネムシの仲間。PIVと現代の標本では科の扱いに違いがある。両方で一致するコウチュウ目の「甲」にとどめるのが堅い。",
+    "nekrofor": "モンシデムシ属 Nicrophorus。PIVの旧綴りは Necrophorus。英語の burying beetle に当たる。生態を直訳するよりも「甲」で同類を示す方が短く、上付きも1字減る。",
+    "tadorn": "ツクシガモ属 Tadorna。「鸟」からカモの「鸭」に絞る。日本語のツクシガモ、英語の shelduck と結び付く。「鸭」の中にも「鸟」が残る。5画増と引き換えに上付きが短くなる。",
+    "akantias": "ツノザメ属のサメ Squalus acanthias。PIVで ŝarko の一種。中国語でサメを指す「鲨」は下に「鱼」を含む。skval＝鲨ˢ と属・種を結ぶ。7画増えるため、短さなら現行にも利点がある。",
+    "somateri": "ホンケワタガモ Somateria mollissima。PIVでは molanaso を参照する。英語 common eider。海にすむカモを「鸭」とする。上付きは1字に短縮できる。",
+    "saturni": "ヤママユガ科 Saturnia 属。PIVの大きな目玉模様を持つガ。土星や目玉だけを手掛かりにするより「蛾」が直接的。sfing＝蛾ˢ の読みを守れる。",
+    "falen": "シャクガ科のガの総称。PIVの旧属名 Phalaena と現在の科名 Geometridae を混同しない。英語 geometer moth。虫偏を残し、チョウとの区別ができる。",
+    "zigen": "マダラガ科 Zygaena 属。代表種は昼に飛ぶ。PIVの papilioj という語だけで蝶にせず、属まで見ると「蛾」が合う。",
+    "melopsitak": "セキセイインコ属 Melopsittacus。PIVの papageto。中国語の虎皮鹦鹉の「鹦」を papag と共用できる。「鸟」が下に残る。16画になるため、漢字に不慣れな読者には「鸟」も有利。"
+  },
+  "retained_decision": {
+    "glac^er": "氷河の「冰」が氷、「川」が流れを表し、9画で既成名称を示せる。「冰河」は14画に増え、glacirivero の読みとも重なる。",
+    "eu^roparlament": "欧州議会を「欧」「议」の13画で示す。「欧议会」は19画になり、欧议会o を eŭroparlamentkongreso と読む既存の復元にも影響する。parlament は 议会 のまま。",
+    "lingvistik": "「学」が言語学を指す。语学ᴵo は lingviko の表記なので、別の綴りを復元できるよう両者を区別する。interlingvistik も従来の表記を保つ。",
+    "kardiografi": "心臓の活動を記す意味が9画の「心记」で伝わる。以前にも「心志」が意志を連想させるため、学問名の系列より意味を優先した。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "termoreguligil": "99322・118144付近",
+      "cicindel": "17365",
+      "kopris": "62472",
+      "nekrofor": "80645",
+      "tadorn": "115712",
+      "akantias": "2075",
+      "somateri": "109301",
+      "saturni": "104285",
+      "falen": "30828",
+      "zigen": "128086",
+      "melopsitak": "75192"
+    },
+    "termoreguligil": "https://takatakatake.github.io/kanji_assign/words.html",
+    "cicindel": "https://science-net.kahaku.go.jp/search/detail?cls=collect11&pkey=7188700",
+    "kopris": "https://science-net.kahaku.go.jp/search/detail?cls=collect11&pkey=370218",
+    "nekrofor": "https://www.nhm.ac.uk/our-science/data/uk-species/taxon?tvk=NBNSYS0000023039",
+    "tadorn": "https://www.parks.or.jp/sczoo/guide/000/000364.html",
+    "akantias": "https://www.fisheries.noaa.gov/species/atlantic-spiny-dogfish",
+    "somateri": "https://www.allaboutbirds.org/guide/Common_Eider/id",
+    "saturni": "https://www.ukmoths.org.uk/species/saturnia-pavonia/",
+    "falen": "https://www.ukmoths.org.uk/thumbnails/geometridae",
+    "zigen": "https://www.ukmoths.org.uk/species/zygaena-filipendulae/",
+    "melopsitak": "https://australian.museum/learn/animals/birds/budgerigar/"
+  }
+}
