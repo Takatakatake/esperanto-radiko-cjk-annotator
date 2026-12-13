@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "version": "sequoia-20261213",
+  "assignments": {
+    "sekvojadendr": {
+      "before": "木ˢᴶ",
+      "after": "巨杉"
+    },
+    "pterodaktil": {
+      "before": "龙ᴾᴰ",
+      "after": "翅指ᴰ"
+    }
+  },
+  "retained": {
+    "embaras": "窘",
+    "kondiĉ": "件",
+    "anas": "鸭",
+    "id": "子",
+    "eg": "巨",
+    "abi": "杉",
+    "pter": "翅",
+    "daktil": "枣",
+    "daktilograf": "指ᴰ记ᴳ",
+    "daktiloskopi": "指ᴰ镜ˢᴷ"
+  },
+  "rationale": {
+    "sekvojadendr": "セコイアデンドロン属。中国での属名「巨杉属」と代表種の名「巨杉」を手がかりに、木のなかでも際立つ大きさを「巨」、スギを思わせる針葉樹を「杉」で示す。4画から11画に増えるが、両字を共用できる。",
+    "pterodaktil": "プテロダクティルス属。翼を表す「翅」と、翼を支える長い指を表す「指ᴰ」で、ギリシア語の翼と指に対応する二要素を示す。「龙」5画から19画に増えるが、通常の pter/o/daktil/o と独立指定で同じ意味が読める。指ᴰ は daktilograf と daktiloskopi でも使う。"
+  },
+  "retained_decision": {
+    "embaras": "困惑や当惑を表す「窘」を保ち、チェスのステイルメイトを指す pat の別義「困」と読みを区別する。",
+    "kondiĉ": "前提や条件を一件の事柄と捉えて「件」を残す。「条件」は日中とも明快だが、条を加える意味が薄く、6画から13画に増える。"
+  },
+  "references": {
+    "learner": [
+      "pter/o/daktil/o",
+      "sekvojadendr/o"
+    ],
+    "academic": [
+      "pterodaktil/o",
+      "sekvojadendr/o"
+    ],
+    "flora": "https://www.iplant.cn/foc/pdf/Sequoiadendron.pdf",
+    "anatomy": "https://www.amnh.org/explore/news-blogs/what-is-a-pterosaur"
+  },
+  "history": {
+    "sekvojadendr": "「巨杉o」はこれまで eg と abi に分けて読んだ。新版では独立語根を優先し、複合語との区別だけを理由とする識別子は付けない。",
+    "pterodaktil": "学習者版の pter/o/daktil/o、学術版の pterodaktil/o を保つ。指ᴰ は語構成を示す既存の識別子。"
+  },
+  "ordinary_forms": {
+    "anasido": "anas + id + o",
+    "egabio": "eg + abi + o"
+  }
+}
