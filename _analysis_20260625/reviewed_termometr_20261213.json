@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "version": "termometr-20261213",
+  "assignments": {
+    "termometr": {
+      "before": "计ᵀ",
+      "after": "热ᵀ计ᴹ"
+    },
+    "safran": {
+      "before": "藏红花",
+      "after": "西红花"
+    },
+    "fonetik": {
+      "before": "音ᶠ",
+      "after": "音ᶠᴼ学ᴵ"
+    }
+  },
+  "retained": {
+    "term": "热ᵀ",
+    "metr": "米",
+    "temperatur": "温",
+    "fonet": "音ᶠᴼ",
+    "ik": "学ᴵ",
+    "fonetism": "音ᶠᴼ主义",
+    "okcident": "西",
+    "kaŝ": "藏",
+    "flor": "花",
+    "krokus": "花ᴷ",
+    "kambi": "汇ᴷ",
+    "trat": "汇",
+    "promes": "诺",
+    "latir": "豆ᴸᵀ",
+    "legumen": "豆ᴸ",
+    "leguminoz": "豆ᴸᶻ",
+    "trikromi": "三色ᴷᴵ",
+    "polikromi": "多ᴾ色ᴷᴵ",
+    "feminism": "女ᶠᴱ主义",
+    "astronomi": "星ᴬ学ᴺ",
+    "marki": "边区",
+    "oniks": "玉ᴼ",
+    "lukt": "斗",
+    "prononc": "音",
+    "statistik": "计"
+  },
+  "rationale": {
+    "termometr": "温度計を指す。熱に関わる term の「热ᵀ」と、測定器を表す metr の「计ᴹ」を明示する。通常の termometro は接続の o を含む 热ᵀo计ᴹo、独立指定 @termometr@o は 热ᵀ计ᴹo。熱量計の kalorimetro は kalori计ᴹo と区別できる。",
+    "safran": "サフラン属の一種 Crocus sativus と、その柱頭から作る香辛料を表す。中国の公的な香辛料名「西红花」なら、ベニバナの「红花」と区別し、既存字だけで30画から19画に減らせる。花弁は薄紫で、赤いのは香辛料になる柱頭。属全体の krokus は 花ᴷ のまま。",
+    "fonetik": "音声学。fonet の「音ᶠᴼ」と学問を表す ik の「学ᴵ」を並べ、日本語の音声学や中国語の语音学ともつなげる。発音に即した表記を求める意味もあるが、ここでは学問としての中心義を示し、fonetism＝音ᶠᴼ主义 と並べて区別できるようにする。既存の fonetik という語根の区切りは保つ。"
+  },
+  "retained_decision": {
+    "kambi": "手形一般を指し、約束手形の promeskambio も含む。汇票 にすると為替手形の意味に寄りすぎる。無印の trat＝汇、promeskambio＝诺汇ᴷo を保つ。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "termometr": 118148,
+      "safran": 102845,
+      "fonetik": 34609,
+      "kambi": 52974,
+      "krokus": 64760
+    },
+    "termometr": "https://www.etymonline.com/word/thermometer",
+    "safran": "https://zwfw.nhc.gov.cn/kzx/tzgg/qt_235/202001/t20200106_1452.html",
+    "safran_plant": "https://www.pharm.kumamoto-u.ac.jp/yakusodb/detail/003494.php"
+  }
+}
