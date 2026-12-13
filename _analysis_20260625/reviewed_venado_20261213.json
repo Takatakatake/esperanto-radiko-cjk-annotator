@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "version": "venado-20261213",
+  "assignments": {
+    "fenik": {
+      "before": "木ᶠᴺ",
+      "after": "棕ᶠ"
+    },
+    "metroksil": {
+      "before": "木ᴹᴱ",
+      "after": "棕ᴹ"
+    },
+    "lori": {
+      "before": "鸟ᴸᴿ",
+      "after": "鹦ᴸ"
+    },
+    "merĝ": {
+      "before": "鸟ᴹᴿ",
+      "after": "鸭ᴹ"
+    },
+    "ljam": {
+      "before": "兽ᴸᴶ",
+      "after": "驼ᴸ"
+    },
+    "venad": {
+      "before": "兽ⱽᴺ",
+      "after": "鹿ⱽ"
+    },
+    "gvanak": {
+      "before": "兽ᴳⱽ",
+      "after": "驼ᴳ"
+    },
+    "kladik": {
+      "before": "支学",
+      "after": "支ᴷ学ᴵ"
+    },
+    "akumulator": {
+      "before": "蓄电",
+      "after": "累具ᴬ"
+    },
+    "geotermik": {
+      "before": "地热学",
+      "after": "地ᴳ热ᵀ学ᴵ"
+    },
+    "sinonimik": {
+      "before": "共名学",
+      "after": "共ˢ名ᴼ学ᴵ"
+    },
+    "epigrafik": {
+      "before": "表记学",
+      "after": "表ᴱ记ᴳ学ᴵ"
+    }
+  },
+  "retained": {
+    "ven": "来",
+    "ad": "行",
+    "anas": "鸭",
+    "geo": "地ᴳ",
+    "merg": "沉",
+    "lam": "跛",
+    "kamel": "驼",
+    "alpak": "驼ᴬ",
+    "vikun": "小羊驼",
+    "cerv": "鹿",
+    "pudu": "鹿ᴾ",
+    "mazam": "鹿ᴹ",
+    "gvemul": "鹿ᴳ",
+    "blastocer": "鹿ᴮᴸ",
+    "papag": "鹦",
+    "melopsitak": "鹦ᴹ",
+    "palm": "棕",
+    "kamerops": "棕ᴷ",
+    "ele": "油棕",
+    "feniks": "凤",
+    "akumul": "累",
+    "ator": "具ᴬ",
+    "il": "具",
+    "numerator": "号具ᴬ",
+    "fonetik": "音ᶠᴼ学ᴵ",
+    "geoterm": "地ᴳ热ᵀ",
+    "term": "热ᵀ",
+    "epigraf": "表ᴱ记ᴳ",
+    "sinonim": "共ˢ名ᴼ",
+    "klad": "支ᴷ",
+    "ik": "学ᴵ",
+    "termoreguligil": "热ᵀ规使具",
+    "safran": "西红花",
+    "termometr": "热ᵀ计ᴹ"
+  },
+  "rationale": {
+    "gvanak": "グアナコ。南米の野生のラクダ科動物 Lama guanicoe。中国語名は「原驼」。国際的な guanaco と学名から種を確かめられる。「兽」は獣全般、「驼」はここではラクダ科。原の字で野生と家畜を区別するより、上付きの G を残すほうが短い。",
+    "ljam": "リャマ。PIVの動物義の lamo を指す別形。家畜のリャマ Lama glama。英語・スペイン語の llama と中国語の「大羊驼」が手掛かり。兽から驼に絞ると、グアナコ、アルパカとの近さを同じ字で覚えられる。",
+    "venad": "南米のパンパスジカ Ozotoceros bezoarticus。スペイン語の venado de las pampas に語形がよく残る。分かれた角を思い浮かべやすい「鹿」で、獣からシカ科まで絞れる。シカ属 Cervus とは別の属。 動物は独立指定 @venad@o → 鹿ⱽo とする。通常の venado は動詞 ven に継続・反復の ad と名詞語尾 o が続く読みを優先し、来行o とする。辞書の動物名 venad/o は残す。",
+    "merĝ": "アイサ属 Mergus。カワアイサなどのカモ科の水鳥。中国語は「秋沙鸭属」。末字の鸭に鳥の形も残る。Mergus と merĝ の対応からも覚えられる。広く鳥を表す鸟に対し、カモ科まで絞れる。",
+    "akumulator": "蓄電池。電気をためて必要時に取り出す装置。国際語 accumulator、フランス語 accumulateur と同型。akumul＝累 は累積、ator＝具ᴬ は装置。PIVも akumuli の下に収める。通常の akumulatoro＝累具ᴬo と独立指定がそろい、akumulilo＝累具o とは上付きで区別できる。 独立表で「蓄」を使う最後の一件を改め、使用字種を一つ減らす。",
+    "fenik": "ナツメヤシ属 Phoenix。中国植物志の刺葵属、棕榈科。日本語でもナツメヤシ、カナリーヤシなど。棕なら木偏を保ったまま palm と同系だと分かる。実だけを表す枣に寄せず、属の範囲を保つ。",
+    "metroksil": "サゴヤシ属 Metroxylon。属名はギリシャ語で木の髄と木材に由来する。棕は木偏を残してヤシ科を示す。代表種でサゴが取れるが、でんぷんを表す sagu＝西米 は別に残せる。",
+    "lori": "オビロインコ属 Lorius。花蜜を食べるインコの仲間。学名 Lorius が語形の手掛かり。中国語の鹦鹉の頭字で、下部の鸟が鳥類を示す。オウム目の仲間を papag や melopsitak と同じ字でまとめられる。",
+    "geotermik": "地熱学。地球内部の熱を研究する分野。geo は地球、term は熱、ik は研究分野。英語 geothermal の geo＋thermal が手掛かり。geoterm＝地ᴳ热ᵀ を丸ごと読み、fonetik と同じ学ᴵを足せる。 通常の分解は保ち、独立指定にも各部の識別子を引き継ぐ。",
+    "epigrafik": "碑文学・金石学。古代の碑文や銘文を研究する。英語 epigraphy に通じる。表面に記すという情景を epi＝表ᴱ と graf＝记ᴳ で表し、epigraf＝表ᴱ记ᴳ に学ᴵを加える。PIVの epigrafo の第1義が対象。 通常の分解は保ち、独立指定にも各部の識別子を引き継ぐ。",
+    "sinonimik": "類義語どうしの意味の微妙な違いを調べる学問。国際語 synonym の syn- は一緒、onyma は名。共と名で同じ意味に結び付く言葉を示し、学で研究対象とする。既存の sinonim＝共ˢ名ᴼ を生かす。 通常の分解は保ち、独立指定にも各部の識別子を引き継ぐ。",
+    "kladik": "分岐学、分岐分類法。進化上の関係に従って生物を分類する方法。英語 cladistics。系統樹の枝を支、研究方法を学でとらえる。klad＝支ᴷ と kladogenez＝支ᴷ源ᴳ に合わせる。 通常の分解は保ち、独立指定にも各部の識別子を引き継ぐ。"
+  },
+  "retained_decision": {},
+  "references": {
+    "PIV2020.html": {
+      "gvanak": "41300",
+      "ljam": "70848",
+      "venad": "125088",
+      "merĝ": "75532",
+      "akumulator": "2712",
+      "fenik": "31998",
+      "metroksil": "76151",
+      "lori": "71330",
+      "geotermik": "38523",
+      "epigrafik": "28310",
+      "sinonimik": "107379",
+      "kladik": "57357"
+    },
+    "gvanak": "https://www.forestry.gov.cn/u/cms/www/202305/12164417ju0e.pdf#page=6",
+    "ljam": "https://ylj.sjz.gov.cn/sjzszoo/columns/9a88a929-2341-41b5-9c86-9f6ffde59868/202401/13/9f675e24-2885-4b60-9177-87a7541f7b94.html",
+    "venad": "https://animaldiversity.org/accounts/Ozotoceros_bezoarticus/",
+    "merĝ": "https://science-net.kahaku.go.jp/search/detail?cls=collect11&pkey=705692",
+    "akumulator": "https://www.cnrtl.fr/definition/accumulateur",
+    "fenik": "https://www.iplant.cn/z/frps/17809",
+    "metroksil": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331238-2/general-information",
+    "lori": "https://www.env.go.jp/nature/yasei/manual_idrs/oumu.pdf#page=36",
+    "geotermik": "https://www.energy.gov/hgeo/geothermal/geothermal-basics",
+    "epigrafik": "https://www.merriam-webster.com/dictionary/epigraph",
+    "sinonimik": "https://www.merriam-webster.com/dictionary/synonym",
+    "kladik": "https://ib.berkeley.edu/courses/ib160/h2.html"
+  }
+}
