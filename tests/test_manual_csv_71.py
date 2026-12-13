@@ -48,6 +48,14 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'megateri': ('兽ᴹᴳ', '巨ᴹᴱ兽ᵀ'),
+    'lamn': ('鱼ᴸᴹ', '鲨ᴸ'),
+    'telegraf': ('报ᵀ', '远记ᴳ'),
+    'anobi': ('虫ᴬᴺ', '甲ᴬ'),
+    'karab': ('虫ᴷᴮ', '甲ᴷᴮ'),
+    'elafr': ('虫ᴱᶠ', '甲ᴱ'),
+    'veŝt': ('坎', '衣ⱽˢ̂'),
+    'antinomi': ('抗ᴬ律ᴺ', '反ᴬ律ᴺ'),
     'biont': ('生ᴮᴵ将', '生ᴮᴵ在ᴼ'),
     'verbezen': ('草ⱽᶻ', '菊ⱽᶻ'),
     'kokcinel': ('虫ᴷᶜ', '甲ᴷᴷ'),
