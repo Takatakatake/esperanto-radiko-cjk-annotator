@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "version": "latir-20261213",
+  "assignments": {
+    "latir": {
+      "before": "香豌豆",
+      "after": "豆ᴸᵀ"
+    },
+    "polikromi": {
+      "before": "彩ᴾ",
+      "after": "多ᴾ色ᴷᴵ"
+    },
+    "feminism": {
+      "before": "女ᶠ",
+      "after": "女ᶠᴱ主义"
+    },
+    "astronomi": {
+      "before": "天ᴬ",
+      "after": "星ᴬ学ᴺ"
+    },
+    "marki": {
+      "before": "疆",
+      "after": "边区"
+    },
+    "oniks": {
+      "before": "玛瑙",
+      "after": "玉ᴼ"
+    },
+    "lukt": {
+      "before": "搏",
+      "after": "斗"
+    }
+  },
+  "retained": {
+    "fab": "豆",
+    "legumen": "豆ᴸ",
+    "gem": "玉",
+    "jasp": "玉ᴶˢ",
+    "trikromi": "三色ᴷᴵ",
+    "nomi": "学ᴺ",
+    "antinomi": "反ᴬ律ᴺ",
+    "paradiz": "天",
+    "izopropil": "等丙",
+    "simetri": "称ˢ",
+    "astr": "星ᴬ",
+    "feminist": "女ᶠᴱ家",
+    "femin": "女ᶠᴱ",
+    "televid": "视",
+    "poli": "多ᴾ",
+    "kromi": "金ᴷᴿ",
+    "ism": "主义",
+    "termometr": "计ᵀ",
+    "safran": "藏红花",
+    "fonetik": "音ᶠ",
+    "kambi": "汇ᴷ"
+  },
+  "rationale": {
+    "latir": "レンリソウ属全体を表す。香豌豆はその一種スイートピーを連想させる。マメ科であることを「豆」で示し、無印の fab と豆ᴸ の legumen を保ち、種の違いは修飾語と注釈で示す。",
+    "polikromi": "多色による彩色。「多ᴾ」は poli、「色ᴷᴵ」は色彩を表す kromi に対応する。三色の trikromi と統一し、金属のクロムを表す「金ᴷᴿ」と区別する。",
+    "feminism": "女性の権利と平等を求める思想・運動。「女ᶠᴱ」は femin、「主义」は ism に対応する。feminist＝女ᶠᴱ家 と並べると、思想とその支持者を読み分けられる。",
+    "marki": "帝国の国境に置かれた辺境領。「边」は国境、「区」はその一帯の領域。専用字の「疆」を減らし、19画から9画に収める。イタリアの地名 Markio は原綴りを保つ。",
+    "astronomi": "天文学。星・天体を指す astr と、学問名を作る -nomi の役割を示す。ギリシャ語の法・秩序に由来する後半は、ここでは学問分野を表す「学ᴺ」とする。法則の対立を表す antinomi＝反ᴬ律ᴺ との違いを保つ。",
+    "oniks": "縞瑪瑙（オニキス）。宝石・飾り石を示す「玉」を gem、jasp と共用して専用字「玛」「瑙」を減らす。無印の gem を保ち、縞瑪瑙の意味は語釈で示す。",
+    "lukt": "組み合って争うことから、困難に立ち向かうことまで表す。決闘の「斗」を共用し、専用字の「搏」を減らす。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "latir": 68302,
+      "polikromi": 92840,
+      "feminism": 31872,
+      "marki": 73872,
+      "astronomi": 8904,
+      "oniks": 84014,
+      "lukt": 71669
+    },
+    "latir": "https://plants.ces.ncsu.edu/plants/lathyrus-odoratus/common-name/sweet-pea/",
+    "polikromi": "https://www.metmuseum.org/exhibitions/chroma",
+    "feminism": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=58912",
+    "marki": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=18790",
+    "astronomi": "https://www.etymonline.com/word/astronomy",
+    "lukt": "https://zdic.net/hans/斗",
+    "oniks": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5193124/content.html"
+  },
+  "explicit": {
+    "trikromi": "三色ᴷᴵ"
+  }
+}
