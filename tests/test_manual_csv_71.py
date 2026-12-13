@@ -48,6 +48,9 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'termometr': ('计ᵀ', '热ᵀ计ᴹ'),
+    'safran': ('藏红花', '西红花'),
+    'fonetik': ('音ᶠ', '音ᶠᴼ学ᴵ'),
     'latir': ('香豌豆', '豆ᴸᵀ'),
     'polikromi': ('彩ᴾ', '多ᴾ色ᴷᴵ'),
     'feminism': ('女ᶠ', '女ᶠᴱ主义'),
