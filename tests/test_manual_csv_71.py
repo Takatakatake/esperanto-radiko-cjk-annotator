@@ -48,6 +48,18 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'fenik': ('木ᶠᴺ', '棕ᶠ'),
+    'metroksil': ('木ᴹᴱ', '棕ᴹ'),
+    'lori': ('鸟ᴸᴿ', '鹦ᴸ'),
+    'merĝ': ('鸟ᴹᴿ', '鸭ᴹ'),
+    'ljam': ('兽ᴸᴶ', '驼ᴸ'),
+    'venad': ('兽ⱽᴺ', '鹿ⱽ'),
+    'gvanak': ('兽ᴳⱽ', '驼ᴳ'),
+    'kladik': ('支学', '支ᴷ学ᴵ'),
+    'akumulator': ('蓄电', '累具ᴬ'),
+    'geotermik': ('地热学', '地ᴳ热ᵀ学ᴵ'),
+    'sinonimik': ('共名学', '共ˢ名ᴼ学ᴵ'),
+    'epigrafik': ('表记学', '表ᴱ记ᴳ学ᴵ'),
     'tadorn': ('鸟ᵀᴰ', '鸭ᵀ'),
     'somateri': ('鸟ˢᴹ', '鸭ˢ'),
     'melopsitak': ('鸟ᴹᴸ', '鹦ᴹ'),

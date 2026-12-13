@@ -521,6 +521,7 @@ from reviewed_megateri_20261213 import migrate_root_map as migrate_megateri_2026
 from reviewed_latir_20261213 import migrate_root_map as migrate_latir_20261213_roots, migrate_word_pairs as migrate_latir_20261213_words
 from reviewed_termometr_20261213 import migrate_root_map as migrate_termometr_20261213_roots, migrate_word_pairs as migrate_termometr_20261213_words
 from reviewed_regul_20261213 import migrate_root_map as migrate_regul_20261213_roots, migrate_word_pairs as migrate_regul_20261213_words
+from reviewed_venado_20261213 import migrate_root_map as migrate_venado_20261213_roots, migrate_word_pairs as migrate_venado_20261213_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -559,6 +560,7 @@ authority = migrate_megateri_20261213_roots(authority)
 authority = migrate_latir_20261213_roots(authority)
 authority = migrate_termometr_20261213_roots(authority)
 authority = migrate_regul_20261213_roots(authority)
+authority = migrate_venado_20261213_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -597,6 +599,7 @@ wk_new = migrate_megateri_20261213_words(wk_new)
 wk_new = migrate_latir_20261213_words(wk_new)
 wk_new = migrate_termometr_20261213_words(wk_new)
 wk_new = migrate_regul_20261213_words(wk_new)
+wk_new = migrate_venado_20261213_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv
