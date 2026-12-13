@@ -6,6 +6,10 @@ historical generation snapshots. Existing alternate senses are explicit.
 import argparse,csv,hashlib,json,re,subprocess,sys
 from pathlib import Path
 from reviewed_flan_20261118 import ROOT_ONLY_DISPLAYS
+from reviewed_tang_twelve_20261212 import VALUES as TANG_REVIEW
+from reviewed_paleont_vukeri_20261212 import VALUES as PALEONTOLOGY_REVIEW
+from reviewed_kredit_trilobit_20261213 import VALUES as TRILOBITE_REVIEW
+from reviewed_megateri_20261213 import VALUES as MEGATHERIUM_REVIEW
 from reviewed_biont_four_20261206 import VALUES as BIONT_REVIEW
 from reviewed_six_and_anticiklon_20261201 import VALUES as CYCLONE_REVIEW
 from reviewed_antifraz_three_20261206 import VALUES as ANTIPHRASIS_REVIEW
@@ -37,6 +41,16 @@ PRESERVED={(normalize_root(row['root']),row['display']) for row in SCOPE.get('pr
 # Later approvals of whole roots that were already covered by the October mirror.
 LATER_WHOLE_ROOT_DISPLAYS = {
     "anticiklon": CYCLONE_REVIEW["anticiklon"]["after"],
+    "antipartikl": TANG_REVIEW["antipartikl"]["after"],
+    "antikorpuskl": TANG_REVIEW["antikorpuskl"]["after"],
+    "antineŭtrin": TANG_REVIEW["antineŭtrin"]["after"],
+    "antitez": TANG_REVIEW["antitez"]["after"],
+    "antipod": TANG_REVIEW["antipod"]["after"],
+    "antiproton": TANG_REVIEW["antiproton"]["after"],
+    "paleontolog": PALEONTOLOGY_REVIEW["paleontolog"]["after"],
+    "paleontologi": PALEONTOLOGY_REVIEW["paleontologi"]["after"],
+    "trilobit": TRILOBITE_REVIEW["trilobit"]["after"],
+    "antinomi": MEGATHERIUM_REVIEW["antinomi"]["after"],
     "antifraz": ANTIPHRASIS_REVIEW["antifraz"]["after"],
     "biont": BIONT_REVIEW["biont"]["after"],
 }

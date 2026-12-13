@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "version": "megateri-20261213",
+  "assignments": {
+    "megateri": {
+      "before": "兽ᴹᴳ",
+      "after": "巨ᴹᴱ兽ᵀ"
+    },
+    "lamn": {
+      "before": "鱼ᴸᴹ",
+      "after": "鲨ᴸ"
+    },
+    "telegraf": {
+      "before": "报ᵀ",
+      "after": "远记ᴳ"
+    },
+    "anobi": {
+      "before": "虫ᴬᴺ",
+      "after": "甲ᴬ"
+    },
+    "karab": {
+      "before": "虫ᴷᴮ",
+      "after": "甲ᴷᴮ"
+    },
+    "elafr": {
+      "before": "虫ᴱᶠ",
+      "after": "甲ᴱ"
+    },
+    "veŝt": {
+      "before": "坎",
+      "after": "衣ⱽˢ̂"
+    },
+    "antinomi": {
+      "before": "抗ᴬ律ᴺ",
+      "after": "反ᴬ律ᴺ"
+    }
+  },
+  "word_overrides": {
+    "anti/nomi": [
+      [
+        "anti",
+        "反ᴬ"
+      ],
+      [
+        "nomi",
+        "律ᴺ"
+      ]
+    ]
+  },
+  "retained": {
+    "kiras": "甲",
+    "vest": "衣",
+    "ŝark": "鲨",
+    "anti": "抗ᴬ",
+    "nomi": "学ᴺ",
+    "mega": "百万ᴹᴳ",
+    "mega/teri": "巨ᴹᴱ兽ᵀ",
+    "tele/graf": "远记ᴳ"
+  },
+  "rationale": {
+    "megateri": "メガテリウムの学名は「巨大な獣」。巨ᴹᴱと兽ᵀで語源を示し、通常の mega/teri と独立指定をそろえる。独立した単位の mega は百万ᴹᴳを保つ。",
+    "telegraf": "遠くへ伝え、記すという電信の二要素を遠近の远と記録の记ᴳで表す。独立指定でも通常の tele/graf と一致する。",
+    "antinomi": "二律背反の二つの原理が相反することを示す。anti/nomi に限り前半を反ᴬにし、法則の律ᴺとそろえる。",
+    "anobi": "シバンムシの仲間 Anobium は甲虫目。甲を共用し、識別子を一字に短縮する。",
+    "karab": "オサムシ属 Carabus は甲虫目。オサムシ科の kalosom と同じ甲を使い、ᴷᴮを保つ。",
+    "elafr": "Elaphrus は karab と同じオサムシ科。甲で分類を示し、識別子をᴱまで短くする。",
+    "lamn": "ネズミザメ属 Lamna はサメ。ŝark と同じ鲨を用い、識別子ᴸで区別する。",
+    "veŝt": "ベスト、チョッキは衣類。衣を共用して専用字の坎を一字減らす。衣服一般の vest は無印に残し、v と ŝ の上付きで二語を区別する。"
+  },
+  "sources": {
+    "megateri": "https://www.nhm.ac.uk/discover/what-was-megatherium.html",
+    "karab": "https://science-net.kahaku.go.jp/search/detail?cls=collect11&pkey=6307133",
+    "elafr": "https://mczbase.mcz.harvard.edu/name/Elaphrus",
+    "anobi": "https://mczbase.mcz.harvard.edu/name/Anobium",
+    "lamn": "https://fishdb.sinica.edu.tw/taxon/6022-fishdb/taxonomy",
+    "veŝt": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=77380"
+  }
+}

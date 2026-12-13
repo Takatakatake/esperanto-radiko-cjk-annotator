@@ -9,6 +9,16 @@ class LaterMirrorDisplays(unittest.TestCase):
     def test_original_intermediate_and_current_values(self):
         decisions = {
             "anticiklon": ("抗旋", "抗ᴬ旋ᶜ", "抗ᴬ气旋"),
+            "antipartikl": ("抗粒", "抗ᴬ粒ᴾ", "反ᴬ粒ᴾ"),
+            "antikorpuskl": ("抗粒ᴬᴷ", "抗ᴬ粒ᴷ", "反ᴬ粒ᴷ"),
+            "antineŭtrin": ("抗中微子", "抗ᴬ中微子", "反ᴬ中微子"),
+            "antitez": ("抗题", "抗ᴬ题ᵀᶻ", "反ᴬ题ᵀᶻ"),
+            "antipod": ("抗足", "抗ᴬ足ᴾᴼ", "反ᴬ足ᴾᴼ"),
+            "antiproton": ("抗质子子", "抗ᴬ质子子ᴼ", "反ᴬ质子子ᴼ"),
+            "paleontolog": ("古学家ᴾ", "古ᴾᴺ学家", "古ᴾ在ᴼ学家"),
+            "paleontologi": ("古学ᴾ", "古ᴾᴺ学ᴸᴳ", "古ᴾ在ᴼ学ᴸᴳ"),
+            "trilobit": ("三叶受", "三叶ᴸ受", "三叶ᴸ虫"),
+            "antinomi": ("抗律", "抗ᴬ律ᴺ", "反ᴬ律ᴺ"),
             "antifraz": ("抗句", "抗ᴬ句", "反ᴬ句"),
             "biont": ("生将", "生ᴮᴵ将", "生ᴮᴵ在ᴼ"),
         }
