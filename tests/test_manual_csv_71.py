@@ -48,6 +48,13 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'latir': ('香豌豆', '豆ᴸᵀ'),
+    'polikromi': ('彩ᴾ', '多ᴾ色ᴷᴵ'),
+    'feminism': ('女ᶠ', '女ᶠᴱ主义'),
+    'astronomi': ('天ᴬ', '星ᴬ学ᴺ'),
+    'marki': ('疆', '边区'),
+    'oniks': ('玛瑙', '玉ᴼ'),
+    'lukt': ('搏', '斗'),
     'megateri': ('兽ᴹᴳ', '巨ᴹᴱ兽ᵀ'),
     'lamn': ('鱼ᴸᴹ', '鲨ᴸ'),
     'telegraf': ('报ᵀ', '远记ᴳ'),
