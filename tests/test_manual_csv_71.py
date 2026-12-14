@@ -48,6 +48,18 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'trigonometri': ('三角', '三角ᵀᴿ测ᴹᵀ'),
+    'petrol': ('油ᴾ', '岩ᴾ油'),
+    'ideologi': ('观ᴵ', '意学ᴸᴳ'),
+    'fortunel': ('木ᶠᴿ', '柑ᶠ'),
+    'manihot': ('草ᴹᴴ', '薯ᴹᴴ'),
+    'paleolitik': ('古ᴾ石ᴸᵀ学ᴵ', '古ᴾ石ᴸᵀ纪'),
+    'mezolitik': ('中石ᴸᵀ学ᴵ', '中石ᴸᵀ纪'),
+    'neolitik': ('新ᴺᴱ石ᴸᵀ学ᴵ', '新ᴺᴱ石ᴸᵀ纪'),
+    'epipaleolitik': ('后ᴱ古ᴾ石ᴸᵀ学ᴵ', '后ᴱ古ᴾ石ᴸᵀ纪'),
+    'poliplektr': ('鸟ᴾᴼᴸ', '野鸡ᴾ'),
+    'bonazi': ('鸟ᴮᶻ', '野鸡'),
+    'tetra': ('野鸡', '野鸡ᵀ'),
     'sekvojadendr': ('木ˢᴶ', '巨杉'),
     'pterodaktil': ('龙ᴾᴰ', '翅指ᴰ'),
     'glaĉer': ('冰川', '冰河'),

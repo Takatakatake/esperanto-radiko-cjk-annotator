@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "version": "grouse-20261214",
+  "assignments": {
+    "trigonometri": {
+      "before": "三角",
+      "after": "三角ᵀᴿ测ᴹᵀ"
+    },
+    "petrol": {
+      "before": "油ᴾ",
+      "after": "岩ᴾ油"
+    },
+    "ideologi": {
+      "before": "观ᴵ",
+      "after": "意学ᴸᴳ"
+    },
+    "fortunel": {
+      "before": "木ᶠᴿ",
+      "after": "柑ᶠ"
+    },
+    "manihot": {
+      "before": "草ᴹᴴ",
+      "after": "薯ᴹᴴ"
+    },
+    "paleolitik": {
+      "before": "古ᴾ石ᴸᵀ学ᴵ",
+      "after": "古ᴾ石ᴸᵀ纪"
+    },
+    "mezolitik": {
+      "before": "中石ᴸᵀ学ᴵ",
+      "after": "中石ᴸᵀ纪"
+    },
+    "neolitik": {
+      "before": "新ᴺᴱ石ᴸᵀ学ᴵ",
+      "after": "新ᴺᴱ石ᴸᵀ纪"
+    },
+    "epipaleolitik": {
+      "before": "后ᴱ古ᴾ石ᴸᵀ学ᴵ",
+      "after": "后ᴱ古ᴾ石ᴸᵀ纪"
+    },
+    "poliplektr": {
+      "before": "鸟ᴾᴼᴸ",
+      "after": "野鸡ᴾ"
+    },
+    "bonazi": {
+      "before": "鸟ᴮᶻ",
+      "after": "野鸡"
+    },
+    "tetra": {
+      "before": "野鸡",
+      "after": "野鸡ᵀ"
+    }
+  },
+  "retained": {
+    "trigon": "三角ᵀᴿ",
+    "fazan": "野鸡ᶠ",
+    "urogal": "野鸡ᵁ",
+    "tajfun": "风ᵀ",
+    "tifon": "风ᵀᶠ",
+    "recit": "再引",
+    "akronim": "锐名ᴼ",
+    "ideolog": "意学家",
+    "logi": "学ᴸᴳ",
+    "epok": "纪",
+    "petr": "岩ᴾ",
+    "ol": "比",
+    "ole": "油",
+    "maniok": "薯",
+    "citrus": "柑",
+    "tetr": "琴鸡",
+    "tetraon": "鸟ᵀᵀ",
+    "bantam": "鸡ᴮ"
+  },
+  "rationale": {
+    "bonazi": "エゾライチョウ。PIV 2020 では鳥の tetrao に避けるべき語の印があり、bonazio を参照させている。推奨語に無印を渡し、キジの仲間だと分かる「野鸡」を使う。",
+    "tetra": "鳥を表す tetrao は bonazio の別名。同じ「野鸡」を残し、頭文字の ᵀ で綴りを区別する。数詞接頭辞 tetra- は別義のため四ᵀᴬを保つ。",
+    "poliplektr": "コクジャク属。PIV の同義語 pavofazano と既存の fazan＝野鸡ᶠ が手掛かりになる。「野」を残すと、家禽の kok や bantam の「鸡」と区別できる。",
+    "fortunel": "キンカンの旧属名 Fortunella。柑橘類だと分かるよう citrus＝柑 と共用し、頭文字の ᶠ を添える。",
+    "manihot": "キャッサバを含むマニホット属。中国名「木薯属」と代表種の maniok＝薯 を手掛かりにした。ここでの薯は食用にする塊根の連想を表す。属全体の食用性やヤマノイモ科との同一性を意味しない。",
+    "trigonometri": "三角法。trigon＝三角ᵀᴿ と metri＝测ᴹᵀ を並べて「三角」と「測る」を示す。通常の trigon/o/metri/o は連結母音 o を保つ。",
+    "petrol": "石油。語源の「岩」と「油」を petr＝岩ᴾ と ole＝油 で示す。単独の ol＝比 や、既存の ŝton/ole/o の読みを保つ。",
+    "ideologi": "思想体系、観念学。ide＝意 と logi＝学ᴸᴳ が見え、ideolog＝意学家 とも結び付く。「学」は語の成り立ちを示し、学問に限る意味はない。通常形は ide/o/logi/o のまま。",
+    "paleolitik": "旧石器時代。古ᴾ と石ᴸᵀ が示す時代なので、語末を epok＝纪 に合わせる。",
+    "mezolitik": "中石器時代。中と石ᴸᵀ に纪を添える。学習者版は mez/o/lit/ik/o の o を保つ。",
+    "neolitik": "新石器時代。新ᴺᴱ と石ᴸᵀ に纪を添え、旧・中石器時代とそろえる。",
+    "epipaleolitik": "後旧石器時代。後続を示す后ᴱ と古ᴾ石ᴸᵀ纪を合わせ、同じ時代名の系列が読めるようにする。"
+  },
+  "retained_decision": {
+    "tifon": "台風を表す。音に寄る「台」を省き、同義の tajfun と風の字を共用する。",
+    "tajfun": "台風を表す。短い識別子のまま tifon と区別できる。",
+    "recit": "再び引用する意味と暗唱する意味を一つの表記で受け、re＋cit の字との対応を保つ。",
+    "akronim": "頭字語。7月19日の判断を引き継ぎ、akro 系で锐を共用する。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "bonazi": 14374,
+      "tetra (bird)": 118346,
+      "poliplektr": 92895,
+      "fortunel": 35199,
+      "manihot": 73372
+    },
+    "controls": [
+      "trigon/o/metri/o",
+      "tri/angul/o",
+      "ide/o/logi/o",
+      "tetra/o",
+      "tetra/gram/o",
+      "mez/o/lit/ik/o",
+      "tri/lob/it/oj"
+    ]
+  },
+  "history": [
+    "2026-12-14　11語根を採用。鳥の tetra の識別子1件を連動調整。",
+    "「三角ᵀᴿ」は既存識別子を継承する。独立語根と複合語の字面が重なることだけでは識別子を追加しない。",
+    "石器時代の4見出しに限り、分解を変えず ik の位置を纪とする。ik 一般の学ᴵと epok＝纪 は維持する。"
+  ],
+  "ordinary_forms": {
+    "tetrao": "tetra + o",
+    "tetraon": "tetra + on",
+    "tetraono": "tetraon + o",
+    "tetragramo": "tetra + gram + o",
+    "trigonometrio": "trigon + o + metri + o",
+    "ideologio": "ide + o + logi + o"
+  }
+}
