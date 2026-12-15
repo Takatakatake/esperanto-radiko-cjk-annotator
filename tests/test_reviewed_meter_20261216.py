@@ -27,6 +27,8 @@ FORMS = {
     "@dia@@metr@o": "通ᴰ计ᴹo", "@peri@@metr@o": "围ᴾ计ᴹo",
     "@kilo@@metr@o": "千ᴷᴵ米o", "@centi@@metr@o": "厘米o",
     "@metr@o @term@o@metr@o @metr@o": "米o 热ᵀo计ᴹo 米o",
+    "metriajn Metriajn METRIAJN": "计ᴹᵀajn 计ᴹᵀajn 计ᴹᵀAJN",
+    "%metriajn%": "metriajn",
     "%@term@o@metr@o%": "@term@o@metr@o",
 }
 
@@ -35,7 +37,7 @@ def subset(payload, section):
     rows, = (v for k, v in payload.items() if section in k)
     return [(r, RUBY.sub(r"\1", text), key) for r, text, key in rows
             if "metr" in r.lower() or r.lower() in CANON
-            or r.lower() in {"term", "kilo", "centi"}]
+            or r.lower() in {"term", "kilo", "centi", "triajn"}]
 
 
 class MeasurementTests(unittest.TestCase):

@@ -724,6 +724,10 @@ def _tetra_bird_overrides(text, matches, global_rules):
             for pos, (word, trim) in targets.items() if word in values}
 
 
+# In metriajn the longer triajn rule can take the final six letters.
+_METRIAJN = re.compile(r"(?<![\w@%'’])(metriajn|Metriajn|METRIAJN)(?![\w@%'’])")
+
+
 # A marked metr alone denotes the unit. When the complete measurement stem is
 # explicitly segmented, consult its existing ordinary rule for the spelling
 # of each atom (including the connecting vowel and the language's own gloss).
@@ -825,6 +829,14 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
             'venado' in text.lower() or 'anas' in text.lower()):
         normal_matches.extend(_VENADO_DUCK_WORD.finditer(text))
         normal_matches.sort(key=lambda match: match.start())
+    measured = {}
+    if reviewed_local_decompositions and assignment_edition == 'current' and 'metriajn' in text.lower():
+        forms = list(_METRIAJN.finditer(text))
+        stems = {m[1][:-3] for m in forms}
+        anchors = _finalized_global_renderings_for_exact_matches(stems, global_rules, stems)
+        measured = {m[1]: anchors[m[1][:-3]] + m[1][-3:] for m in forms if m[1][:-3] in anchors}
+        normal_matches.extend(m for m in forms if m[1] in measured)
+        normal_matches.sort(key=lambda m: m.start())
     duck_fir = {}
     if compounds:
         matches = list(_DUCK_FIR_WORD.finditer(text))
@@ -852,6 +864,7 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
         forms=_NORMAL_WORD_FORMS,
     )
     normal_renderings.update(saffron)
+    normal_renderings.update(measured)
     normal_renderings.update(duck_fir)
     text, corrected = _capture_marker_spans(
         text, normal_matches, _marker_tokens([], '@', source, used), normal_renderings.__getitem__,
