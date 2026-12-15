@@ -37,6 +37,9 @@ def approved_value(root,value,allow_preserved_sense=False,*,assignments=VALUES):
     if decision is None:return value
     if normalized in ROOT_ONLY_DISPLAYS and ROOT_ONLY_DISPLAYS[normalized] == value:
         return value
+    # The previous grouse review may be replayed after the measurement review.
+    if normalized == 'trigonometri' and decision['after'] == '三角ᵀᴿ测ᴹᵀ' and value == '三角ᵀᴿ计ᴹᵀ':
+        return value
     if value not in (decision['before'],decision['after']):
         raise ValueError(f'Unexpected approved assignment: {root}={value!r}')
     return decision['after']

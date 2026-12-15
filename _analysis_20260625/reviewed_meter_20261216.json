@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "version": "meter-20261216",
+  "assignments": {
+    "geometr": {
+      "before": "地ᴳ测ᴹᴱ",
+      "after": "地ᴳ计ᴹ"
+    },
+    "perimetr": {
+      "before": "围ᴾ测ᴹᴱ",
+      "after": "围ᴾ计ᴹ"
+    },
+    "diametr": {
+      "before": "通ᴰ测ᴹᴱ",
+      "after": "通ᴰ计ᴹ"
+    },
+    "metrologi": {
+      "before": "米学ᴸᴳ",
+      "after": "计ᴹ学ᴸᴳ"
+    },
+    "izometr": {
+      "before": "等ᴵ米",
+      "after": "等ᴵ计ᴹ"
+    },
+    "metri": {
+      "before": "测ᴹᵀ",
+      "after": "计ᴹᵀ"
+    },
+    "trigonometri": {
+      "before": "三角ᵀᴿ测ᴹᵀ",
+      "after": "三角ᵀᴿ计ᴹᵀ"
+    },
+    "adaptometri": {
+      "before": "适ᴬ测ᴹᵀ",
+      "after": "适ᴬ计ᴹᵀ"
+    },
+    "aerometri": {
+      "before": "气测ᴹᵀ",
+      "after": "气计ᴹᵀ"
+    },
+    "alkalometri": {
+      "before": "碱ᴬ测ᴹᵀ",
+      "after": "碱ᴬ计ᴹᵀ"
+    },
+    "altometri": {
+      "before": "高测ᴹᵀ",
+      "after": "高计ᴹᵀ"
+    },
+    "hipsometri": {
+      "before": "高ᴴ测ᴹᵀ",
+      "after": "高ᴴ计ᴹᵀ"
+    },
+    "anemometri": {
+      "before": "风ᴬ测ᴹᵀ",
+      "after": "风ᴬ计ᴹᵀ"
+    },
+    "antropometri": {
+      "before": "人ᴬ测ᴹᵀ",
+      "after": "人ᴬ计ᴹᵀ"
+    },
+    "batometri": {
+      "before": "深ᴮ测ᴹᵀ",
+      "after": "深ᴮ计ᴹᵀ"
+    },
+    "biometri": {
+      "before": "生ᴮᴼ测ᴹᵀ",
+      "after": "生ᴮᴼ计ᴹᵀ"
+    },
+    "ciklometri": {
+      "before": "环ᶜ测ᴹᵀ",
+      "after": "环ᶜ计ᴹᵀ"
+    },
+    "densometri": {
+      "before": "密测ᴹᵀ",
+      "after": "密计ᴹᵀ"
+    },
+    "fonometri": {
+      "before": "声ᶠᴼ测ᴹᵀ",
+      "after": "声ᶠᴼ计ᴹᵀ"
+    },
+    "fotometri": {
+      "before": "光ᶠ测ᴹᵀ",
+      "after": "光ᶠ计ᴹᵀ"
+    },
+    "geometri": {
+      "before": "地ᴳ测ᴹᵀ",
+      "after": "地ᴳ计ᴹᵀ"
+    },
+    "goniometri": {
+      "before": "角ᴳ测ᴹᵀ",
+      "after": "角ᴳ计ᴹᵀ"
+    },
+    "gravimetri": {
+      "before": "重ᴳ测ᴹᵀ",
+      "after": "重ᴳ计ᴹᵀ"
+    },
+    "gravitometri": {
+      "before": "引ᴳ测ᴹᵀ",
+      "after": "引ᴳ计ᴹᵀ"
+    },
+    "hidrometri": {
+      "before": "水ᴴ测ᴹᵀ",
+      "after": "水ᴴ计ᴹᵀ"
+    },
+    "higrometri": {
+      "before": "湿ᴴᴳ测ᴹᵀ",
+      "after": "湿ᴴᴳ计ᴹᵀ"
+    },
+    "interferometri": {
+      "before": "涉ᴵ测ᴹᵀ",
+      "after": "涉ᴵ计ᴹᵀ"
+    },
+    "izometri": {
+      "before": "等ᴵ测ᴹᵀ",
+      "after": "等ᴵ计ᴹᵀ"
+    },
+    "jodometri": {
+      "before": "碘测ᴹᵀ",
+      "after": "碘计ᴹᵀ"
+    },
+    "kolormetri": {
+      "before": "色测ᴹᵀ",
+      "after": "色计ᴹᵀ"
+    },
+    "kolorometri": {
+      "before": "色测ᴹᵀᴷᴼ",
+      "after": "色计ᴹᵀᴷᴼ"
+    },
+    "kraniometri": {
+      "before": "颅测ᴹᵀ",
+      "after": "颅计ᴹᵀ"
+    },
+    "kriometri": {
+      "before": "冻测ᴹᵀ",
+      "after": "冻计ᴹᵀ"
+    },
+    "kronometri": {
+      "before": "时ᴷ测ᴹᵀ",
+      "after": "时ᴷ计ᴹᵀ"
+    },
+    "optometri": {
+      "before": "视ᴼ测ᴹᵀ",
+      "after": "视ᴼ计ᴹᵀ"
+    },
+    "pelvometri": {
+      "before": "盆测ᴹᵀ",
+      "after": "盆计ᴹᵀ"
+    },
+    "planimetri": {
+      "before": "平ᴾ测ᴹᵀ",
+      "after": "平ᴾ计ᴹᵀ"
+    },
+    "sakarometri": {
+      "before": "蔗测ᴹᵀ",
+      "after": "蔗计ᴹᵀ"
+    },
+    "sensometri": {
+      "before": "感ˢˢ测ᴹᵀ",
+      "after": "感ˢˢ计ᴹᵀ"
+    },
+    "spektrometri": {
+      "before": "谱测ᴹᵀ",
+      "after": "谱计ᴹᵀ"
+    },
+    "spirometri": {
+      "before": "息测ᴹᵀ",
+      "after": "息计ᴹᵀ"
+    },
+    "stekiometri": {
+      "before": "配比测ᴹᵀ",
+      "after": "配比计ᴹᵀ"
+    },
+    "stereometri": {
+      "before": "立体测ᴹᵀ",
+      "after": "立体计ᴹᵀ"
+    },
+    "telemetri": {
+      "before": "远测ᴹᵀ",
+      "after": "远计ᴹᵀ"
+    },
+    "tensimetri": {
+      "before": "压ᵀ测ᴹᵀ",
+      "after": "压ᵀ计ᴹᵀ"
+    },
+    "termometri": {
+      "before": "热ᵀ测ᴹᵀ",
+      "after": "热ᵀ计ᴹᵀ"
+    }
+  },
+  "retained": {
+    "metr": "米",
+    "kilometr": "千ᴷᴵ米",
+    "centimetr": "厘米",
+    "termometr": "热ᵀ计ᴹ",
+    "statistik": "计",
+    "mezur": "测",
+    "simetri": "称ˢ",
+    "dezajn": "设计",
+    "heksametr": "六ᴴ米",
+    "pentametr": "五ᴾ米",
+    "mikrometr": "微米",
+    "manometr": "压计",
+    "altometr": "高计ᴹ",
+    "rapidometr": "速计ᴹ"
+  },
+  "rationale": {
+    "geometr": "幾何学者・測量技師。語源の「地を測る」を保ち、測定の metr を计ᴹに統一。シャクガの同形語にも同じ形を使う。",
+    "perimetr": "周長。周りを測ることを围ᴾと计ᴹで示す。",
+    "diametr": "直径。通り抜けて測ることを通ᴰと计ᴹで示す。半径にも同じ変更が及ぶ。",
+    "metrologi": "計測学。長さの単位に限らない測定を表すので、计ᴹ と logi＝学ᴸᴳを組み合わせる。",
+    "izometr": "等距離である性質。距離の単位を指定しないため米を計測の计ᴹへ移す。",
+    "metri": "PIV の計測器の metr の項に ⁓io〈科学的測定法〉とある。共通の计を使い、metr 用の m を予約して、次の子音 t を加えた mt を継承する。",
+    "trigonometri": "三角法。12月14日に採用した三角ᵀᴿと測定法の組み合わせを保つ。今回の統一で後半のみ计ᴹᵀとし、通常形では連結母音oを残す。",
+    "adaptometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "aerometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "alkalometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "altometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "hipsometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "anemometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "antropometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "batometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "biometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "ciklometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "densometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "fonometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "fotometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "geometri": "幾何学。地に関する測定を表す。geometr の计ᴹとは计ᴹᵀで区別する。",
+    "goniometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "gravimetri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "gravitometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "hidrometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "higrometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "interferometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "izometri": "距離を保つ写像。等距離を表す izometr との対応を保ち、末尾の i を含む metri は计ᴹᵀとする。",
+    "jodometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "kolormetri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "kolorometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "kraniometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "kriometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "kronometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "optometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "pelvometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "planimetri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "sakarometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "sensometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "spektrometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "spirometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "stekiometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "stereometri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "telemetri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "tensimetri": "測定法を表す metri＝计ᴹᵀ を含む系列。計器の metr＝计ᴹ と漢字を共用し、測定の対象と識別子は引き継ぐ。",
+    "termometri": "温度測定。termometr〈温度計〉の计ᴹと同じ字を用い、測定法の末尾を计ᴹᵀにする。"
+  },
+  "retained_decision": {
+    "metr": "長さの単位メートルは米。計測器・計測の語中の読みには计ᴹを使う。",
+    "kilometr": "長さの単位を表す米を保つ。",
+    "centimetr": "長さの単位を表す米を保つ。",
+    "termometr": "温度計を表す原則に一致する。",
+    "statistik": "統計の意味で無印の计を継承。",
+    "mezur": "一般的な測るという意味は無印の测を継承。",
+    "simetri": "つり合いを表す称を維持。"
+  },
+  "references": {
+    "PIV2020.html": {
+      "metr": 76125,
+      "metri": 76126,
+      "metrologi": 76127
+    },
+    "controls": [
+      "metr/o",
+      "-metr-",
+      "-metri-",
+      "metr/o/logi/o",
+      "term/o/metr/o",
+      "term/o/metri/o",
+      "izo/metr/o",
+      "izo/metri/o"
+    ]
+  },
+  "history": [
+    "2026年12月16日　長さの単位は米、測定を表す metr は计ᴹ、測定法の metri は计ᴹᵀ。計器と測定法を同じ字でつなぎ、46語根を一度ずつ数えて計224画を減らす。",
+    "上付き文字は画数に含めない。計器に使う 计ᴹ と従来の読みの 测ᴹᴱ を独立語根の再採番から保護する。"
+  ],
+  "segments": {
+    "unit metr": "米",
+    "measurement metr": "计ᴹ",
+    "metri": "计ᴹᵀ"
+  }
+}
