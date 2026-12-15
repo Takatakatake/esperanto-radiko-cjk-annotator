@@ -12,7 +12,7 @@ RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
 CURRENT = {
     "bonazi": "野鸡", "tetra": "野鸡ᵀ", "poliplektr": "野鸡ᴾ", "tetraon": "鸟ᵀᵀ",
     "fortunel": "柑ᶠ", "manihot": "薯ᴹᴴ", "petrol": "岩ᴾ油",
-    "trigonometri": "三角ᵀᴿ测ᴹᵀ", "ideologi": "意学ᴸᴳ", "trigon": "三角ᵀᴿ",
+    "trigonometri": "三角ᵀᴿ计ᴹᵀ", "ideologi": "意学ᴸᴳ", "trigon": "三角ᵀᴿ",
     "paleolitik": "古ᴾ石ᴸᵀ纪", "epipaleolitik": "后ᴱ古ᴾ石ᴸᵀ纪",
     "mezolitik": "中石ᴸᵀ纪", "neolitik": "新ᴺᴱ石ᴸᵀ纪",
 }
@@ -64,7 +64,7 @@ class GrouseTests(unittest.TestCase):
                     self.assertEqual(convert("tetra tetragramo tetramero"),
                                      "四ᵀᴬ 四ᵀᴬ字ᴳᴹo 四ᵀᴬ链节o")
                     self.assertEqual(convert("mezolitika @mezolitik@a"), "中o石ᴸᵀ纪a 中石ᴸᵀ纪a")
-                    self.assertEqual(convert("ideologio trigonometrio"), "意o学ᴸᴳo 三角ᵀᴿo测ᴹᵀo")
+                    self.assertEqual(convert("ideologio trigonometrio"), "意o学ᴸᴳo 三角ᵀᴿo计ᴹᵀo")
 
 
 if __name__ == "__main__":

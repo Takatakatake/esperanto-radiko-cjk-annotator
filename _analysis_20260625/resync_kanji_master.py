@@ -525,6 +525,7 @@ from reviewed_venado_20261213 import migrate_root_map as migrate_venado_20261213
 from reviewed_glacier_20261213 import migrate_root_map as migrate_glacier_20261213_roots, migrate_word_pairs as migrate_glacier_20261213_words
 from reviewed_sequoia_20261213 import migrate_root_map as migrate_sequoia_20261213_roots, migrate_word_pairs as migrate_sequoia_20261213_words
 from reviewed_grouse_20261214 import migrate_root_map as migrate_grouse_20261214_roots, migrate_word_pairs as migrate_grouse_20261214_words
+from reviewed_meter_20261216 import migrate_root_map as migrate_meter_20261216_roots, migrate_word_pairs as migrate_meter_20261216_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -567,6 +568,7 @@ authority = migrate_venado_20261213_roots(authority)
 authority = migrate_glacier_20261213_roots(authority)
 authority = migrate_sequoia_20261213_roots(authority)
 authority = migrate_grouse_20261214_roots(authority)
+authority = migrate_meter_20261216_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -609,6 +611,7 @@ wk_new = migrate_venado_20261213_words(wk_new)
 wk_new = migrate_glacier_20261213_words(wk_new)
 wk_new = migrate_sequoia_20261213_words(wk_new)
 wk_new = migrate_grouse_20261214_words(wk_new)
+wk_new = migrate_meter_20261216_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv
