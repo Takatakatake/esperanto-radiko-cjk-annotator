@@ -17,6 +17,10 @@ if hashlib.sha256(raw).hexdigest() != FIXTURE_SHA:
     raise ValueError('Reviewed manual CSV scope changed')
 SCOPE = json.loads(raw)
 ADDED = {r['root']: r for r in SCOPE['added_rows']}
+# This later review changes the current manual addition only. Preserve the
+# original signed 71-row fixture and its legacy expectation.
+assert ADDED['antheli']['current'] == '抗ᴬᴺ日ᴴᴱ'
+ADDED['antheli'] = dict(ADDED['antheli'], current='反ᴬ日ᴴᴱ')
 REPORT = {'csv': [], 'manual': [], 'runtime': [], 'metadata': []}
 FORMATS = {'pure':'替换后文字列のみ(仅)保留(简单替换)',
            'kanji':'HTML格式_Ruby文字_大小调整_汉字替换',
@@ -48,6 +52,7 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'antistrof': ('抗ᴬ节ˢᵀ', '反ᴬ节ˢᵀ'),
     'ikon': ('圣像', '像ᴵ'),
     'grapfrukt': ('果ᴳᴿ', '柑ᴳ'),
     'pampelmus': ('果ᴾ', '柑ᴾ'),
@@ -563,7 +568,7 @@ class ManualCsv71Tests(unittest.TestCase):
         self.assertEqual(maps['legacy','JA'], authority)
         for root in ('prioritat', 'spermatozo'):
             self.assertNotIn(root, authority)
-        self.assertEqual({r for r,v in ADDED.items() if v['current'] != v['legacy']}, {'endoskopi','mikroskopi'})
+        self.assertEqual({r for r,v in ADDED.items() if v['current'] != v['legacy']}, {'endoskopi','mikroskopi','antheli'})
 
     def test_02_every_added_root_manual_preview_variants_and_stored_decomposition(self):
         for lang in ('JA','ZH','KO'):
