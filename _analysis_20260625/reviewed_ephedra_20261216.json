@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "version": "ephedra-20261216",
+  "assignments": {
+    "efedr": {
+      "before": "木ᴱᶠ",
+      "after": "麻黄"
+    },
+    "pteraspid": {
+      "before": "翼甲",
+      "after": "翅甲"
+    },
+    "pteraspidmorf": {
+      "before": "翼甲形ᴹ",
+      "after": "翅甲形ᴹ"
+    },
+    "ikon": {
+      "before": "圣像",
+      "after": "像ᴵ"
+    },
+    "grapfrukt": {
+      "before": "果ᴳᴿ",
+      "after": "柑ᴳ"
+    },
+    "pampelmus": {
+      "before": "果ᴾ",
+      "after": "柑ᴾ"
+    },
+    "komedi": {
+      "before": "剧ᴷ",
+      "after": "喜剧"
+    },
+    "tragedi": {
+      "before": "悲ᵀ",
+      "after": "悲剧"
+    },
+    "ikonografi": {
+      "before": "圣像志ᴳ",
+      "after": "像ᴵ志ᴳ"
+    },
+    "ikonoklast": {
+      "before": "圣像屑",
+      "after": "像ᴵ屑"
+    },
+    "ikonologi": {
+      "before": "圣像学ᴸᴳ",
+      "after": "像ᴵ学ᴸᴳ"
+    },
+    "ikonoskop": {
+      "before": "圣像镜ˢᴷ",
+      "after": "像ᴵ镜ˢᴷ"
+    },
+    "ikonostaz": {
+      "before": "圣像滞ˢᶻ",
+      "after": "像ᴵ滞ˢᶻ"
+    }
+  },
+  "retained": {
+    "efedrin": "麻黄碱",
+    "morf": "形ᴹ",
+    "pter": "翅",
+    "in": "女",
+    "silogism": "论ˢ主义",
+    "lesiv": "碱",
+    "alkal": "碱ᴬ",
+    "sod": "碱ˢ",
+    "plane": "翼",
+    "metri": "计ᴹᵀ",
+    "al": "向",
+    "envergur": "翼展",
+    "citrus": "柑",
+    "fortunel": "柑ᶠ",
+    "ŝajn": "像",
+    "statu": "像ˢ",
+    "aflikt": "悲",
+    "teatr": "剧",
+    "tragik": "悲ᵀᴷ",
+    "trist": "悲ᵀˢ",
+    "tinunkol": "鸟ᵀᴷ"
+  },
+  "rationale": {
+    "efedr": "マオウ属を一括して木と呼ぶより、日中の既成名「麻黄」を使うと植物とエフェドリンの関係がわかる。ここで麻はしびれの意味を示す独立要素ではない。",
+    "pteraspid": "翼状の盾に由来する名。pter に使う翅で語源上のつながりを示し、盾を表す甲と組み合わせる。既存の一語根としての分解を保つ。",
+    "pteraspidmorf": "語頭を pteraspid の翅甲とそろえる。morf に対応する形ᴹを引き継ぎ、分解した場合も同じ表記を得られる。",
+    "ikon": "聖像に限らない図像を含めて像で示し、関連語と同じ識別子を用いる。",
+    "grapfrukt": "グレープフルーツを柑橘類の柑で示す。無印は citrus に残し、頭文字の ᴳ で区別する。",
+    "pampelmus": "ブンタンも柑橘類なので柑で示し、識別子の ᴾ を引き継ぐ。",
+    "komedi": "劇の種類が分かるように喜を添え、悲劇と対になる喜劇の名称を用いる。",
+    "tragedi": "悲しみだけでなく劇であることが分かり、喜剧との対比で覚えやすくなる。",
+    "ikonografi": "ikon とそろえ、後半の志ᴳを保持する。通常の分解では連結母音 o も残す。",
+    "ikonoklast": "ikon とそろえ、後半の屑を保持する。通常の分解では連結母音 o も残す。",
+    "ikonologi": "ikon とそろえ、後半の学ᴸᴳを保持する。通常の分解では連結母音 o も残す。",
+    "ikonoskop": "ikon とそろえ、後半の镜ˢᴷを保持する。通常の分解では連結母音 o も残す。",
+    "ikonostaz": "ikon とそろえ、後半の滞ˢᶻを保持する。通常の分解では連結母音 o も残す。"
+  },
+  "retained_decision": {
+    "efedrin": "独立語根は薬物名の麻黄碱を維持する。",
+    "in": "女性を表す接尾辞には女。efedr 直後の化学成分だけに既存の文脈識別子 碱ᴵ を用いる。",
+    "pter": "pter を含む系列では翅を共用する。",
+    "morf": "形態を示す識別子も引き継ぐ。",
+    "plane": "航空機などの翼を表す無印の翼を残す。",
+    "al": "前置詞の向と翼の意味の翼ᴬを区別する。al/o と helic/al/o の読みを引き継ぐ。",
+    "envergur": "翼を広げたときの幅が翼と展から分かる。鳥や航空機の翼幅に加え、帆幅の語釈も維持する。",
+    "citrus": "柑橘を示す既存の無印を保ち、個別の果物には上付きで識別子を添える。",
+    "fortunel": "キンカンの識別子を変えない。",
+    "silogism": "三段論法の訳語よりも語根分解を見通せる論と主義の組み合わせを優先し、论ˢ主义を維持する。"
+  },
+  "references": {
+    "PIV2020": "efedr/o, efedr/in/o, pteraspid/o, pteraspid/morf/oj",
+    "context": "_context_identifier_sidecar.tsv ephedrine_restore",
+    "examples": [
+      13305,
+      13306,
+      14928,
+      14929,
+      14930,
+      18499,
+      18500,
+      18501,
+      18502,
+      18503,
+      18504,
+      18505,
+      22609,
+      29120,
+      29121,
+      40968,
+      40969,
+      40970,
+      40971,
+      46994,
+      46995,
+      48522,
+      49296,
+      49297,
+      49298,
+      49299,
+      49300,
+      49301,
+      52981,
+      54019,
+      54020,
+      54021,
+      58136,
+      60921
+    ]
+  },
+  "history": [
+    "7月12日の文脈表に記録済みの efedr/in 限定の碱ᴵを、12月16日の裁定で学習者版にも反映。ほかの化学名の in は従来のまま。",
+    "通常の efedrino は麻黄碱ᴵo、独立語根を指定する @efedrin@o は麻黄碱o。接頭辞付きの pseŭdoefedrino でも同じ区別を保つ。",
+    "12月16日、pteraspid と同系の pteraspidmorf を翅に統一。分解を変えず、派生語にも適用。",
+    "ikon 系は独立語根と関連5語で像ᴵに統一する。喜剧と悲剧は二字で対にする。柑の無印は引き続き citrus に残す。"
+  ],
+  "segments": {
+    "efedr/in": "麻黄碱ᴵ",
+    "efedrin": "麻黄碱",
+    "pseŭdo/efedr/in": "伪ᴾ麻黄碱ᴵ"
+  }
+}
