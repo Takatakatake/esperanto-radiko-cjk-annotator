@@ -139,6 +139,7 @@ from reviewed_sequoia_20261213 import migrate_payload as migrate_sequoia_2026121
 from reviewed_grouse_20261214 import migrate_payload as migrate_grouse_20261214_payload, migrate_csv as migrate_grouse_20261214_csv, migrate_word_pairs as migrate_grouse_20261214_words
 from reviewed_meter_20261216 import migrate_payload as migrate_meter_20261216_payload, migrate_csv as migrate_meter_20261216_csv, migrate_word_pairs as migrate_meter_20261216_words
 from reviewed_ephedra_20261216 import migrate_payload as migrate_ephedra_20261216_payload, migrate_csv as migrate_ephedra_20261216_csv, migrate_word_pairs as migrate_ephedra_20261216_words
+from reviewed_anti_20261216 import migrate_payload as migrate_anti_20261216_payload, migrate_csv as migrate_anti_20261216_csv, migrate_word_pairs as migrate_anti_20261216_words
 from reviewed_ligatur_20261031 import migrate_payload as migrate_ligatur_payload, migrate_csv as migrate_ligatur_csv, migrate_word_pairs as migrate_ligatur_words
 from reviewed_fuz_20261029 import migrate_payload as migrate_fuz_payload, migrate_csv as migrate_fuz_csv, migrate_word_pairs as migrate_fuz_words
 from reviewed_stal import migrate_payload as migrate_stal_payload, migrate_csv as migrate_stal_csv, migrate_word_pairs as migrate_stal_words
@@ -327,6 +328,7 @@ word_kanji = migrate_sequoia_20261213_words(word_kanji)
 word_kanji = migrate_grouse_20261214_words(word_kanji)
 word_kanji = migrate_meter_20261216_words(word_kanji)
 word_kanji = migrate_ephedra_20261216_words(word_kanji)
+word_kanji = migrate_anti_20261216_words(word_kanji)
 print(f"word_kanji {len(word_kanji)}語形 / FMT={FMT}")
 
 # 漢字化「偽分解」(ユーザー方針: 注釈ルビ=コーパス準拠で一体, 漢字=マスター準拠で分解)。
@@ -534,6 +536,8 @@ def process(key, write):
                      migrate_meter_20261216_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
         atomic_bytes(Path(lp(DATA+KANJI_CSV_NAME)),
                      migrate_ephedra_20261216_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
+        atomic_bytes(Path(lp(DATA+KANJI_CSV_NAME)),
+                     migrate_anti_20261216_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
     csvp = DATA+KANJI_CSV_NAME if (write and os.path.exists(lp(DATA+KANJI_CSV_NAME))) else KANJI_CSV_SRC
     kset = _kanji_settings(DATA)
     combined=generate(APPDIR,DATA,csvp,kset,DATA+USER,DATA+ESTEM,DATA+ROOTS,FMT,word_anno=word_kanji,important_stems=IMP)
@@ -662,6 +666,7 @@ def process(key, write):
     combined = migrate_grouse_20261214_payload(combined, formatter, widths)
     combined = migrate_meter_20261216_payload(combined, formatter, widths)
     combined = migrate_ephedra_20261216_payload(combined, formatter, widths)
+    combined = migrate_anti_20261216_payload(combined, formatter, widths)
     if write:
         # 大JSONはリポジトリの正規形(改行なし)で保存。
         atomic_json_dump(lp(DATA+KANJI_JSON_NAME), combined)

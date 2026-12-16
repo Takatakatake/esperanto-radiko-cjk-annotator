@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "version": "anti-20261216",
+  "assignments": {
+    "antheli": {
+      "before": "抗ᴬᴺ日ᴴᴱ",
+      "after": "反ᴬ日ᴴᴱ"
+    },
+    "antistrof": {
+      "before": "抗ᴬ节ˢᵀ",
+      "after": "反ᴬ节ˢᵀ"
+    }
+  },
+  "retained": {
+    "anti": "抗ᴬ",
+    "ant": "在",
+    "strof": "节ˢᵀ",
+    "heli": "气ᴴ",
+    "antifraz": "反ᴬ句",
+    "antipod": "反ᴬ足ᴾᴼ",
+    "antitez": "反ᴬ题ᵀᶻ",
+    "antinomi": "反ᴬ律ᴺ",
+    "mal": "反",
+    "ikon": "像ᴵ",
+    "ikonografi": "像ᴵ志ᴳ"
+  },
+  "rationale": {
+    "antheli": "対日像は太陽と反対の方向に見える光学現象。ギリシャ語の「向かい側」と「太陽」に合わせ、ant/onim と同じ反ᴬに、太陽を示す日ᴴᴱを続ける。",
+    "antistrof": "古代ギリシャの合唱歌で先の詩節に応じる対の詩節。語源の「逆に向きを変える」に沿って応答関係を反ᴬで表し、詩節を意味する strof の节ˢᵀを保つ。"
+  },
+  "retained_decision": {
+    "anti": "一般の接頭辞は抗ᴬ。抗原などを含めて一律に反に替えない。",
+    "ant": "現在能動分詞を示す在はそのまま。反対の意味は指定した見出しだけに限る。",
+    "mal": "無印の反は引き続き mal が使う。",
+    "strof": "詩節の節は既存の节ˢᵀをそのまま使う。"
+  },
+  "references": {
+    "PIV2020": [
+      "antheli/o",
+      "antistrof/o"
+    ],
+    "antheli": "https://www.ahdictionary.com/word/search.html?q=anthelion",
+    "antistrof": "https://www.etymonline.com/word/antistrophe"
+  },
+  "history": [
+    "7月26日に ant/heli/o の ant を現在分詞の在から切り離した判断を引き継ぎ、今回は太陽との位置関係を示す反ᴬを選んだ。",
+    "10月17日に antistrof で確定した内部の識別子を保つ。antipod・antitez・antinomi と同様、対向・対置・応答の意味に反ᴬを使う。",
+    "学習者版では ant/heli/o と anti/strof/o、学術版では antheli/o と antistrof/o の分解をそれぞれ保つ。旧表記二つの読みと、以前の ant の抗ᴬᴺは復元用に確保する。"
+  ],
+  "word_overrides": {
+    "ant/heli": {
+      "before": [
+        [
+          "ant",
+          "抗ᴬᴺ"
+        ],
+        [
+          "heli",
+          "日ᴴᴱ"
+        ]
+      ],
+      "after": [
+        [
+          "ant",
+          "反ᴬ"
+        ],
+        [
+          "heli",
+          "日ᴴᴱ"
+        ]
+      ]
+    },
+    "anti/strof": {
+      "before": [
+        [
+          "anti",
+          "抗ᴬ"
+        ],
+        [
+          "strof",
+          "节ˢᵀ"
+        ]
+      ],
+      "after": [
+        [
+          "anti",
+          "反ᴬ"
+        ],
+        [
+          "strof",
+          "节ˢᵀ"
+        ]
+      ]
+    }
+  }
+}
