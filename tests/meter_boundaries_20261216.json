@@ -1,0 +1,818 @@
+{
+  "@acid@o@metr@o": [
+    "酸o米o",
+    "酸o计ᴹo"
+  ],
+  "@aer@o@metr@o": [
+    "气o米o",
+    "气o计ᴹo"
+  ],
+  "@alt@o@metr@o": [
+    "高o米o",
+    "高o计ᴹo"
+  ],
+  "amper@metr@o": [
+    "爱以米o",
+    "amper计ᴹo"
+  ],
+  "@anem@o@metr@o": [
+    "风ᴬo米o",
+    "风ᴬo计ᴹo"
+  ],
+  "@antrop@o@metri@o": [
+    "人ᴬo计ᴹᵀo",
+    "人ᴬo计ᴹᵀo"
+  ],
+  "@are@o@metr@o": [
+    "面ᴬo米o",
+    "areo计ᴹo"
+  ],
+  "@bar@o@metr@o": [
+    "障o米o",
+    "压ᴮo计ᴹo"
+  ],
+  "@centi@@metr@o": [
+    "厘米o",
+    "厘米o"
+  ],
+  "@deci@@metr@o": [
+    "分ᴰᶜ米o",
+    "分ᴰᶜ米o"
+  ],
+  "@deka@@metr@o": [
+    "十ᴰᴬ米o",
+    "十ᴰᴬ米o"
+  ],
+  "@dens@o@metr@o": [
+    "密o米o",
+    "密o计ᴹo"
+  ],
+  "@dia@@metr@a": [
+    "通ᴰ计ᴹa",
+    "通ᴰ计ᴹa"
+  ],
+  "@dia@@metr@o": [
+    "通ᴰ计ᴹo",
+    "通ᴰ计ᴹo"
+  ],
+  "@dinam@o@metr@o": [
+    "发电o米o",
+    "力ᴰᴵo计ᴹo"
+  ],
+  "@doz@o@metr@o": [
+    "量ᴰo米o",
+    "量ᴰo计ᴹo"
+  ],
+  "@du@@on@@dia@@metr@o": [
+    "二分通ᴰ米o",
+    "二分通ᴰ计ᴹo"
+  ],
+  "@ekspon@o@metr@o": [
+    "展ᴱᴺo米o",
+    "展ᴱᴺo计ᴹo"
+  ],
+  "@elektr@o@dinam@o@metr@o": [
+    "电o发电o米o",
+    "电o力ᴰᴵo计ᴹo"
+  ],
+  "@elektr@o@metr@o": [
+    "电o米o",
+    "电o计ᴹo"
+  ],
+  "ergo@metr@o": [
+    "ergo米o",
+    "ergo计ᴹo"
+  ],
+  "@fon@o@metr@o": [
+    "底ᶠᴼo米o",
+    "声ᶠᴼo计ᴹo"
+  ],
+  "@fot@o@metri@i": [
+    "拍o计ᴹᵀi",
+    "拍o计ᴹᵀi"
+  ],
+  "@fot@o@metri@o": [
+    "拍o计ᴹᵀo",
+    "拍o计ᴹᵀo"
+  ],
+  "@fot@o@metr@o": [
+    "拍o米o",
+    "光ᶠo计ᴹo"
+  ],
+  "@frekvenc@o@metr@o": [
+    "频o米o",
+    "频o计ᴹo"
+  ],
+  "@galvan@o@metr@o": [
+    "电ᴳo米o",
+    "电ᴳo计ᴹo"
+  ],
+  "@gas@o@metr@o": [
+    "气ᴳo米o",
+    "气ᴳo计ᴹo"
+  ],
+  "@geo@@metr@edoj": [
+    "地ᴳ米edoj",
+    "地ᴳ计ᴹ科ᴱoj"
+  ],
+  "@geo@@metri@a": [
+    "地ᴳ计ᴹᵀa",
+    "地ᴳ计ᴹᵀa"
+  ],
+  "@geo@@metri@o": [
+    "地ᴳ计ᴹᵀo",
+    "地ᴳ计ᴹᵀo"
+  ],
+  "@geo@@metr@o": [
+    "地ᴳ计ᴹo",
+    "地ᴳ计ᴹo"
+  ],
+  "@heks@a@metr@o": [
+    "六ᴴa米o",
+    "六ᴴa米o"
+  ],
+  "@hekto@@metr@o": [
+    "百ᴴ米o",
+    "百ᴴ米o"
+  ],
+  "@hidr@o@metri@o": [
+    "水ᴴo计ᴹᵀo",
+    "水ᴴo计ᴹᵀo"
+  ],
+  "@hidr@o@metr@o": [
+    "水ᴴo米o",
+    "水ᴴo计ᴹo"
+  ],
+  "@higr@o@metr@o": [
+    "湿ᴴᴳo米o",
+    "湿ᴴᴳo计ᴹo"
+  ],
+  "@hips@o@metri@o": [
+    "高ᴴo计ᴹᵀo",
+    "高ᴴo计ᴹᵀo"
+  ],
+  "@hips@o@metr@o": [
+    "高ᴴo米o",
+    "高ᴴo计ᴹo"
+  ],
+  "@interfer@o@metr@o": [
+    "涉ᴵo米o",
+    "涉ᴵo计ᴹo"
+  ],
+  "kalori@metri@o": [
+    "ka鹦ᴸ计ᴹᵀo",
+    "ka鹦ᴸ计ᴹᵀo"
+  ],
+  "kalori@metr@o": [
+    "ka鹦ᴸ米o",
+    "kalori计ᴹo"
+  ],
+  "@kilo@@gram@@metr@o": [
+    "千ᴷᴵ图ᴳᴹ米o",
+    "千ᴷᴵ图ᴳᴹ米o"
+  ],
+  "@kilo@@metr@o": [
+    "千ᴷᴵ米o",
+    "千ᴷᴵ米o"
+  ],
+  "@klin@o@metr@o": [
+    "斜o米o",
+    "斜o计ᴹo"
+  ],
+  "@kolor@o@metr@o": [
+    "色o米o",
+    "色o计ᴹo"
+  ],
+  "@krani@o@metri@o": [
+    "颅o计ᴹᵀo",
+    "颅o计ᴹᵀo"
+  ],
+  "@kron@o@metr@i": [
+    "冠o米i",
+    "时ᴷo计ᴹi"
+  ],
+  "@kron@o@metri@o": [
+    "冠o计ᴹᵀo",
+    "冠o计ᴹᵀo"
+  ],
+  "@kron@o@metr@o": [
+    "冠o米o",
+    "时ᴷo计ᴹo"
+  ],
+  "@kub@@metr@o": [
+    "方ᴷ米o",
+    "方ᴷ米o"
+  ],
+  "@kvadrat@@metr@o": [
+    "方ᴷⱽ米o",
+    "方ᴷⱽ米o"
+  ],
+  "@magnet@o@metr@o": [
+    "磁o米o",
+    "磁o计ᴹo"
+  ],
+  "@maksimum@@term@o@metr@o": [
+    "极ᴹ热ᵀo米o",
+    "极ᴹ热ᵀo计ᴹo"
+  ],
+  "@man@o@metr@o": [
+    "手o米o",
+    "手o计ᴹo"
+  ],
+  "@mikro@@metr@o": [
+    "微米o",
+    "微米o"
+  ],
+  "@mili@@metr@o": [
+    "毫米o",
+    "毫米o"
+  ],
+  "@miria@@metr@o": [
+    "万米o",
+    "万米o"
+  ],
+  "neŭton@metr@o": [
+    "neŭton米o",
+    "neŭton米o"
+  ],
+  "omo@metr@o": [
+    "omo米o",
+    "omo米o"
+  ],
+  "@ond@o@metr@o": [
+    "波o米o",
+    "波o计ᴹo"
+  ],
+  "@osmoz@o@metr@o": [
+    "渗o米o",
+    "渗o计ᴹo"
+  ],
+  "para@metr@o": [
+    "偶a米o",
+    "偶a米o"
+  ],
+  "@penta@@metr@o": [
+    "五ᴾ米o",
+    "五ᴾ米o"
+  ],
+  "@peri@@metr@o": [
+    "围ᴾ计ᴹo",
+    "围ᴾ计ᴹo"
+  ],
+  "pikno@metr@o": [
+    "刺no米o",
+    "pikno计ᴹo"
+  ],
+  "@pir@@heli@o@metr@o": [
+    "梨气ᴴo米o",
+    "火ᴾ日ᴴᴱo计ᴹo"
+  ],
+  "@plan@i@metri@o": [
+    "划i计ᴹᵀo",
+    "划i计ᴹᵀo"
+  ],
+  "@polar@i@metr@o": [
+    "极ᴾᴿi米o",
+    "极ᴾᴿi计ᴹo"
+  ],
+  "potencio@metr@o": [
+    "力io米o",
+    "potencio计ᴹo"
+  ],
+  "psikro@metr@o": [
+    "心ᴾˢro米o",
+    "psikro计ᴹo"
+  ],
+  "@radi@o@metr@o": [
+    "射ᴿo米o",
+    "射ᴿo计ᴹo"
+  ],
+  "@rapid@o@metr@o": [
+    "速o米o",
+    "速o计ᴹo"
+  ],
+  "@refrakt@o@metr@o": [
+    "折ᴿᶠo米o",
+    "折ᴿᶠo计ᴹo"
+  ],
+  "@rivolu@@metr@o": [
+    "转ᴿ米o",
+    "转ᴿ计ᴹo"
+  ],
+  "@sfer@o@metr@o": [
+    "球ˢo米o",
+    "球ˢo计ᴹo"
+  ],
+  "@son@@metr@o": [
+    "声米o",
+    "声计ᴹo"
+  ],
+  "@spektr@o@metri@o": [
+    "谱o计ᴹᵀo",
+    "谱o计ᴹᵀo"
+  ],
+  "@spektr@o@metr@o": [
+    "谱o米o",
+    "谱o计ᴹo"
+  ],
+  "@stereo@@metri@o": [
+    "立体计ᴹᵀo",
+    "立体计ᴹᵀo"
+  ],
+  "@taksi@@metr@o": [
+    "车ᵀᴷ米o",
+    "车ᵀᴷ计ᴹo"
+  ],
+  "@tele@@metr@i": [
+    "远米i",
+    "远计ᴹi"
+  ],
+  "@tele@@metri@o": [
+    "远计ᴹᵀo",
+    "远计ᴹᵀo"
+  ],
+  "@tele@@metr@o": [
+    "远米o",
+    "远计ᴹo"
+  ],
+  "@tensi@o@metr@o": [
+    "压ᵀo米o",
+    "压ᵀo计ᴹo"
+  ],
+  "@term@o@metri@o": [
+    "热ᵀo计ᴹᵀo",
+    "热ᵀo计ᴹᵀo"
+  ],
+  "@term@o@metr@o": [
+    "热ᵀo计ᴹo",
+    "热ᵀo计ᴹo"
+  ],
+  "@tip@o@metr@o": [
+    "型o米o",
+    "型o计ᴹo"
+  ],
+  "@trem@o@metr@o": [
+    "颤o米o",
+    "颤o计ᴹo"
+  ],
+  "@trigon@o@metri@o": [
+    "三角ᵀᴿo计ᴹᵀo",
+    "三角ᵀᴿo计ᴹᵀo"
+  ],
+  "@vaku@@metr@o": [
+    "空ⱽᵁ米o",
+    "空ⱽᵁ计ᴹo"
+  ],
+  "@vapor@@metr@o": [
+    "汽米o",
+    "汽计ᴹo"
+  ],
+  "@vat@@hor@o@metr@o": [
+    "棉钟o米o",
+    "瓦ⱽ钟o计ᴹo"
+  ],
+  "@vat@@metr@o": [
+    "棉米o",
+    "瓦ⱽ计ᴹo"
+  ],
+  "@vibr@o@metr@o": [
+    "振o米o",
+    "振o计ᴹo"
+  ],
+  "@viskoz@o@metr@o": [
+    "粘ⱽo米o",
+    "粘ⱽo计ᴹo"
+  ],
+  "volt@metr@o": [
+    "愿t米o",
+    "volt计ᴹo"
+  ],
+  "@volumen@o@metr@o": [
+    "积o米o",
+    "积o计ᴹo"
+  ],
+  "@acid@i@metr@o": [
+    "酸i米o",
+    "酸i计ᴹo"
+  ],
+  "@adapt@o@metri@o": [
+    "适ᴬo计ᴹᵀo",
+    "适ᴬo计ᴹᵀo"
+  ],
+  "@aer@o@metri@o": [
+    "气o计ᴹᵀo",
+    "气o计ᴹᵀo"
+  ],
+  "@aks@io@metr@o": [
+    "轴io米o",
+    "轴io计ᴹo"
+  ],
+  "@aktin@o@metr@o": [
+    "射ᴬo米o",
+    "射ᴬo计ᴹo"
+  ],
+  "@alkal@o@metri@o": [
+    "碱ᴬo计ᴹᵀo",
+    "碱ᴬo计ᴹᵀo"
+  ],
+  "@alkohol@o@metr@o": [
+    "醇o米o",
+    "醇o计ᴹo"
+  ],
+  "@alt@o@metri@o": [
+    "高o计ᴹᵀo",
+    "高o计ᴹᵀo"
+  ],
+  "@alt@i@metr@o": [
+    "高i米o",
+    "高i计ᴹo"
+  ],
+  "@anem@o@metri@o": [
+    "风ᴬo计ᴹᵀo",
+    "风ᴬo计ᴹᵀo"
+  ],
+  "@atm@o@metr@o": [
+    "我ᴬo米o",
+    "气ᴬᴹo计ᴹo"
+  ],
+  "@aŭd@o@metr@o": [
+    "听o米o",
+    "听o计ᴹo"
+  ],
+  "@bat@o@metr@o": [
+    "打o米o",
+    "深ᴮo计ᴹo"
+  ],
+  "@bat@o@metri@o": [
+    "打o计ᴹᵀo",
+    "打o计ᴹᵀo"
+  ],
+  "@benzin@o@metr@o": [
+    "汽油o米o",
+    "汽油o计ᴹo"
+  ],
+  "@bio@@metri@o": [
+    "生ᴮᴼ计ᴹᵀo",
+    "生ᴮᴼ计ᴹᵀo"
+  ],
+  "@bol@o@metr@o": [
+    "沸o米o",
+    "沸o计ᴹo"
+  ],
+  "@buter@o@metr@o": [
+    "黄油o米o",
+    "黄油o计ᴹo"
+  ],
+  "@cikl@o@metr@o": [
+    "环ᶜo米o",
+    "环ᶜo计ᴹo"
+  ],
+  "@cikl@o@metri@a": [
+    "环ᶜo计ᴹᵀa",
+    "环ᶜo计ᴹᵀa"
+  ],
+  "@dens@o@metri@o": [
+    "密o计ᴹᵀo",
+    "密o计ᴹᵀo"
+  ],
+  "@dielektrik@@metr@o": [
+    "介电ᴰ米o",
+    "介电ᴰ计ᴹo"
+  ],
+  "ekono@metr@iko": [
+    "e认o米iko",
+    "ekono计ᴹ学ᴵo"
+  ],
+  "@estez@o@metr@o": [
+    "感ᴱo米o",
+    "感ᴱo计ᴹo"
+  ],
+  "@flu@o@metr@o": [
+    "流o米o",
+    "流o计ᴹo"
+  ],
+  "@fon@o@metri@o": [
+    "底ᶠᴼo计ᴹᵀo",
+    "底ᶠᴼo计ᴹᵀo"
+  ],
+  "@fot@ogra@metri@o": [
+    "拍魔ᴼa计ᴹᵀo",
+    "拍魔ᴼa计ᴹᵀo"
+  ],
+  "@gas@@metr@o": [
+    "气ᴳ米o",
+    "气ᴳ计ᴹo"
+  ],
+  "@gir@o@metr@o": [
+    "旋o米o",
+    "旋o计ᴹo"
+  ],
+  "@goni@o@metr@o": [
+    "角ᴳo米o",
+    "角ᴳo计ᴹo"
+  ],
+  "@goni@o@metr@a": [
+    "角ᴳo米a",
+    "角ᴳo计ᴹa"
+  ],
+  "@goni@o@metr@i": [
+    "角ᴳo米i",
+    "角ᴳo计ᴹi"
+  ],
+  "@goni@o@metri@o": [
+    "角ᴳo计ᴹᵀo",
+    "角ᴳo计ᴹᵀo"
+  ],
+  "@grav@i@metri@o": [
+    "重ᴳi计ᴹᵀo",
+    "重ᴳi计ᴹᵀo"
+  ],
+  "@gravit@o@metr@o": [
+    "引ᴳo米o",
+    "引ᴳo计ᴹo"
+  ],
+  "@gravit@o@metri@o": [
+    "引ᴳo计ᴹᵀo",
+    "引ᴳo计ᴹᵀo"
+  ],
+  "@higr@o@metri@o": [
+    "湿ᴴᴳo计ᴹᵀo",
+    "湿ᴴᴳo计ᴹᵀo"
+  ],
+  "@higr@o@metri@a": [
+    "湿ᴴᴳo计ᴹᵀa",
+    "湿ᴴᴳo计ᴹᵀa"
+  ],
+  "hodo@metr@o": [
+    "hodo米o",
+    "hodo计ᴹo"
+  ],
+  "@impuls@o@metr@o": [
+    "冲o米o",
+    "冲o计ᴹo"
+  ],
+  "@interfer@o@metri@o": [
+    "涉ᴵo计ᴹᵀo",
+    "涉ᴵo计ᴹᵀo"
+  ],
+  "@izol@@metr@o": [
+    "隔米o",
+    "隔计ᴹo"
+  ],
+  "@izo@@metr@a": [
+    "等ᴵ计ᴹa",
+    "等ᴵ计ᴹa"
+  ],
+  "@izo@@metr@o": [
+    "等ᴵ计ᴹo",
+    "等ᴵ计ᴹo"
+  ],
+  "@izo@@metri@o": [
+    "等ᴵ计ᴹᵀo",
+    "等ᴵ计ᴹᵀo"
+  ],
+  "@izo@@metri@a": [
+    "等ᴵ计ᴹᵀa",
+    "等ᴵ计ᴹᵀa"
+  ],
+  "@jod@o@metri@o": [
+    "碘o计ᴹᵀo",
+    "碘o计ᴹᵀo"
+  ],
+  "@kalkul@@metr@o": [
+    "算米o",
+    "算计ᴹo"
+  ],
+  "kateto@metr@o": [
+    "猫小o米o",
+    "kateto计ᴹo"
+  ],
+  "@kolor@@metr@o": [
+    "色米o",
+    "色计ᴹo"
+  ],
+  "@kolor@@metri@o": [
+    "色计ᴹᵀo",
+    "色计ᴹᵀo"
+  ],
+  "@kolor@o@metri@o": [
+    "色o计ᴹᵀo",
+    "色o计ᴹᵀo"
+  ],
+  "@krem@o@metr@o": [
+    "酪o米o",
+    "酪o计ᴹo"
+  ],
+  "@krio@@metri@o": [
+    "冻计ᴹᵀo",
+    "冻计ᴹᵀo"
+  ],
+  "@kron@o@metri@a": [
+    "冠o计ᴹᵀa",
+    "冠o计ᴹᵀa"
+  ],
+  "@kron@o@metr@isto": [
+    "冠o米家o",
+    "时ᴷo计ᴹ家o"
+  ],
+  "kulombo@metr@o": [
+    "kulombo米o",
+    "kulombo计ᴹo"
+  ],
+  "kurvi@metr@o": [
+    "跑vi米o",
+    "kurvi计ᴹo"
+  ],
+  "@lens@o@metr@o": [
+    "镜ᴸᴺo米o",
+    "镜ᴸᴺo计ᴹo"
+  ],
+  "@makro@@metr@a": [
+    "宏ᴹ米a",
+    "宏ᴹ计ᴹa"
+  ],
+  "@megom@@metr@o": [
+    "兆ᴹ米o",
+    "兆ᴹ计ᴹo"
+  ],
+  "@nef@o@metr@o": [
+    "云ᴺᶠo米o",
+    "云ᴺᶠo计ᴹo"
+  ],
+  "@od@o@metr@o": [
+    "颂ᴼo米o",
+    "odo计ᴹo"
+  ],
+  "@oftalm@o@metr@o": [
+    "目ᴼᶠo米o",
+    "目ᴼᶠo计ᴹo"
+  ],
+  "@ole@o@metr@o": [
+    "油o米o",
+    "油o计ᴹo"
+  ],
+  "om@metr@o": [
+    "om米o",
+    "om计ᴹo"
+  ],
+  "@opt@o@metr@o": [
+    "视ᴼo米o",
+    "视ᴼo计ᴹo"
+  ],
+  "@opt@o@metri@o": [
+    "视ᴼo计ᴹᵀo",
+    "视ᴼo计ᴹᵀo"
+  ],
+  "@osmoz@@metr@o": [
+    "渗米o",
+    "渗计ᴹo"
+  ],
+  "@ozon@o@metr@o": [
+    "糖ᴼono米o",
+    "臭氧o计ᴹo"
+  ],
+  "@pelv@o@metri@o": [
+    "盆o计ᴹᵀo",
+    "盆o计ᴹᵀo"
+  ],
+  "piezo@metr@o": [
+    "piezo米o",
+    "piezo计ᴹo"
+  ],
+  "@pir@@geo@@metr@o": [
+    "梨地ᴳ米o",
+    "火ᴾ地ᴳ计ᴹo"
+  ],
+  "@pir@o@metr@o": [
+    "梨o米o",
+    "火ᴾo计ᴹo"
+  ],
+  "@plan@i@metr@o": [
+    "划i米o",
+    "平ᴾi计ᴹo"
+  ],
+  "@pluv@@metr@o": [
+    "雨米o",
+    "雨计ᴹo"
+  ],
+  "@pluv@o@metr@o": [
+    "雨o米o",
+    "雨o计ᴹo"
+  ],
+  "@ros@o@metr@o": [
+    "露o米o",
+    "露o计ᴹo"
+  ],
+  "@sakar@o@metr@o": [
+    "蔗o米o",
+    "蔗o计ᴹo"
+  ],
+  "@sakar@o@metri@o": [
+    "蔗o计ᴹᵀo",
+    "蔗o计ᴹᵀo"
+  ],
+  "@scintil@o@metr@o": [
+    "闪ˢᶜo米o",
+    "闪ˢᶜo计ᴹo"
+  ],
+  "@sens@o@metri@o": [
+    "感ˢˢo计ᴹᵀo",
+    "感ˢˢo计ᴹᵀo"
+  ],
+  "@spir@o@metr@o": [
+    "息o米o",
+    "息o计ᴹo"
+  ],
+  "@spir@o@metri@o": [
+    "息o计ᴹᵀo",
+    "息o计ᴹᵀo"
+  ],
+  "@stekio@@metri@o": [
+    "配比计ᴹᵀo",
+    "配比计ᴹᵀo"
+  ],
+  "@stekio@@metri@a": [
+    "配比计ᴹᵀa",
+    "配比计ᴹᵀa"
+  ],
+  "stiĥo@metri@o": [
+    "stiĥo计ᴹᵀo",
+    "stiĥo计ᴹᵀo"
+  ],
+  "@strab@o@metr@o": [
+    "斜ˢo米o",
+    "斜ˢo计ᴹo"
+  ],
+  "takeo@metr@o": [
+    "t树懒o米o",
+    "takeo计ᴹo"
+  ],
+  "takeo@metri@o": [
+    "t树懒o计ᴹᵀo",
+    "t树懒o计ᴹᵀo"
+  ],
+  "@taki@@metr@o": [
+    "速ᵀ米o",
+    "速ᵀ计ᴹo"
+  ],
+  "@tensi@@metr@o": [
+    "压ᵀ米o",
+    "压ᵀ计ᴹo"
+  ],
+  "@tensi@@metri@o": [
+    "压ᵀ计ᴹᵀo",
+    "压ᵀ计ᴹᵀo"
+  ],
+  "@tord@o@metr@o": [
+    "拧o米o",
+    "拧o计ᴹo"
+  ],
+  "tribo@metri@o": [
+    "族ᵀo计ᴹᵀo",
+    "族ᵀo计ᴹᵀo"
+  ],
+  "@trigon@o@metri@a": [
+    "三角ᵀᴿo计ᴹᵀa",
+    "三角ᵀᴿo计ᴹᵀa"
+  ],
+  "@urin@o@metr@o": [
+    "尿o米o",
+    "尿o计ᴹo"
+  ],
+  "@vari@o@metr@o": [
+    "变ⱽo米o",
+    "变ⱽo计ᴹo"
+  ],
+  "volta@metr@o": [
+    "volta米o",
+    "volta计ᴹo"
+  ],
+  "@lakt@o@dens@o@metr@o": [
+    "乳o密o米o",
+    "乳o密o计ᴹo"
+  ],
+  "@flagr@o@fot@o@metr@o": [
+    "闪ᶠᴳo拍o米o",
+    "闪ᶠᴳo光ᶠo计ᴹo"
+  ],
+  "@radi@o@goni@o@metr@o": [
+    "射ᴿo角ᴳo米o",
+    "射ᴿo角ᴳo计ᴹo"
+  ],
+  "@sfigm@o@man@o@metr@o": [
+    "脉ˢo手o米o",
+    "脉ˢo手o计ᴹo"
+  ],
+  "@kilo@@metr@ilo": [
+    "千ᴷᴵ米具o",
+    "千ᴷᴵ计ᴹ具o"
+  ],
+  "@du@@on@@ombr@o@polar@i@metr@o": [
+    "二分影o极ᴾᴿi米o",
+    "二分影o极ᴾᴿi计ᴹo"
+  ],
+  "@el@@radi@o@metr@o": [
+    "出射ᴿo米o",
+    "出射ᴿo计ᴹo"
+  ]
+}
