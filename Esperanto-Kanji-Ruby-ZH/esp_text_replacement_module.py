@@ -589,6 +589,8 @@ def _reviewed_corpus_renderings(payloads, local_rules, global_rules, enabled=Fal
 _EXPLICIT_CANONICAL_ROOTS = frozenset({
     'aerosol', 'anas', 'antheli', 'centiar', 'geo', 'glosofaring', 'imperialism', 'imperialist',
     'litograf', 'piroz', 'riboz',
+    # The final i is part of the explicitly requested root.
+    'endoskopi', 'mikroskopi', 'telefoni', 'fotografi',
 })
 
 
