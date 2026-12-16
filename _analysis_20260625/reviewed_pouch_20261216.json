@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "version": "pouch-20261216",
+  "assignments": {
+    "marsupial": {
+      "before": "兽ᴹˢ",
+      "after": "袋ᴹᴸ"
+    },
+    "koal": {
+      "before": "兽ᴷᴸ",
+      "after": "袋ᴷᴸ"
+    },
+    "falanger": {
+      "before": "兽ᶠᴸ",
+      "after": "袋ᶠ"
+    },
+    "kironekt": {
+      "before": "兽ᴷᵀ",
+      "after": "袋ᴷ"
+    },
+    "ĥironekt": {
+      "before": "兽ᴴ̂",
+      "after": "袋ᴴ̂"
+    },
+    "kaŭpoks": {
+      "before": "痘ᴷ",
+      "after": "牛痘"
+    },
+    "paleozoik": {
+      "before": "古生",
+      "after": "古ᴾ生"
+    }
+  },
+  "retained": {
+    "sak": "袋",
+    "poŝ": "袋ᴾ",
+    "vombat": "袋ⱽ",
+    "marsupi": "袋ᴹ",
+    "didelf": "鼠ᴰ",
+    "oposum": "鼠ᴼᴾ",
+    "marmoz": "兽ᴹᴿ",
+    "monodelf": "兽ᴹᴺ",
+    "makrop": "袋鼠",
+    "kanguru": "袋鼠ᴷ",
+    "valabi": "袋鼠ⱽ",
+    "alp": "峰",
+    "dromedar": "单峰驼",
+    "baktri": "双驼",
+    "koalici": "盟ᴷᴸ",
+    "paleo": "古ᴾ",
+    "antheli": "反ᴬ日ᴴᴱ",
+    "antistrof": "反ᴬ节ˢᵀ"
+  },
+  "rationale": {
+    "marsupial": "有袋類の目印に、育児嚢を表す marsupi＝袋ᴹ の「袋」を使う。まとまりである有袋類と器官の育児嚢を区別するため、語末の l を加えて袋ᴹᴸとする。",
+    "koal": "コアラは有袋類。育児嚢を連想できる「袋」を使い、旧表記の識別子ᴷᴸを引き継ぐ。連立を表す koalici＝盟ᴷᴸ は別の語根。",
+    "falanger": "クスクスの仲間を含む Phalanger 属は有袋類。樹上で暮らす習性よりも育児嚢を共通の目印とし、袋の仲間で重ならない頭文字ᶠを使う。",
+    "kironekt": "ミズオポッサム属 Chironectes は有袋類。育児嚢を示す「袋」を共用する。別綴りの ĥironekt に対して、こちらは頭文字 k で読む。",
+    "ĥironekt": "PIV が kironekto を参照先とする別綴り。同じ有袋類なので「袋」を共用し、ĥ の山形符を上付きにも残して kironekt と区別する。",
+    "kaŭpoks": "牛痘を表す語。英語 cowpox と PIV の bova pokso に対応し、「牛」で種類を、「痘」で病名の共通部分を示す。「牛痘」全体で読みが決まる。",
+    "paleozoik": "古生代と古生界を表す。古いものを指す paleo の古ᴾに、生命を表す「生」を合わせる。地質時代と地層の両方に使える二字を保ち、語根は分けない。"
+  },
+  "retained_decision": {
+    "didelf": "フクロネズミの和名と中国語の「负鼠」に共通する「鼠」を保つ。科名 didelfedoj も鼠ᴰ科ᴱojと読める。",
+    "oposum": "動物の意味に加えてオポッサムの毛皮も指す。didelf と同じ「鼠」を使い、語義の違いは注釈に残す。",
+    "marmoz": "有袋類でも、PIV は Marmosa 属に本来の育児嚢がないと記す。袋から外見を誤って覚えないよう「兽」を保つ。",
+    "monodelf": "PIV は Monodelphis 属にも本来の育児嚢がないと記す。marmoz と同じ基準で「兽」を保つ。",
+    "makrop": "カンガルー属。二字の「袋鼠」でカンガルーの仲間を表し、無印の読みを保つ。",
+    "kanguru": "カンガルー一般を表す。属名 makrop との区別にᴷを残す。",
+    "valabi": "小型のカンガルー類であるワラビー。11月29日に決めた「袋鼠」の共用を引き継ぐ。",
+    "alp": "山の峰を表す「峰」をそのまま使う。",
+    "dromedar": "「单」は一つ、「峰」はこぶ、「驼」はラクダを示す。こぶの数が分かる三字を保つ。"
+  },
+  "history": [
+    "有袋類と育児嚢を「袋」で結ぶ。無印の袋は sak、袋ᴹは marsupi、袋ⱽは vombat が引き続き使う。カンガルーの仲間は袋鼠の二字によるまとまりを維持する。",
+    "独立語根には表全体で読み取れる識別子を付ける。古ᴾ生のᴾは paleo との関係を示す印で、語根全体には印を加えない。",
+    "baktri の表記は検討中。今回の変更に含めない。"
+  ],
+  "references": {
+    "PIV2020": [
+      "marmoz/o (73935)",
+      "monodelf/o (78167)",
+      "falanger/o",
+      "ĥironekt/o",
+      "kironekt/o",
+      "kaŭpoks/o"
+    ],
+    "kaŭpoks": "https://www.eventoj.hu/steb/vortaroj/medicina-vortaro-de-hradil.pdf#page=87",
+    "paleozoik": "https://www.etymonline.com/word/Paleozoic",
+    "koal": "https://australian.museum/learn/animals/mammals/koala/",
+    "falanger": "https://animaldiversity.org/accounts/Phalanger_gymnotis/",
+    "kironekt": "https://animaldiversity.org/accounts/Chironectes_minimus/",
+    "didelf": "https://animaldiversity.org/accounts/Didelphidae/"
+  }
+}

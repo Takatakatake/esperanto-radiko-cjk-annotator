@@ -5,6 +5,7 @@ historical generation snapshots. Existing alternate senses are explicit.
 """
 import argparse,csv,hashlib,json,re,subprocess,sys
 from pathlib import Path
+from reviewed_pouch_20261216 import VALUES as POUCH_REVIEW
 from reviewed_anti_20261216 import VALUES as ANTI_REVIEW
 from reviewed_ephedra_20261216 import VALUES as EPHEDRA_REVIEW
 from reviewed_meter_20261216 import VALUES as METER_REVIEW
@@ -44,6 +45,7 @@ PRESERVED={(normalize_root(row['root']),row['display']) for row in SCOPE.get('pr
 
 # Later approvals of whole roots that were already covered by the October mirror.
 LATER_WHOLE_ROOT_DISPLAYS = {
+    **{key: value["after"] for key, value in POUCH_REVIEW.items()},
     **{key: value["after"] for key, value in ANTI_REVIEW.items()},
     **{key: value["after"] for key, value in EPHEDRA_REVIEW.items()},
     **{key: value["after"] for key, value in METER_REVIEW.items()},

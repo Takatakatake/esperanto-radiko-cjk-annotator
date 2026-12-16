@@ -52,6 +52,13 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'marsupial': ('兽ᴹˢ', '袋ᴹᴸ'),
+    'koal': ('兽ᴷᴸ', '袋ᴷᴸ'),
+    'falanger': ('兽ᶠᴸ', '袋ᶠ'),
+    'kironekt': ('兽ᴷᵀ', '袋ᴷ'),
+    'ĥironekt': ('兽ᴴ̂', '袋ᴴ̂'),
+    'kaŭpoks': ('痘ᴷ', '牛痘'),
+    'paleozoik': ('古生', '古ᴾ生'),
     'antistrof': ('抗ᴬ节ˢᵀ', '反ᴬ节ˢᵀ'),
     'ikon': ('圣像', '像ᴵ'),
     'grapfrukt': ('果ᴳᴿ', '柑ᴳ'),
