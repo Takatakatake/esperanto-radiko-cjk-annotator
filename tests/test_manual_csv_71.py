@@ -48,6 +48,19 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'ikon': ('圣像', '像ᴵ'),
+    'grapfrukt': ('果ᴳᴿ', '柑ᴳ'),
+    'pampelmus': ('果ᴾ', '柑ᴾ'),
+    'komedi': ('剧ᴷ', '喜剧'),
+    'tragedi': ('悲ᵀ', '悲剧'),
+    'ikonografi': ('圣像志ᴳ', '像ᴵ志ᴳ'),
+    'ikonoklast': ('圣像屑', '像ᴵ屑'),
+    'ikonologi': ('圣像学ᴸᴳ', '像ᴵ学ᴸᴳ'),
+    'ikonoskop': ('圣像镜ˢᴷ', '像ᴵ镜ˢᴷ'),
+    'ikonostaz': ('圣像滞ˢᶻ', '像ᴵ滞ˢᶻ'),
+    'efedr': ('木ᴱᶠ', '麻黄'),
+    'pteraspid': ('翼甲', '翅甲'),
+    'pteraspidmorf': ('翼甲形ᴹ', '翅甲形ᴹ'),
     'geometr': ('地ᴳ测ᴹᴱ', '地ᴳ计ᴹ'),
     'perimetr': ('围ᴾ测ᴹᴱ', '围ᴾ计ᴹ'),
     'diametr': ('通ᴰ测ᴹᴱ', '通ᴰ计ᴹ'),
