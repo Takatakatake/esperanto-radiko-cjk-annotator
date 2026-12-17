@@ -10,7 +10,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
 CURRENT = {
-    "bonazi": "野鸡", "tetra": "野鸡ᵀ", "poliplektr": "野鸡ᴾ", "tetraon": "鸟ᵀᵀ",
+    "bonazi": "野鸡", "tetra": "野鸡ᵀ", "poliplektr": "野鸡ᴾ", "tetraon": "松鸡",
     "fortunel": "柑ᶠ", "manihot": "薯ᴹᴴ", "petrol": "岩ᴾ油",
     "trigonometri": "三角ᵀᴿ计ᴹᵀ", "ideologi": "意学ᴸᴳ", "trigon": "三角ᵀᴿ",
     "paleolitik": "古ᴾ石ᴸᵀ纪", "epipaleolitik": "后ᴱ古ᴾ石ᴸᵀ纪",
@@ -60,7 +60,7 @@ class GrouseTests(unittest.TestCase):
                         for stem in ("bonazi", "tetra", "tetraon", "poliplektr"):
                             self.assertEqual(convert(stem + suffix), CURRENT[stem] + suffix, stem)
                     self.assertEqual(convert("@tetra@ @tetraon@ @tetrao@ @tetraoj@"),
-                                     "四ᵀᴬ 鸟ᵀᵀ 野鸡ᵀo 野鸡ᵀoj")
+                                     "四ᵀᴬ 松鸡 野鸡ᵀo 野鸡ᵀoj")
                     self.assertEqual(convert("tetra tetragramo tetramero"),
                                      "四ᵀᴬ 四ᵀᴬ字ᴳᴹo 四ᵀᴬ链节o")
                     self.assertEqual(convert("mezolitika @mezolitik@a"), "中o石ᴸᵀ纪a 中石ᴸᵀ纪a")

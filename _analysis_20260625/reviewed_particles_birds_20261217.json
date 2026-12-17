@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "version": "particles-birds-20261217",
+  "assignments": {
+    "lolig": {
+      "before": "贝ᴸᴸ",
+      "after": "鱼ᴸᴸ"
+    },
+    "telekopi": {
+      "before": "远复",
+      "after": "远复ᴷ"
+    },
+    "ip": {
+      "before": "虫ᴵᴾ",
+      "after": "甲ᴵ"
+    },
+    "kantarid": {
+      "before": "虫ᴷᴺ",
+      "after": "甲ᴷᴺ"
+    },
+    "proton": {
+      "before": "质子子",
+      "after": "质子子ᴼ"
+    },
+    "elektron": {
+      "before": "电子",
+      "after": "电子ᴼ"
+    },
+    "foton": {
+      "before": "光子",
+      "after": "光ᶠ子ᴼ"
+    },
+    "taban": {
+      "before": "虫ᵀᴮ",
+      "after": "蝇ᵀ"
+    },
+    "perdrik": {
+      "before": "鸟ᴾᴰ",
+      "after": "野鸡ᴾᴿ"
+    },
+    "frankolin": {
+      "before": "鸟ᶠᴷ",
+      "after": "野鸡ᶠᴿ"
+    },
+    "tetraon": {
+      "before": "鸟ᵀᵀ",
+      "after": "松鸡"
+    }
+  },
+  "retained": {
+    "tetra": "野鸡ᵀ",
+    "poliplektr": "野鸡ᴾ",
+    "kalmar": "鱼ᴷᴹ",
+    "fot": "拍",
+    "on": "分",
+    "ripet": "复",
+    "kopi": "复ᴷ",
+    "labr": "鱼ᴸ",
+    "prot": "质子",
+    "antiproton": "反ᴬ质子子ᴼ",
+    "termoelektron": "热ᵀ电子ᴼ",
+    "kiras": "甲",
+    "bonazi": "野鸡",
+    "kok": "鸡",
+    "urogal": "野鸡ᵁ",
+    "tele": "远",
+    "fazan": "野鸡ᶠ",
+    "pin": "松",
+    "muŝ": "蝇"
+  },
+  "rationale": {
+    "lolig": "ヤリイカの仲間。軟体動物だが、魚の字を使う「墨魚」のように姿や呼び名から覚えられる。既存の kalmar と魚の字を共用し、labr の 鱼ᴸ を保つ。",
+    "telekopi": "遠くに写しを送るファクシミリ。tele の 远 と kopi の 复ᴷ を通常の語根分解と同じ形で使う。",
+    "ip": "キクイムシの Ips 属。甲虫であることを甲で示し、虫の群で必要だった二文字の識別子も一文字にできる。",
+    "kantarid": "ミドリゲンセイはツチハンミョウ科の甲虫。ᴷᴺ を残して甲虫の仲間を示す。",
+    "proton": "陽子。prot の 质子 と、粒子名の -on に対応する 子ᴼ を重ねる。二つの子には別々の役割があり、antiproton ともそろう。",
+    "elektron": "電子。電気を示す 电 と、粒子名の -on を示す 子ᴼ を結ぶ。termoelektron の後半ともそろう。",
+    "foton": "光子。光を表す fot の 光ᶠ と、粒子名の -on の 子ᴼ をともに使う。写真を撮る fot と分数の on の表記は保つ。",
+    "taban": "アブ属 Tabanus はハエ目アブ科。ハナアブ科の sirfed などと同様に、ハエの仲間を 蝇 で示す。",
+    "perdrik": "ヤマウズラ属。より広くイワシャコ属なども指すため、キジ科の野鳥を示す 野鸡 を共用し、先にある 野鸡ᴾ と区別する。",
+    "frankolin": "シャコ属。キジ科の野鳥を 野鸡 で示し、fazan の 野鸡ᶠ と読み分ける。",
+    "tetraon": "ライチョウ類の Tetrao 属。松林の連想と「西方松鸡」「黑嘴松鸡」の呼び名を生かし、よく似た綴りの tetra と区別する。",
+    "poliplektr": "キジ科の既存の識別子 ᴾ を perdrik に渡さない。",
+    "tetra": "エゾライチョウの別名。bonazi の無印と数詞接頭辞の 四ᵀᴬ も保つ。",
+    "urogal": "既存の種の読みを保ち、属を表す tetraon と区別する。"
+  }
+}
