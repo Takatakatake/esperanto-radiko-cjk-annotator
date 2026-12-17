@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "version": "anti-bio-20261217",
+  "assignments": {
+    "anticiklon": {
+      "before": "抗ᴬ气旋",
+      "after": "反ᴬ气旋"
+    },
+    "antipati": {
+      "before": "抗ᴬ情",
+      "after": "反ᴬ情"
+    },
+    "cefalaspid": {
+      "before": "头甲",
+      "after": "头ᶜ甲"
+    },
+    "cefalaspidomorf": {
+      "before": "头甲形ᴹ",
+      "after": "头ᶜ甲形ᴹ"
+    },
+    "piral": {
+      "before": "虫ᴾᴿ",
+      "after": "蛾ᴾ"
+    },
+    "rafi": {
+      "before": "木ᴿᶠ",
+      "after": "棕ᴿᶠ"
+    },
+    "topinambur": {
+      "before": "菊ᵀᴺ",
+      "after": "菊芋"
+    }
+  },
+  "retained": {
+    "azuki": "豆ᴬᶻ",
+    "soj": "大豆",
+    "anti": "抗ᴬ",
+    "antikorp": "抗ᴬ体",
+    "antipod": "反ᴬ足ᴾᴼ",
+    "antistrof": "反ᴬ节ˢᵀ",
+    "antheli": "反ᴬ日ᴴᴱ",
+    "ciklon": "气旋",
+    "pati": "情",
+    "apati": "无ᴬ情",
+    "telepati": "远情",
+    "cefal": "头ᶜ",
+    "aspid": "眼镜蛇ᴬ",
+    "pteraspid": "翅甲",
+    "pteraspidmorf": "翅甲形ᴹ",
+    "kap": "头",
+    "kiras": "甲",
+    "morf": "形ᴹ",
+    "form": "形",
+    "mote": "蛾",
+    "palm": "棕",
+    "rotang": "棕ᴿ",
+    "tragopogon": "菊ᵀᴬ",
+    "kolokazi": "芋",
+    "krizantem": "菊"
+  },
+  "rationale": {
+    "anticiklon": "気旋に対する反対の現象。anti の対立義を反ᴬで示す。",
+    "antipati": "反感を反ᴬと情で表し、他の対立義とそろえる。",
+    "cefalaspid": "頭を表す頭部要素の头ᶜと盾を表す甲。",
+    "cefalaspidomorf": "头ᶜ甲を共有し、形ᴹを引き継ぐ。",
+    "piral": "メイガの仲間を蛾で示す。",
+    "rafi": "ヤシの仲間。rotang＝棕ᴿと区別する。",
+    "topinambur": "キク科で食用の塊茎を持つキクイモの既成名。"
+  },
+  "word_overrides": {
+    "anti/ciklon": {
+      "before": [
+        [
+          "anti",
+          "抗ᴬ"
+        ],
+        [
+          "ciklon",
+          "气旋"
+        ]
+      ],
+      "after": [
+        [
+          "anti",
+          "反ᴬ"
+        ],
+        [
+          "ciklon",
+          "气旋"
+        ]
+      ]
+    },
+    "anti/pati": {
+      "before": [
+        [
+          "anti",
+          "抗ᴬ"
+        ],
+        [
+          "pati",
+          "情"
+        ]
+      ],
+      "after": [
+        [
+          "anti",
+          "反ᴬ"
+        ],
+        [
+          "pati",
+          "情"
+        ]
+      ]
+    },
+    "migr/a anti/ciklon": {
+      "before": [
+        [
+          "migr",
+          "迁"
+        ],
+        [
+          "a anti",
+          "a 抗ᴬ"
+        ],
+        [
+          "ciklon",
+          "气旋"
+        ]
+      ],
+      "after": [
+        [
+          "migr",
+          "迁"
+        ],
+        [
+          "a anti",
+          "a 反ᴬ"
+        ],
+        [
+          "ciklon",
+          "气旋"
+        ]
+      ]
+    }
+  }
+}
