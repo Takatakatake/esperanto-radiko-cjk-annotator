@@ -52,6 +52,14 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'antifon': ('抗ᴬ声ᶠᴼ', '反ᴬ声ᶠᴼ'),
+    'leptinotars': ('虫ᴸᴺ', '甲ᴸᴾ'),
+    'dendrolag': ('兽ᴰᴰ', '袋鼠ᴰ'),
+    'biologi': ('生ᴮ', '生ᴮᴼ学ᴸᴳ'),
+    'geografi': ('地ᴳᴳ', '地ᴳ志ᴳ'),
+    'psikologi': ('心ᴾ', '心ᴾˢ学ᴸᴳ'),
+    'zoologi': ('兽ᶻᴸ', '兽ᶻ学ᴸᴳ'),
+    'ekologi': ('态ᴱ', '境ᴱ学ᴸᴳ'),
     'antipati': ('抗ᴬ情', '反ᴬ情'),
     'cefalaspid': ('头甲', '头ᶜ甲'),
     'cefalaspidomorf': ('头甲形ᴹ', '头ᶜ甲形ᴹ'),
