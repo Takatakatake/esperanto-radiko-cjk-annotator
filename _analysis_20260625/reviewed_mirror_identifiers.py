@@ -5,6 +5,7 @@ historical generation snapshots. Existing alternate senses are explicit.
 """
 import argparse,csv,hashlib,json,re,subprocess,sys
 from pathlib import Path
+from reviewed_anti_bio_20261217 import VALUES as ANTI_BIO_REVIEW
 from reviewed_pouch_20261216 import VALUES as POUCH_REVIEW
 from reviewed_anti_20261216 import VALUES as ANTI_REVIEW
 from reviewed_ephedra_20261216 import VALUES as EPHEDRA_REVIEW
@@ -68,7 +69,8 @@ LATER_WHOLE_ROOT_DISPLAYS = {
 def is_current_reviewed_value(root,value):
     """Older review stages must accept, and never roll back, this exact new value."""
     key=normalize_root(root)
-    if key in LATER_WHOLE_ROOT_DISPLAYS and value == LATER_WHOLE_ROOT_DISPLAYS[key]:
+    if ((key in LATER_WHOLE_ROOT_DISPLAYS and value == LATER_WHOLE_ROOT_DISPLAYS[key])
+            or (key in ANTI_BIO_REVIEW and value == ANTI_BIO_REVIEW[key]["after"])):
         return True
     from reviewed_nostalgi_onk_fortres_assignments import is_current_reviewed_value as is_nof_value
     from reviewed_sperm_distinction import is_current_reviewed_value as is_sperm_value
@@ -81,7 +83,8 @@ def is_current_reviewed_value(root,value):
 
 def approved_value(root,value,context=None,primary=False):
     key=normalize_root(root)
-    if key in LATER_WHOLE_ROOT_DISPLAYS and value == LATER_WHOLE_ROOT_DISPLAYS[key]:
+    if ((key in LATER_WHOLE_ROOT_DISPLAYS and value == LATER_WHOLE_ROOT_DISPLAYS[key])
+            or (key in ANTI_BIO_REVIEW and value == ANTI_BIO_REVIEW[key]["after"])):
         return value
     if key not in VALUES:return value
     if key in ROOT_ONLY_DISPLAYS and ROOT_ONLY_DISPLAYS[key] == value:

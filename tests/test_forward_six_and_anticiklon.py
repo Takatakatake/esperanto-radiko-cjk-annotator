@@ -18,7 +18,7 @@ DISPLAYS = {
     'ciklon': ('旋ᶜ', '气旋'),
     'kairin': ('鸟ᴷᴺ', '鸭ᴷᴬ'),
     'haliaet': ('鸟ᴴᴸ', '海雕'),
-    'anticiklon': ('抗旋', '抗ᴬ气旋'),
+    'anticiklon': ('抗旋', '反ᴬ气旋'),
 }
 
 
@@ -43,7 +43,7 @@ class SixAndAnticiklonTests(unittest.TestCase):
                             # The plain accusative of ciklo and the established
                             # anti/ciklon decomposition keep their priority.
                             expected["ciklon"] = [("环ᶜ", "cikl")]
-                            expected["anticiklon"] = [("抗ᴬ", "anti"), (DISPLAYS["ciklon"][index], "ciklon")]
+                            expected["anticiklon"] = [("抗ᴬ" if edition == "legacy" else "反ᴬ", "anti"), (DISPLAYS["ciklon"][index], "ciklon")]
                         readings = {}
                         for key, output, _ in data[group]:
                             if key in expected:
