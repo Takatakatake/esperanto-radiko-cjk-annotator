@@ -52,6 +52,13 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'alcelaf': ('兽ᴬᴸ', '羚ᴬᴸ'),
+    'boselaf': ('兽ᴮᴸ', '羚ᴮ'),
+    'tragelaf': ('兽ᵀᴳ', '羚ᵀ'),
+    'brakin': ('虫ᴮᴿ', '甲ᴮᴷ'),
+    'braĥin': ('虫ᴮᴴ̂', '甲ᴮᴴ̂'),
+    'melo': ('虫ᴹ', '甲ᴹᴼ'),
+    'dietik': ('节ᴰᴷ', '节学ᴵ'),
     'antifon': ('抗ᴬ声ᶠᴼ', '反ᴬ声ᶠᴼ'),
     'leptinotars': ('虫ᴸᴺ', '甲ᴸᴾ'),
     'dendrolag': ('兽ᴰᴰ', '袋鼠ᴰ'),

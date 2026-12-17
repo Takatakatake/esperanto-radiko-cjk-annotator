@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "version": "gazelle-seven-20261217",
+  "assignments": {
+    "alcelaf": {
+      "before": "兽ᴬᴸ",
+      "after": "羚ᴬᴸ"
+    },
+    "boselaf": {
+      "before": "兽ᴮᴸ",
+      "after": "羚ᴮ"
+    },
+    "tragelaf": {
+      "before": "兽ᵀᴳ",
+      "after": "羚ᵀ"
+    },
+    "brakin": {
+      "before": "虫ᴮᴿ",
+      "after": "甲ᴮᴷ"
+    },
+    "braĥin": {
+      "before": "虫ᴮᴴ̂",
+      "after": "甲ᴮᴴ̂"
+    },
+    "melo": {
+      "before": "虫ᴹ",
+      "after": "甲ᴹᴼ"
+    },
+    "dietik": {
+      "before": "节ᴰᴷ",
+      "after": "节学ᴵ"
+    }
+  },
+  "retained": {
+    "ĉam": "羚",
+    "antilop": "羚ᴬ",
+    "gazel": "羚ᴳ",
+    "gnu": "羚ᴳᴺ",
+    "kiras": "甲",
+    "buprest": "甲ᴮᴿ",
+    "lagri": "甲ᴸ",
+    "leptinotars": "甲ᴸᴾ",
+    "melolont": "甲ᴹᴸ",
+    "metil": "甲ᴹ",
+    "mel": "鼠ᴹᴸ",
+    "met": "置",
+    "diet": "节",
+    "ik": "学ᴵ",
+    "indikator": "指ᴵᵀ",
+    "naŭtik": "航ᴺᵁ̆",
+    "hipokastan": "木ᴴˢ",
+    "hipokaŝtan": "马栗"
+  },
+  "rationale": {
+    "alcelaf": "ハーテビースト属。PIV でアンテロープの仲間とされる。羚は antilop などと共用でき、画数も上付きも変わらない。",
+    "boselaf": "ニルガイ。中国語名「大蓝羚」の羚で、ウシ科のアンテロープの一種と分かる。上付きは頭文字の ᴮ に短縮した。",
+    "tragelaf": "ブッシュバックなどを含む林羚属。ほかのアンテロープ類と同じ羚を使い、頭文字の ᵀ だけで区別する。",
+    "brakin": "ホソクビゴミムシ属。PIV の学名表記 Brachynus は Brachinus を指す。硬い前ばねを思い起こせる甲で一画減る。甲ᴮᴿ は buprest に残し、ᴮᴷ とする。",
+    "braĥin": "PIV では brakin の異綴り。同じ甲虫なので甲でそろえ、ĥ の字上符を残して甲ᴮᴴ̂ と書く。",
+    "melo": "ツチハンミョウ属 Meloe。甲虫の甲と、語根の頭と末尾の ᴹᴼ を使う。甲ᴹ は metil、甲ᴹᴸ は melolont、旧表記 甲ᴹᴱ は met のために残す。昆虫の meloo とアナグマの melo を区別する。",
+    "dietik": "食事法とその治療効果を研究する学問。食事を節する diet の「节」と、学問を示す ik の「学ᴵ」を合わせ、独立指定でも dietiko と同じ構成が分かる。"
+  }
+}

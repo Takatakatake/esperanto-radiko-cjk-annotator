@@ -531,6 +531,7 @@ from reviewed_anti_20261216 import migrate_root_map as migrate_anti_20261216_roo
 from reviewed_pouch_20261216 import migrate_root_map as migrate_pouch_20261216_roots, migrate_word_pairs as migrate_pouch_20261216_words
 from reviewed_anti_bio_20261217 import migrate_root_map as migrate_anti_bio_20261217_roots, migrate_word_pairs as migrate_anti_bio_20261217_words
 from reviewed_logi_eight_20261217 import migrate_root_map as migrate_logi_eight_20261217_roots, migrate_word_pairs as migrate_logi_eight_20261217_words
+from reviewed_gazelle_seven_20261217 import migrate_root_map as migrate_gazelle_seven_20261217_roots, migrate_word_pairs as migrate_gazelle_seven_20261217_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -579,6 +580,7 @@ authority = migrate_anti_20261216_roots(authority)
 authority = migrate_pouch_20261216_roots(authority)
 authority = migrate_anti_bio_20261217_roots(authority)
 authority = migrate_logi_eight_20261217_roots(authority)
+authority = migrate_gazelle_seven_20261217_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -627,6 +629,7 @@ wk_new = migrate_anti_20261216_words(wk_new)
 wk_new = migrate_pouch_20261216_words(wk_new)
 wk_new = migrate_anti_bio_20261217_words(wk_new)
 wk_new = migrate_logi_eight_20261217_words(wk_new)
+wk_new = migrate_gazelle_seven_20261217_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv
