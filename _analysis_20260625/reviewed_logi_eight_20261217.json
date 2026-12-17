@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "version": "logi-eight-20261217",
+  "assignments": {
+    "antifon": {
+      "before": "抗ᴬ声ᶠᴼ",
+      "after": "反ᴬ声ᶠᴼ"
+    },
+    "leptinotars": {
+      "before": "虫ᴸᴺ",
+      "after": "甲ᴸᴾ"
+    },
+    "dendrolag": {
+      "before": "兽ᴰᴰ",
+      "after": "袋鼠ᴰ"
+    },
+    "biologi": {
+      "before": "生ᴮ",
+      "after": "生ᴮᴼ学ᴸᴳ"
+    },
+    "geografi": {
+      "before": "地ᴳᴳ",
+      "after": "地ᴳ志ᴳ"
+    },
+    "psikologi": {
+      "before": "心ᴾ",
+      "after": "心ᴾˢ学ᴸᴳ"
+    },
+    "zoologi": {
+      "before": "兽ᶻᴸ",
+      "after": "兽ᶻ学ᴸᴳ"
+    },
+    "ekologi": {
+      "before": "态ᴱ",
+      "after": "境ᴱ学ᴸᴳ"
+    }
+  },
+  "retained": {
+    "psik": "心ᴾˢ",
+    "logi": "学ᴸᴳ",
+    "bi": "生ᴮᴵ",
+    "bio": "生ᴮᴼ",
+    "dialog": "话ᴰ",
+    "geo": "地ᴳ",
+    "zo": "兽ᶻ",
+    "valabi": "袋鼠ⱽ",
+    "fon": "底ᶠᴼ",
+    "anti": "抗ᴬ",
+    "grafi": "志ᴳ",
+    "eko": "境ᴱ",
+    "leandr": "虾ᴸᴺ",
+    "Leandr": "虾ᴸᴱ",
+    "kiras": "甲",
+    "lagri": "甲ᴸ",
+    "makrop": "袋鼠",
+    "kanguru": "袋鼠ᴷ",
+    "antifraz": "反ᴬ句",
+    "antikorp": "抗ᴬ体",
+    "antinomi": "反ᴬ律ᴺ",
+    "antistrof": "反ᴬ节ˢᵀ"
+  },
+  "rationale": {
+    "antifon": "交唱。応じ合う声を反ᴬと声ᶠᴼで表す。",
+    "leptinotars": "甲虫。甲ᴸはlagriに残す。",
+    "dendrolag": "キノボリカンガルー属。カンガルー類の袋鼠を共有。",
+    "biologi": "生物学。bio＝生ᴮᴼでbi＝生ᴮᴵと区別する。",
+    "geografi": "地理学。geo＝地ᴳとgrafi＝志ᴳを明示。",
+    "psikologi": "心理学。psik＝心ᴾˢとlogi＝学ᴸᴳ。通常変換では接続のoを残す。",
+    "zoologi": "動物学。zo＝兽ᶻとlogi＝学ᴸᴳ。通常変換では接続のoを残す。",
+    "ekologi": "生態学。eko＝境ᴱとlogi＝学ᴸᴳ。"
+  },
+  "word_overrides": {
+    "anti/fon": {
+      "before": [
+        [
+          "anti",
+          "抗ᴬ"
+        ],
+        [
+          "fon",
+          "声ᶠᴼ"
+        ]
+      ],
+      "after": [
+        [
+          "anti",
+          "反ᴬ"
+        ],
+        [
+          "fon",
+          "声ᶠᴼ"
+        ]
+      ]
+    }
+  }
+}
