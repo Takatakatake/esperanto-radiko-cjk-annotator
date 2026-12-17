@@ -52,6 +52,17 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'lolig': ('贝ᴸᴸ', '鱼ᴸᴸ'),
+    'telekopi': ('远复', '远复ᴷ'),
+    'ip': ('虫ᴵᴾ', '甲ᴵ'),
+    'kantarid': ('虫ᴷᴺ', '甲ᴷᴺ'),
+    'proton': ('质子子', '质子子ᴼ'),
+    'elektron': ('电子', '电子ᴼ'),
+    'foton': ('光子', '光ᶠ子ᴼ'),
+    'taban': ('虫ᵀᴮ', '蝇ᵀ'),
+    'perdrik': ('鸟ᴾᴰ', '野鸡ᴾᴿ'),
+    'frankolin': ('鸟ᶠᴷ', '野鸡ᶠᴿ'),
+    'tetraon': ('鸟ᵀᵀ', '松鸡'),
     'indikator': ('指ᴵᵀ', '指ᴵ具ᴬ'),
     'naŭtik': ('航ᴺᵁ̆', '航ᴺᴬ学ᴵ'),
     'alcelaf': ('兽ᴬᴸ', '羚ᴬᴸ'),
