@@ -47,11 +47,17 @@ class ReviewedReadings(unittest.TestCase):
             "melolonto": "甲ᴹᴸo", "bupresto": "甲ᴮᴿo", "antilopo": "羚ᴬo",
             "lagrio": "甲ᴸo", "leptinotarso": "甲ᴸᴾo",
             "dietikisto": "节学ᴵ家o", "@diet@@ik@o": "节学ᴵo",
-            "@indikator@o": "指ᴵᵀo", "@naŭtik@o": "航ᴺᵁ̆o",
+            "@indikator@o": "指ᴵ具ᴬo", "@naŭtik@o": "航ᴺᴬ学ᴵo",
+            "indikilo": "指ᴵ具o", "@indik@@ator@o": "指ᴵ具ᴬo",
+            "@naŭt@o": "航ᴺᴬo", "@naŭt@@ik@o": "航ᴺᴬ学ᴵo",
+            "@NAUXTIK@O": "航ᴺᴬ学ᴵO", "@NAUXTIKON@": "航ᴺᴬ学ᴵON",
+            "nauxtiko": "航ᴺᴬ学ᴵo", "@nau^tik@o": "航ᴺᴬ学ᴵo",
             "hipokaŝtano": "马栗o", "metilo, hipokastano.": "甲ᴹo, 木ᴴˢo.",
             "%metilo%": "metilo", "%hipokastano%": "hipokastano",
         }
         for root, label in (
+                ("indikator", "指ᴵ具ᴬ"),
+                ("naŭtik", "航ᴺᴬ学ᴵ"),
                 ("alcelaf", "羚ᴬᴸ"),
                 ("boselaf", "羚ᴮ"),
                 ("tragelaf", "羚ᵀ"),

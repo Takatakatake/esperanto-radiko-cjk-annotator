@@ -52,6 +52,8 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'indikator': ('指ᴵᵀ', '指ᴵ具ᴬ'),
+    'naŭtik': ('航ᴺᵁ̆', '航ᴺᴬ学ᴵ'),
     'alcelaf': ('兽ᴬᴸ', '羚ᴬᴸ'),
     'boselaf': ('兽ᴮᴸ', '羚ᴮ'),
     'tragelaf': ('兽ᵀᴳ', '羚ᵀ'),

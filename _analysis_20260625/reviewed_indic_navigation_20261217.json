@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "version": "indic-navigation-20261217",
+  "assignments": {
+    "indikator": {
+      "before": "指ᴵᵀ",
+      "after": "指ᴵ具ᴬ"
+    },
+    "naŭtik": {
+      "before": "航ᴺᵁ̆",
+      "after": "航ᴺᴬ学ᴵ"
+    }
+  },
+  "retained": {
+    "naŭt": "航ᴺᴬ",
+    "ator": "具ᴬ",
+    "ik": "学ᴵ",
+    "indik": "指ᴵ",
+    "aviad": "航",
+    "aeronaŭtik": "气航ᴺᴬ学ᴵ",
+    "astronaŭtik": "星ᴬ航ᴺᴬ学ᴵ",
+    "kosmonaŭtik": "宇航ᴺᴬ学ᴵ"
+  },
+  "rationale": {
+    "indikator": "PIV では indik の派生語。指ᴵ は「示す」、具ᴬ は特定の働きをする装置を表す。指示薬の意味もあるが、指ᴵ具o（indikilo）との綴りの違いを保ち、累具ᴬ（akumulator）と同じ方法で語形を示す。",
+    "naŭtik": "航海術。航ᴺᴬ で航海の要素を示し、技術の名称にも使う ik を学ᴵ で表す。PIV の見出しは一体のまま扱い、学習者版の分け方と航空・宇宙航行の三語に表記をそろえる。",
+    "naŭt": "航ᴺᴬ は aeronaŭt などで使う航海の要素。旧表記 航ᴺᵁ̆ を naŭt に渡すと、従来の naŭtik の読みを失うため。"
+  }
+}
