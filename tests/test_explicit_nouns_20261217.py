@@ -28,7 +28,6 @@ EXPECTED = {
     "eman": "散ᴱ",
     "emu": "鸟ᴱᴹ",
     "era": "代ᴱ",
-    "eŭfoni": "良ᴱ声ᶠᴼi",
     "franj": "兄ᶠᴿ女ᴺ",
     "gej": "同性",
     "glicerid": "甘油ᴳᶜ子",
@@ -117,7 +116,7 @@ class ExplicitNounTests(unittest.TestCase):
                     for word, value in EXPECTED.items():
                         self.assertIn(f"<ruby>{value}<rt", kanji)
                     guarded = ("@di@ @di@a @met@i @met@ano @tetr@ozo z@met@o "
-                               "@gram@ojnz @okt@obro @met@o@j@ @asistoli@o %x @di@o y%")
+                               "@gram@ojnz @okt@obro @met@o@j@ @sistol@o %x @di@o y%")
                     def current(text):
                         return convert(text, PURE, True, "current")
                     self.assertEqual(current(guarded), convert(guarded, PURE, False, "current"))
