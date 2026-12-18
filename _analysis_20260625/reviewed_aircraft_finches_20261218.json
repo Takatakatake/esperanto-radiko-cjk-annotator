@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "version": "aircraft-finches-20261218",
+  "assignments": {
+    "karduel": {
+      "before": "鸟ᴷᴰ",
+      "after": "雀ᴷᴰ"
+    },
+    "serin": {
+      "before": "鸟ˢᴿ",
+      "after": "雀ˢ"
+    },
+    "elani": {
+      "before": "鸟ᴱ",
+      "after": "鹰ᴱ"
+    },
+    "aeroplan": {
+      "before": "气划",
+      "after": "气翼"
+    },
+    "hidroplan": {
+      "before": "水ᴴ划",
+      "after": "水ᴴ翼"
+    },
+    "hidroaeroplan": {
+      "before": "水ᴴ气划",
+      "after": "水ᴴ气翼"
+    }
+  },
+  "retained": {
+    "kardel": "雀ᴷᴿ",
+    "kanari": "雀ᴷ",
+    "pirul": "雀ᴾᵁ",
+    "pirol": "雀ᴾᴿ",
+    "milv": "鹰ᴹ",
+    "falk": "鹰",
+    "neofron": "鹰ᴺᶠ",
+    "plan": "划",
+    "plane": "翼",
+    "aer": "气",
+    "hidr": "水ᴴ",
+    "akv": "水",
+    "monoplan": "单翼",
+    "biplan": "二ᴮ翼",
+    "elan": "冲ᴱ"
+  },
+  "rationale": {
+    "karduel": "ゴシキヒワ属 Carduelis はアトリ科。種を表す kardel＝雀ᴷᴿ と雀を共用し、属の識別子ᴷᴰを保つ。",
+    "serin": "アトリ科の Serinus 属。カナリア kanari＝雀ᴷ もこの属に入る。小鳥の雀を共用し、識別子はˢの一字に短縮する。",
+    "elani": "カタグロトビ属 Elanus はタカ科。PIVでもトビ milv と近い猛禽とされ、鹰ᴹと同じ字を使う。勢いを表す elan とは別の語根。",
+    "aeroplan": "気流の中で揚力を生む固定翼機。空気の气と翼面の翼を組み合わせ、単葉機・複葉機と字をそろえる。既存の接続母音を残す。",
+    "hidroplan": "水上飛行機。水上を表す水ᴴと翼面の翼を使う。水o翼o は水中翼 akvoplaneo、水ᴴo翼o は hidroplano と読み分ける。",
+    "hidroaeroplan": "水上飛行機。水の水ᴴと、飛行機 aeroplan の气翼を組み合わせる。接続母音を二つ残すことで、短い同義語 hidroplano と区別できる。",
+    "plan": "航空用語で翼面を表す場合に限り翼を使い、計画や図面の意味には划を残す。",
+    "plane": "翼板・翼面の意味を保つ。水中翼を表す akvoplaneo も水o翼oのまま。",
+    "akv": "水の無印を守り、hidr の水ᴴと区別する。",
+    "milv": "トビの識別子ᴹを保持する。"
+  }
+}

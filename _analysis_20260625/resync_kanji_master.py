@@ -535,6 +535,7 @@ from reviewed_gazelle_seven_20261217 import migrate_root_map as migrate_gazelle_
 from reviewed_indic_navigation_20261217 import migrate_root_map as migrate_indic_navigation_20261217_roots, migrate_word_pairs as migrate_indic_navigation_20261217_words
 from reviewed_particles_birds_20261217 import migrate_root_map as migrate_particles_birds_20261217_roots, migrate_word_pairs as migrate_particles_birds_20261217_words
 from reviewed_wings_birds_20261218 import migrate_root_map as migrate_wings_birds_20261218_roots, migrate_word_pairs as migrate_wings_birds_20261218_words
+from reviewed_aircraft_finches_20261218 import migrate_root_map as migrate_aircraft_finches_20261218_roots, migrate_word_pairs as migrate_aircraft_finches_20261218_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -587,6 +588,7 @@ authority = migrate_gazelle_seven_20261217_roots(authority)
 authority = migrate_indic_navigation_20261217_roots(authority)
 authority = migrate_particles_birds_20261217_roots(authority)
 authority = migrate_wings_birds_20261218_roots(authority)
+authority = migrate_aircraft_finches_20261218_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -639,6 +641,7 @@ wk_new = migrate_gazelle_seven_20261217_words(wk_new)
 wk_new = migrate_indic_navigation_20261217_words(wk_new)
 wk_new = migrate_particles_birds_20261217_words(wk_new)
 wk_new = migrate_wings_birds_20261218_words(wk_new)
+wk_new = migrate_aircraft_finches_20261218_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv
