@@ -21,6 +21,8 @@ ADDED = {r['root']: r for r in SCOPE['added_rows']}
 # original signed 71-row fixture and its legacy expectation.
 assert ADDED['antheli']['current'] == '抗ᴬᴺ日ᴴᴱ'
 ADDED['antheli'] = dict(ADDED['antheli'], current='反ᴬ日ᴴᴱ')
+assert ADDED['biplan']['current'] == '二ᴮ划'
+ADDED['biplan'] = dict(ADDED['biplan'], current='二ᴮ翼')
 REPORT = {'csv': [], 'manual': [], 'runtime': [], 'metadata': []}
 FORMATS = {'pure':'替换后文字列のみ(仅)保留(简单替换)',
            'kanji':'HTML格式_Ruby文字_大小调整_汉字替换',
@@ -52,6 +54,13 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'alektor': ('鸟ᴬᴿ', '野鸡ᴬ'),
+    'sekvoj': ('木ˢᴱᴷ', '杉ˢ'),
+    'pirul': ('鸟ᴾᴿ', '雀ᴾᵁ'),
+    'neofron': ('鸟ᴺᶠ', '鹰ᴺᶠ'),
+    'pinikol': ('鸟ᴾᴷ', '松雀'),
+    'monoplan': ('单划', '单翼'),
+    'deltoid': ('三角洲似ᴼ', '三角似ᴼ'),
     'lolig': ('贝ᴸᴸ', '鱼ᴸᴸ'),
     'telekopi': ('远复', '远复ᴷ'),
     'ip': ('虫ᴵᴾ', '甲ᴵ'),
@@ -609,7 +618,7 @@ class ManualCsv71Tests(unittest.TestCase):
         self.assertEqual(maps['legacy','JA'], authority)
         for root in ('prioritat', 'spermatozo'):
             self.assertNotIn(root, authority)
-        self.assertEqual({r for r,v in ADDED.items() if v['current'] != v['legacy']}, {'endoskopi','mikroskopi','antheli'})
+        self.assertEqual({r for r,v in ADDED.items() if v['current'] != v['legacy']}, {'endoskopi','mikroskopi','antheli','biplan'})
 
     def test_02_every_added_root_manual_preview_variants_and_stored_decomposition(self):
         for lang in ('JA','ZH','KO'):
