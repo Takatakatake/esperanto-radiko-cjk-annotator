@@ -19,7 +19,7 @@ EXPECTED = {
     "anten": "触角",
     "antus": "鸟ᴬᴺ",
     "anus": "肛",
-    "biplan": "二ᴮ划",
+    "biplan": "二ᴮ翼",
     "bute": "鹰ᴮ",
     "buton": "扣",
     "cianorit": "青金盐ᴵ",

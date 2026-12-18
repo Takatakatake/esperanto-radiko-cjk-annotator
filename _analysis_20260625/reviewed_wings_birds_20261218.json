@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "version": "wings-birds-20261218",
+  "assignments": {
+    "alektor": {
+      "before": "鸟ᴬᴿ",
+      "after": "野鸡ᴬ"
+    },
+    "sekvoj": {
+      "before": "木ˢᴱᴷ",
+      "after": "杉ˢ"
+    },
+    "pirul": {
+      "before": "鸟ᴾᴿ",
+      "after": "雀ᴾᵁ"
+    },
+    "neofron": {
+      "before": "鸟ᴺᶠ",
+      "after": "鹰ᴺᶠ"
+    },
+    "pinikol": {
+      "before": "鸟ᴾᴷ",
+      "after": "松雀"
+    },
+    "monoplan": {
+      "before": "单划",
+      "after": "单翼"
+    },
+    "biplan": {
+      "before": "二ᴮ划",
+      "after": "二ᴮ翼"
+    },
+    "deltoid": {
+      "before": "三角洲似ᴼ",
+      "after": "三角似ᴼ"
+    }
+  },
+  "retained": {
+    "bonazi": "野鸡",
+    "perdrik": "野鸡ᴾᴿ",
+    "frankolin": "野鸡ᶠᴿ",
+    "sekvojadendr": "巨杉",
+    "pirol": "雀ᴾᴿ",
+    "gipaet": "鹰ᴳ",
+    "falk": "鹰",
+    "pin": "松",
+    "loksi": "雀ᴸ",
+    "mono": "单",
+    "bi": "生ᴮᴵ",
+    "plan": "划",
+    "plane": "翼",
+    "envergur": "翼展",
+    "delt": "三角洲",
+    "oid": "似ᴼ",
+    "trigon": "三角ᵀᴿ"
+  },
+  "rationale": {
+    "alektor": "イワシャコ属 Alectoris はキジ科。perdrik・frankolin などと野鸡を共用し、無印の野鸡は bonazi に残す。",
+    "sekvoj": "セコイア属の Sequoia sempervirens は日本のスギと同科別属。和名セコイアメスギと中国名の北美红杉に共通する杉を使い、sekvojadendr の巨杉と区別する。",
+    "pirul": "鳥の pirol と同じウソを指し、ウソ属も表す。アトリ科の仲間と雀を共用し、pirol の雀ᴾᴿを守るため pirul は雀ᴾᵁとする。",
+    "neofron": "エジプトハゲワシはタカ科。ヒゲワシ gipaet の鹰ᴳと同じ字を用い、旧識別子ᴺᶠを引き継ぐ。",
+    "pinikol": "中国名は松雀属。Pinicola はラテン語で松と住む者を組み合わせた名で、英名にも Pine がある。松が生息環境を、雀がアトリ科の鳥を思い出す手掛かりになる。",
+    "monoplan": "単葉機は主翼が一段。単一を表す单と、航空用語の plan が指す揚力を生む翼面の翼を合わせる。一般の plan は划のまま。",
+    "biplan": "複葉機は主翼が上下二段。数を示す bi の二ᴮと航空用語の翼を合わせる。@biplano@ でも生物の生ᴮᴵと取り違えない。",
+    "deltoid": "三角筋の語源は大文字のΔに似た形。三角洲の洲は河口の地形を指すため、この語だけ三角を使う。似ᴼを残すと oid の役割が見え、三角肌と同じ16画になる。",
+    "plan": "図面や計画の意味を残す。航空用語の二つの見出しにだけ翼を使う。",
+    "plane": "揚力を生み出す翼面の意味を保つ。",
+    "bi": "数詞の二ᴮと生命の生ᴮᴵを文脈で読み分ける。",
+    "delt": "河口の地形を指す三角洲も引き続き使う。",
+    "oid": "類似を示す既存の識別子を三角筋でも引き継ぐ。",
+    "pirol": "ウソの同義語。識別子ᴾᴿを保持する。",
+    "bonazi": "推奨形のため野鸡の無印を守る。"
+  }
+}

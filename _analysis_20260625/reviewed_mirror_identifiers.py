@@ -5,6 +5,7 @@ historical generation snapshots. Existing alternate senses are explicit.
 """
 import argparse,csv,hashlib,json,re,subprocess,sys
 from pathlib import Path
+from reviewed_wings_birds_20261218 import VALUES as WINGS_BIRDS_REVIEW
 from reviewed_particles_birds_20261217 import VALUES as PARTICLES_BIRDS_REVIEW
 from reviewed_indic_navigation_20261217 import VALUES as INDIC_NAVIGATION_REVIEW
 from reviewed_gazelle_seven_20261217 import VALUES as GAZELLE_SEVEN_REVIEW
@@ -50,6 +51,7 @@ PRESERVED={(normalize_root(row['root']),row['display']) for row in SCOPE.get('pr
 
 # Later approvals of whole roots that were already covered by the October mirror.
 LATER_WHOLE_ROOT_DISPLAYS = {
+    **{key: value["after"] for key, value in WINGS_BIRDS_REVIEW.items()},
     **{key: value["after"] for key, value in PARTICLES_BIRDS_REVIEW.items()},
     **{key: value["after"] for key, value in INDIC_NAVIGATION_REVIEW.items()},
     **{key: value["after"] for key, value in GAZELLE_SEVEN_REVIEW.items()},
