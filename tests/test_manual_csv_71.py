@@ -54,6 +54,12 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'karduel': ('鸟ᴷᴰ', '雀ᴷᴰ'),
+    'serin': ('鸟ˢᴿ', '雀ˢ'),
+    'elani': ('鸟ᴱ', '鹰ᴱ'),
+    'aeroplan': ('气划', '气翼'),
+    'hidroplan': ('水ᴴ划', '水ᴴ翼'),
+    'hidroaeroplan': ('水ᴴ气划', '水ᴴ气翼'),
     'alektor': ('鸟ᴬᴿ', '野鸡ᴬ'),
     'sekvoj': ('木ˢᴱᴷ', '杉ˢ'),
     'pirul': ('鸟ᴾᴿ', '雀ᴾᵁ'),

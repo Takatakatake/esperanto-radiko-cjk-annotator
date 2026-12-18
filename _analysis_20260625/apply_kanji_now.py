@@ -147,6 +147,7 @@ from reviewed_gazelle_seven_20261217 import migrate_payload as migrate_gazelle_s
 from reviewed_indic_navigation_20261217 import migrate_payload as migrate_indic_navigation_20261217_payload, migrate_csv as migrate_indic_navigation_20261217_csv, migrate_word_pairs as migrate_indic_navigation_20261217_words
 from reviewed_particles_birds_20261217 import migrate_payload as migrate_particles_birds_20261217_payload, migrate_csv as migrate_particles_birds_20261217_csv, migrate_word_pairs as migrate_particles_birds_20261217_words
 from reviewed_wings_birds_20261218 import migrate_payload as migrate_wings_birds_20261218_payload, migrate_csv as migrate_wings_birds_20261218_csv, migrate_word_pairs as migrate_wings_birds_20261218_words
+from reviewed_aircraft_finches_20261218 import migrate_payload as migrate_aircraft_finches_20261218_payload, migrate_csv as migrate_aircraft_finches_20261218_csv, migrate_word_pairs as migrate_aircraft_finches_20261218_words
 from reviewed_ligatur_20261031 import migrate_payload as migrate_ligatur_payload, migrate_csv as migrate_ligatur_csv, migrate_word_pairs as migrate_ligatur_words
 from reviewed_fuz_20261029 import migrate_payload as migrate_fuz_payload, migrate_csv as migrate_fuz_csv, migrate_word_pairs as migrate_fuz_words
 from reviewed_stal import migrate_payload as migrate_stal_payload, migrate_csv as migrate_stal_csv, migrate_word_pairs as migrate_stal_words
@@ -343,6 +344,7 @@ word_kanji = migrate_gazelle_seven_20261217_words(word_kanji)
 word_kanji = migrate_indic_navigation_20261217_words(word_kanji)
 word_kanji = migrate_particles_birds_20261217_words(word_kanji)
 word_kanji = migrate_wings_birds_20261218_words(word_kanji)
+word_kanji = migrate_aircraft_finches_20261218_words(word_kanji)
 print(f"word_kanji {len(word_kanji)}語形 / FMT={FMT}")
 
 # 漢字化「偽分解」(ユーザー方針: 注釈ルビ=コーパス準拠で一体, 漢字=マスター準拠で分解)。
@@ -566,6 +568,8 @@ def process(key, write):
                      migrate_particles_birds_20261217_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
         atomic_bytes(Path(lp(DATA+KANJI_CSV_NAME)),
                      migrate_wings_birds_20261218_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
+        atomic_bytes(Path(lp(DATA+KANJI_CSV_NAME)),
+                     migrate_aircraft_finches_20261218_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
     csvp = DATA+KANJI_CSV_NAME if (write and os.path.exists(lp(DATA+KANJI_CSV_NAME))) else KANJI_CSV_SRC
     kset = _kanji_settings(DATA)
     combined=generate(APPDIR,DATA,csvp,kset,DATA+USER,DATA+ESTEM,DATA+ROOTS,FMT,word_anno=word_kanji,important_stems=IMP)
@@ -702,6 +706,7 @@ def process(key, write):
     combined = migrate_indic_navigation_20261217_payload(combined, formatter, widths)
     combined = migrate_particles_birds_20261217_payload(combined, formatter, widths)
     combined = migrate_wings_birds_20261218_payload(combined, formatter, widths)
+    combined = migrate_aircraft_finches_20261218_payload(combined, formatter, widths)
     if write:
         # 大JSONはリポジトリの正規形(改行なし)で保存。
         atomic_json_dump(lp(DATA+KANJI_JSON_NAME), combined)
