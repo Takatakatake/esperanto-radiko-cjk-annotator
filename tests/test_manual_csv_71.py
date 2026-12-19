@@ -54,6 +54,13 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'ceratoni': ('木ᶜᴱ', '角豆ᶜ'),
+    'mangifer': ('木ᴹᶠ', '芒果ᴹᶠ'),
+    'kreks': ('鸟ᴷˢ', '秧鸡ᴷ'),
+    'porfiri': ('鸟ᴾᴼ', '秧鸡ᴾ'),
+    'focen': ('兽ᶠ', '海豚ᶠ'),
+    'ortografi': ('拼', '直ᴼ志ᴳ'),
+    'parget': ('拼ᴾ', '拼'),
     'ikneŭmon': ('虫ᴵᴷ', '蜂ᴵ'),
     'granulom': ('粒瘤', '粒ᴳᴺ瘤'),
     'angiom': ('血管瘤', '脉ᴬᴺ瘤'),
