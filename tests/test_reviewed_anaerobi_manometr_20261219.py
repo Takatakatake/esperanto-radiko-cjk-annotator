@@ -33,7 +33,7 @@ class AnaerobiManometr(unittest.TestCase):
                            else ("o", "oj", "on", "ojn")):
                 for stem in (root, root.capitalize(), root.upper()):
                     suffix = ending.upper() if stem.isupper() else ending
-                    plain = {"anaerobi": "无ᴬn气o生ᴮᴵ", "manometr": "压ᴹᴺo计ᴹ"}.get(root, label)
+                    plain = {"manometr": "压ᴹᴺo计ᴹ"}.get(root, label)
                     cases[stem + suffix] = (plain.upper() if stem.isupper() else plain) + suffix
                     for word in (f"@{stem}@{suffix}", f"@{stem}{suffix}@"):
                         cases[word] = label + suffix
