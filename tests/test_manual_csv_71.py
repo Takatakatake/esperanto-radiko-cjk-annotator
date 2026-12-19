@@ -54,6 +54,9 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'ikneŭmon': ('虫ᴵᴷ', '蜂ᴵ'),
+    'granulom': ('粒瘤', '粒ᴳᴺ瘤'),
+    'angiom': ('血管瘤', '脉ᴬᴺ瘤'),
     'bonvol': ('愿ᴮ', '良愿'),
     'kakofoni': ('噪ᴷ', '劣ᴷ声ᶠᴼ'),
     'ŝtern': ('鸟ˢ̂', '鸥ˢ̂'),
