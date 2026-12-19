@@ -402,7 +402,7 @@ _ICON_CAPITAL_X = re.compile(
 # Accept upper-case X in the reviewed names, including @root@o.
 # Do not normalize explicit subparts, quoted text or unrelated names.
 _POUCH_CAPITAL_X = re.compile(
-    r"(?<![\w@%'’])(?:@(HXIRONEKT|KAUXPOKS|BRAHXIN|EUXFONI|NAUXTIK)@|(?:HXIRONEKT|KAUXPOKS|BRAHXIN|EUXFONI|NAUXTIK))"
+    r"(?<![\w@%'’])(?:@(HXIRONEKT|KAUXPOKS|BRAHXIN|EUXFONI|NAUXTIK|MISHXANT|NEUXTRON)@|(?:HXIRONEKT|KAUXPOKS|BRAHXIN|EUXFONI|NAUXTIK|MISHXANT|NEUXTRON))"
     r"(?:[AO]J?N?|EN?)?(?![\w@%'’])"
 )
 # In @anthelion@ the final on is grammatical, not the fraction suffix.
@@ -419,6 +419,9 @@ _REVIEWED_WHOLE_FORM = re.compile(
     r"digitari|cinozur|holk|lige|alopekur|mirmekofag|haliker|haliĥer|halihxer|kiti|antibiotik|"
     r"antifraz|antigen|antikorp|antikorpuskl|antineŭtrin|antineuxtrin|antinomi|"
     r"antipartikl|antipod|antiproton|antiseps|antitez|antitoksin|"
+    r"air|amofil|andropogon|antoksant|bromus|cinodont|daktilis|egilop|elitrigi|"
+    r"falar|falarid|festuk|fle|hordelim|kalamagrostid|loli|miskant|misĥant|mishxant|"
+    r"molini|sesleri|ze|zein|fonon|mezon|neŭtron|neuxtron|nukleon|idiotism|krek|"
     r"karduel|serin|elani|aeroplan|hidroplan|hidroaeroplan)([ao]j?n?|en?)@(?![\w@%'’])", re.I
 )
 # Plain 甲基 and 马栗 recover as kiras+baz and hipokaŝtan. Reuse the
@@ -689,6 +692,35 @@ def _explicit_canonical_assignment_data(roots=_EXPLICIT_CANONICAL_ROOTS):
         raise ValueError('Incomplete assignments for explicitly marked independent roots')
     widths = json.loads((data / 'char_widths.json').read_bytes())
     return labels, widths
+
+
+def _current_particle_glosses(payloads, global_rules):
+    """The regular full nouns carry the particle sense of -on, unlike @on@."""
+    # The existing atomic neutron gloss is attached to the plural neŭtronoj.
+    anchors = {}
+    for stem in payloads:
+        root = stem.lower()
+        if root not in ("fonon", "mezon", "neŭtron", "nukleon"):
+            continue
+        ending = "oj" if root == "neŭtron" else "o"
+        if stem.isupper():
+            ending = ending.upper()
+        anchors[stem + ending] = (stem, ending)
+    if not anchors:
+        return {}
+    result = {}
+    for key, rendered, _ in global_rules or ():
+        noun = key.strip(" ")
+        if noun not in anchors:
+            continue
+        stem, ending = anchors[noun]
+        ruby = rendered.strip(" ")
+        if ruby.startswith(f"<ruby>{stem}<rt") and ruby.endswith("</ruby>" + ending):
+            result[stem] = ruby[:-len(ending)]
+            del anchors[noun]
+            if not anchors:
+                break
+    return result
 
 
 def _current_exam_renderings(payloads, global_rules):
@@ -994,6 +1026,9 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
         )
     if reviewed_local_decompositions and assignment_edition == "current":
         if "@" in text:
+            # In ze/in/o the in is literal. Preserve explicit @ze@@in@o.
+            text = re.sub(r"(?<![\w@%'’])@(ze)@(in)(?=oj?n?(?![\w@%'’]))",
+                          r"@\1\2@", text, flags=re.I)
             text = _REVIEWED_WHOLE_FORM.sub(r"@\1@\2", text)
         if "HX" in text or "UX" in text:
             text = _POUCH_CAPITAL_X.sub(
@@ -1038,6 +1073,7 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
     payloads = [text[m.start(1):m.end(1)] for m in matches]
     if reviewed_local_decompositions and assignment_edition == 'current':
         exact_forms = _LOCALIZED_GLOBAL_EXACT_REVIEWED | _CURRENT_PECAJ_INFLECTIONS
+        exact_forms |= {'zein', 'Zein', 'ZEIN'}
         if format_type == 'HTML格式_Ruby文字_大小调整':
             # Reuse the selected language's ordinary anti/fon and ekologi glosses.
             # The local fallback would read an + tifon or ek + ologi instead.
@@ -1068,6 +1104,7 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
             reviewed.update(_current_trikromi_renderings(payloads, global_rules))
         if format_type == 'HTML格式_Ruby文字_大小调整':
             reviewed.update(_current_exam_renderings(payloads, global_rules))
+            reviewed.update(_current_particle_glosses(payloads, global_rules))
 
     def render_local(payload):
         return _render_localized_payload(payload, local_rules, finalized, reviewed, escape)
