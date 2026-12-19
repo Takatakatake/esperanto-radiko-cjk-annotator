@@ -421,6 +421,7 @@ _REVIEWED_WHOLE_FORM = re.compile(
     r"antipartikl|antipod|antiproton|antiseps|antitez|antitoksin|"
     r"air|amofil|andropogon|antoksant|bromus|cinodont|daktilis|egilop|elitrigi|"
     r"falar|falarid|festuk|fle|hordelim|kalamagrostid|loli|miskant|misĥant|mishxant|"
+    r"anaerobi|arkiteŭt|arkiteuxt|meteorism|kokotraŭst|kokotrauxst|gip|brunfelsi|cestr|kuret|manometr|"
     r"molini|sesleri|ze|zein|fonon|mezon|neŭtron|neuxtron|nukleon|idiotism|krek|"
     r"karduel|serin|elani|aeroplan|hidroplan|hidroaeroplan)([ao]j?n?|en?)@(?![\w@%'’])", re.I
 )
@@ -694,6 +695,22 @@ def _explicit_canonical_assignment_data(roots=_EXPLICIT_CANONICAL_ROOTS):
     return labels, widths
 
 
+# Restrict these medical readings to complete terms in the current edition.
+# Explicit @meteor@@ism@ stays separate, with its original dictionary glosses.
+_MEDICAL_WORD = re.compile(r"(?<!\w)(meteorism(?:[ao]j?n?|en?)?)(?!\w)", re.I)
+_MEDICAL_STEMS = {"meteorism": "고창증", "anaerobi": "혐기성"}
+
+
+def _medical_ruby(stem, gloss):
+    return f'<ruby>{stem}<rt class="XXL_L">{gloss}</rt></ruby>'
+
+
+def _meteorism_ruby(word):
+    # Preserve the learner's meteor/ism split and the inflection.
+    return (_medical_ruby(word[:6], "고창") + _medical_ruby(word[6:9], "증")
+            + word[9:])
+
+
 def _current_particle_glosses(payloads, global_rules):
     """The regular full nouns carry the particle sense of -on, unlike @on@."""
     # The existing atomic neutron gloss is attached to the plural neŭtronoj.
@@ -906,8 +923,11 @@ def _tetra_bird_overrides(text, matches, global_rules):
             for pos, (word, trim) in targets.items() if word in values}
 
 
+# For anaerobiajn and anaerobiojn, keep the a/n/aer/o/bi split ahead of aerobi.
 # In metriajn the longer triajn rule can take the final six letters.
-_METRIAJN = re.compile(r"(?<![\w@%'’])(metriajn|Metriajn|METRIAJN)(?![\w@%'’])")
+_REVIEWED_THREE_LETTER_ENDINGS = re.compile(
+    r"(?<![\w@%'’])(metriajn|Metriajn|METRIAJN|"
+    r"anaerobiajn|Anaerobiajn|ANAEROBIAJN|anaerobiojn|Anaerobiojn|ANAEROBIOJN)(?![\w@%'’])")
 
 
 # Exact segmentations only. The 129 reviewed inputs share 125 stems.
@@ -1104,6 +1124,8 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
             reviewed.update(_current_trikromi_renderings(payloads, global_rules))
         if format_type == 'HTML格式_Ruby文字_大小调整':
             reviewed.update(_current_exam_renderings(payloads, global_rules))
+            reviewed.update({stem: _medical_ruby(stem, _MEDICAL_STEMS[stem.lower()])
+                             for stem in payloads if stem.lower() in _MEDICAL_STEMS})
             reviewed.update(_current_particle_glosses(payloads, global_rules))
 
     def render_local(payload):
@@ -1131,13 +1153,14 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
             and ('asistoli' in text.lower() or 'eŭfoni' in text.lower())):
         normal_matches.extend(_I_STEM_WORD.finditer(text))
         normal_matches.sort(key=lambda match: match.start())
-    measured = {}
-    if reviewed_local_decompositions and assignment_edition == 'current' and 'metriajn' in text.lower():
-        forms = list(_METRIAJN.finditer(text))
+    reviewed_endings = {}
+    if (reviewed_local_decompositions and assignment_edition == 'current'
+            and ('metriajn' in text.lower() or 'anaerobi' in text.lower())):
+        forms = list(_REVIEWED_THREE_LETTER_ENDINGS.finditer(text))
         stems = {m[1][:-3] for m in forms}
         anchors = _finalized_global_renderings_for_exact_matches(stems, global_rules, stems)
-        measured = {m[1]: anchors[m[1][:-3]] + m[1][-3:] for m in forms if m[1][:-3] in anchors}
-        normal_matches.extend(m for m in forms if m[1] in measured)
+        reviewed_endings = {m[1]: anchors[m[1][:-3]] + m[1][-3:] for m in forms if m[1][:-3] in anchors}
+        normal_matches.extend(m for m in forms if m[1] in reviewed_endings)
         normal_matches.sort(key=lambda m: m.start())
     duck_fir = {}
     if compounds:
@@ -1171,6 +1194,12 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
                                     for word, (stem, suffix) in nouns.items() if stem in atoms})
             normal_matches.extend(m for m in matches if m[1] in compounds_found)
             normal_matches.sort(key=lambda match: match.start())
+    if (reviewed_local_decompositions and assignment_edition == 'current'
+            and format_type == 'HTML格式_Ruby文字_大小调整' and 'meteorism' in text.lower()):
+        terms = list(_MEDICAL_WORD.finditer(text))
+        compounds_found.update({match[1]: _meteorism_ruby(match[1]) for match in terms})
+        normal_matches.extend(terms)
+        normal_matches.sort(key=lambda match: match.start())
     # Do not pre-empt a longer explicit correction (including a legacy phrase
     # entry) by capturing a reviewed word inside its input span.
     if normal_matches:
@@ -1186,7 +1215,7 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
         forms=_NORMAL_WORD_FORMS,
     )
     normal_renderings.update(compounds_found)
-    normal_renderings.update(measured)
+    normal_renderings.update(reviewed_endings)
     normal_renderings.update(duck_fir)
     text, corrected = _capture_marker_spans(
         text, normal_matches, _marker_tokens([], '@', source, used), normal_renderings.__getitem__,

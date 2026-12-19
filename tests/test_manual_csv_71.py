@@ -54,6 +54,15 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'anaerobi': ('无气生', '无ᴬ气生ᴮᴵ'),
+    'arkiteŭt': ('贝ᴬᴿ', '鱼ᴬᴿᴷ'),
+    'kokotraŭst': ('鸟ᴷᴷ', '雀ᴷᴷ'),
+    'gip': ('鸟ᴳᴾ', '鹰ᴳᴾ'),
+    'brunfelsi': ('木ᴮᶠ', '茄ᴮᴿ'),
+    'cestr': ('木ᶜˢ', '茄ᶜ'),
+    'meteorism': ('陨主义', '鼓肠'),
+    'kuret': ('刮匙', '刮勺'),
+    'manometr': ('压计', '压ᴹᴺ计ᴹ'),
     'air': ('草ᴬᴿ', '禾ᴬᴿ'),
     'amofil': ('草ᴬᶠ', '禾ᴬᴹ'),
     'andropogon': ('草ᴬᴺᴰ', '禾ᴬᴰ'),
