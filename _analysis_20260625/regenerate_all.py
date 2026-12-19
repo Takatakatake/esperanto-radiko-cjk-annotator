@@ -778,6 +778,7 @@ STEPS = [
     ([sys.executable, os.path.join(HERE, 'reviewed_particles_birds_20261217.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_wings_birds_20261218.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_aircraft_finches_20261218.py'), '--write'], {}),
+    ([sys.executable, os.path.join(HERE, 'reviewed_grasses_seals_20261219.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_elegi_annotation_20261101.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_ake_annotations.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_pumili_annotations.py'), '--write'], {}),
@@ -924,6 +925,7 @@ KANJI_WRITE_SCRIPTS = frozenset({
     "reviewed_particles_birds_20261217.py",
     "reviewed_wings_birds_20261218.py",
     "reviewed_aircraft_finches_20261218.py",
+    "reviewed_grasses_seals_20261219.py",
 })
 RUBY_ONLY_EXCLUDED_SCRIPTS = KANJI_WRITE_SCRIPTS | {"prune_baks.py"}
 if ARGS.ruby_only:

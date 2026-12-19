@@ -54,6 +54,15 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'digitari': ('草ᴰᴳ', '禾ᴰ'),
+    'holk': ('草ᴴᴷ', '禾ᴴ'),
+    'cinozur': ('草ᶜᶻ', '禾ᶜ'),
+    'lige': ('草ᴸᴳ', '禾ᴸ'),
+    'alopekur': ('草ᴬᴸᴼᴾ', '禾ᴬᴸ'),
+    'mirmekofag': ('兽ᴹ', '蚁吞'),
+    'haliker': ('兽ᴴᴸ', '海豹ᴴ'),
+    'haliĥer': ('兽ᴴᴴ̂', '海豹ᴴᴴ̂'),
+    'kiti': ('鸟ᴷᵀ', '鸥ᴷ'),
     'karduel': ('鸟ᴷᴰ', '雀ᴷᴰ'),
     'serin': ('鸟ˢᴿ', '雀ˢ'),
     'elani': ('鸟ᴱ', '鹰ᴱ'),
