@@ -7,6 +7,7 @@ import argparse,csv,hashlib,json,re,subprocess,sys
 from pathlib import Path
 from reviewed_anaerobi_manometr_20261219 import VALUES as ANAEROBI_MANOMETR_REVIEW
 from reviewed_bonvol_five_20261219 import VALUES as BONVOL_FIVE_REVIEW
+from reviewed_chemistry_ten_20261219 import VALUES as CHEMISTRY_TEN_REVIEW
 from reviewed_particles_poaceae_20261219 import VALUES as PARTICLES_POACEAE_REVIEW
 from reviewed_anti_alignment_20261219 import VALUES as ANTI_ALIGNMENT_REVIEW
 from reviewed_grasses_seals_20261219 import VALUES as GRASSES_SEALS_REVIEW
@@ -82,6 +83,7 @@ LATER_WHOLE_ROOT_DISPLAYS = {
     "antinomi": MEGATHERIUM_REVIEW["antinomi"]["after"],
     "antifraz": ANTIPHRASIS_REVIEW["antifraz"]["after"],
     "biont": BIONT_REVIEW["biont"]["after"],
+    **{key: value["after"] for key, value in CHEMISTRY_TEN_REVIEW.items()},
     **{key: value["after"] for key, value in BONVOL_FIVE_REVIEW.items()},
     **{key: value["after"] for key, value in ANAEROBI_MANOMETR_REVIEW.items()},
     **{key: value["after"] for key, value in PARTICLES_POACEAE_REVIEW.items()},
