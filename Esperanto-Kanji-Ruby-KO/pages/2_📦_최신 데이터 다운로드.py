@@ -66,10 +66,10 @@ def _matching_source_links():
     paths = list(APP_DIR.glob("*.py")) + list((APP_DIR / "pages").glob("*.py"))
     paths += [APP_DIR / "requirements.txt", ROOT / "requirements.txt"]
     paths += [editions.resolve_path(DATA_DIR, role, edition)
-              for role in ("kanji", "pure", "ruby", "kanji_csv", "ruby_csv")]
+              for role in ("kanji", "pure", "ruby", "kanji_csv", "ruby_csv", "word_anno")]
     paths += [DATA_DIR / name for name in
               ("char_widths.json", "placeholders_skip.txt", "placeholders_localcapture.txt",
-               "user_corrections.json", "分解設定.json", "word_anno.json", "E_stem.json")]
+               "user_corrections.json", "分解設定.json", "E_stem.json")]
     if edition == "current":
         paths += [ROOT / "references" / name for name in
                   ("kanji.html", "words.html", "kanji_reference_current.zip")]
@@ -143,7 +143,7 @@ csv=editions.resolve_path(DATA_DIR,'kanji_csv',edition)
 st.download_button(WORDS['csv'],csv.read_bytes(),
                    file_name=editions.download_filename('kanji_assignments',meta,'csv'),mime='text/csv')
 for path in (editions.resolve_path(DATA_DIR,'ruby_csv',edition), DATA_DIR/'分解設定.json',
-             DATA_DIR/'word_anno.json',DATA_DIR/'E_stem.json',DATA_DIR/'user_corrections.json'):
+             editions.resolve_path(DATA_DIR,'word_anno',edition),DATA_DIR/'E_stem.json',DATA_DIR/'user_corrections.json'):
     if path.exists():
         label = GUIDANCE['bundled'] + ' · user_corrections.json' if path.name == 'user_corrections.json' else path.name
         st.download_button(label,path.read_bytes(),file_name=path.name)

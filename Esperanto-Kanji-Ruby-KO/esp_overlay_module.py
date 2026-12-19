@@ -85,6 +85,8 @@ def _build_root_dict(data_dir: str, csv_name: str, fmt: str, edition="current"):
     if edition not in ("current", "legacy"):
         raise ValueError("Unknown assignment edition: " + repr(edition))
     csv_path = os.path.join(data_dir, csv_name)
+    if edition == "legacy" and csv_name == _LANG_CSV["ruby-ko"]:
+        csv_path = os.path.join(data_dir, "frozen_ko", csv_name)
     if csv_name == KANJI_CSV and edition == "legacy":
         app_dir = os.path.dirname(os.path.abspath(data_dir))
         language = os.path.basename(app_dir).rsplit("-", 1)[-1]
@@ -155,7 +157,7 @@ def build_correction(decomp: str, data_dir: str, edition="current") -> dict:
     word = decomp.replace("/", "")
     if not word or not re.search(r"[a-zĉĝĥĵŝŭ]", word):
         raise ValueError(f"invalid decomposition: {decomp!r}")
-    ruby_dict = _build_root_dict(data_dir, _ruby_csv(data_dir), RUBY_FMT)
+    ruby_dict = _build_root_dict(data_dir, _ruby_csv(data_dir), RUBY_FMT, edition)
     kanji_dict = _build_root_dict(data_dir, KANJI_CSV, KANJI_FMT, edition)
     ruby_new = _build_new(decomp, ruby_dict)
     kanji_new = _build_new(decomp, kanji_dict)
@@ -171,7 +173,7 @@ def segment_glosses(decomp: str, data_dir: str, edition="current"):
     """各セグメントに ルビ訳/漢字 が登録済みかを返す。
        戻り値: [(seg, ruby_html or None, kanji_html or None), ...]。
        Noneの語根は訳/漢字が無く、補正しても裸で表示される(文法語尾 i/o/a 等は通常None)。"""
-    rd = _build_root_dict(data_dir, _ruby_csv(data_dir), RUBY_FMT)
+    rd = _build_root_dict(data_dir, _ruby_csv(data_dir), RUBY_FMT, edition)
     kd = _build_root_dict(data_dir, KANJI_CSV, KANJI_FMT, edition)
     out = []
     for seg in decomp.strip().strip("/").split("/"):
