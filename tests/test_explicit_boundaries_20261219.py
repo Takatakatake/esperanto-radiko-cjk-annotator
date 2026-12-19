@@ -41,3 +41,6 @@ class BoundaryTests(unittest.TestCase):
                 self.assertEqual(run("%@metan@o% ◆ metano ◆ droni ◆ droneo"), "@metan@o ◆ metano ◆ droni ◆ droneo")
                 for word, gloss in mod._MARKED_GLOSSES.items():
                     self.assertIn(gloss, run(f"@{word}@o", fmt="HTML格式_Ruby文字_大小调整"))
+                local.extend([("is", "past", "@8200@"), ("as", "present", "@8201@")])
+                self.assertEqual(run("@dronis@ + @butas@", fmt="HTML格式_Ruby文字_大小调整"),
+                                 prior["dron"] + "past + " + prior["but"] + "present")
