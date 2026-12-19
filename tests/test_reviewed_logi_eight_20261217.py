@@ -14,8 +14,8 @@ RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>.*?</rt></ruby>")
 class ReviewedReadings(unittest.TestCase):
     def test_readings_and_explicit_boundaries(self):
         cases = {
-            "@anti@": "抗ᴬ", "@fon@": "底ᶠᴼ", "@anti@@fon@o": "抗ᴬ底ᶠᴼo",
-            "antikorpo": "抗ᴬ体o", "antipatio": "反ᴬ情o", "antistrofo": "反ᴬ节ˢᵀo",
+            "@anti@": "反ᴬᴺ", "@fon@": "底ᶠᴼ", "@anti@@fon@o": "反ᴬᴺ底ᶠᴼo",
+            "antikorpo": "反ᴬᴺ体o", "antipatio": "反ᴬᴺ情o", "antistrofo": "反ᴬᴺ节ˢᵀo",
             "lagrio": "甲ᴸo", "@lagri@o": "甲ᴸo", "@bi@": "生ᴮᴵ", "@bio@": "生ᴮᴼ",
             "@psik@": "心ᴾˢ", "@dialog@o": "话ᴰo", "dialogo": "通ᴰ话ᴸo",
             "makropo": "袋鼠o", "kanguruo": "袋鼠ᴷo", "valabio": "袋鼠ⱽo",
@@ -28,7 +28,7 @@ class ReviewedReadings(unittest.TestCase):
         }
         plain = {"psikologi": "心ᴾˢo学ᴸᴳ", "zoologi": "兽ᶻo学ᴸᴳ"}
         for root, label in (
-                ("antifon", "反ᴬ声ᶠᴼ"),
+                ("antifon", "反ᴬᴺ声ᶠᴼ"),
                 ("leptinotars", "甲ᴸᴾ"),
                 ("dendrolag", "袋鼠ᴰ"),
                 ("biologi", "生ᴮᴼ学ᴸᴳ"),

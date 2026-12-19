@@ -4,7 +4,11 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NOUNS = "digitari cinozur holk lige alopekur mirmekofag haliker haliĥer kiti antibiotik".split()
+NOUNS = (
+    "digitari cinozur holk lige alopekur mirmekofag haliker haliĥer kiti antibiotik "
+    "antifraz antigen antikorpuskl antikorp antineŭtrin antinomi antipartikl "
+    "antipod antiproton antiseps antitez antitoksin"
+).split()
 PURE = "替换后文字列のみ(仅)保留(简单替换)"
 RUBY = "HTML格式_Ruby文字_大小调整"
 KANJI = RUBY + "_汉字替换"
@@ -25,7 +29,7 @@ class ExplicitNouns(unittest.TestCase):
                 labels.update({"on": "分", "ON": "分", "anti": "抗", "bio": "生", "tik": "布"})
                 local = [(k, v, f"@{i+4000}@") for i, (k, v) in enumerate(labels.items())]
                 glosses = {word: lang + str(i) for i, word in enumerate(forms)
-                           if word.lower() == "antibiotik"}
+                           if word.lower() in {"antibiotik", "antinomi", "antiproton"}}
                 ordinary = [(k, v, "$%d$" % (i+8000)) for i, (k, v) in enumerate(glosses.items())]
 
                 def render(text, fmt=PURE, enabled=True, edition="current"):
@@ -47,6 +51,7 @@ class ExplicitNouns(unittest.TestCase):
                     guards = ("@anti@@bio@@tik@o ◆ @on@ ◆ @lig@e ◆ %@antibiotikon@% ◆ "
                               "digitarion ◆ @bakterion@ ◆ @halikeron@a ◆ @antibiotikon@@on@")
                     self.assertEqual(render(guards, fmt), render(guards, fmt, enabled=False))
+                    self.assertEqual(render("@anti@@bio@@tik@o", fmt), "抗生布o")
                     source = "@digitarion@ ◆ @antibiotik@o"
                     custom = labels["digitari"] + "分 ◆ " + labels["antibiotik"] + "o"
                     self.assertEqual(render(source, fmt, enabled=False), custom)

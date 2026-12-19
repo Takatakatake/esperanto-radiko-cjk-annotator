@@ -9,8 +9,8 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 RUBY = re.compile(r'<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>')
 CURRENT = {
-    'antifraz': '反ᴬ句', 'hemion': '驴ᴴ', 'kulan': '驴ᴷᴸ', 'azen': '驴',
-    'kiang': '驴ᴷ', 'anti': '抗ᴬ', 'fraz': '句', 'kronik': '慢',
+    'antifraz': '反ᴬᴺ句', 'hemion': '驴ᴴ', 'kulan': '驴ᴷᴸ', 'azen': '驴',
+    'kiang': '驴ᴷ', 'anti': '反ᴬᴺ', 'fraz': '句', 'kronik': '慢',
     'flot': '舰', 'tradici': '统',
 }
 
@@ -32,7 +32,7 @@ class AntifrazAssignments(unittest.TestCase):
                     continue
                 ordinary = 'replacements_final_list' in group
                 expected = {
-                    'antifraz': [('反ᴬ', 'anti'), ('句', 'fraz')] if ordinary else [('反ᴬ句', 'antifraz')],
+                    'antifraz': [('反ᴬᴺ', 'anti'), ('句', 'fraz')] if ordinary else [('反ᴬᴺ句', 'antifraz')],
                     'hemion': [('驴ᴴ', 'hemion')],
                     'kulan': [('驴ᴷᴸ', 'kulan')],
                 }

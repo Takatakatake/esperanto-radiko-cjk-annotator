@@ -14,16 +14,16 @@ RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>.*?</rt></ruby>")
 class ReviewedReadings(unittest.TestCase):
     def test_readings_and_explicit_boundaries(self):
         cases = {
-            "@anti@@pati@o": "抗ᴬ情o", "@anti@@ciklon@o": "抗ᴬ气旋o",
-            "antipatia": "反ᴬ情a", "antikorpo": "抗ᴬ体o", "rotango": "棕ᴿo",
+            "@anti@@pati@o": "反ᴬᴺ情o", "@anti@@ciklon@o": "反ᴬᴺ气旋o",
+            "antipatia": "反ᴬᴺ情a", "antikorpo": "反ᴬᴺ体o", "rotango": "棕ᴿo",
             "tragopogono": "菊ᵀᴬo", "moteo": "蛾o", "rafino": "精ᴿo",
             "cefalaspidoformaj": "头ᶜ甲o形aj", "cefalaspidomorfoj": "头ᶜ甲o形ᴹoj",
             "@cefalaspidomorf@oj": "头ᶜ甲形ᴹoj", "@cefalaspid@o@morf@oj": "头ᶜ甲o形ᴹoj",
             "%antipatio%": "antipatio", "%@rafi@o%": "@rafi@o",
         }
         for root, label in (
-                ("anticiklon", "反ᴬ气旋"),
-                ("antipati", "反ᴬ情"),
+                ("anticiklon", "反ᴬᴺ气旋"),
+                ("antipati", "反ᴬᴺ情"),
                 ("cefalaspid", "头ᶜ甲"),
                 ("cefalaspidomorf", "头ᶜ甲形ᴹ"),
                 ("piral", "蛾ᴾ"),

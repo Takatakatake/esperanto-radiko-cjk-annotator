@@ -8,11 +8,11 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
-NEW = {"antipod": "反ᴬ足ᴾᴼ", "antitez": "反ᴬ题ᵀᶻ", "antipartikl": "反ᴬ粒ᴾ",
-       "antikorpuskl": "反ᴬ粒ᴷ", "antineŭtrin": "反ᴬ中微子", "antiproton": "反ᴬ质子子ᴼ",
+NEW = {"antipod": "反ᴬᴺ足ᴾᴼ", "antitez": "反ᴬᴺ题ᵀᶻ", "antipartikl": "反ᴬᴺ粒ᴾ",
+       "antikorpuskl": "反ᴬᴺ粒ᴷ", "antineŭtrin": "反ᴬᴺ中微子", "antiproton": "反ᴬᴺ质子子ᴼ",
        "tenebri": "甲ᵀ", "cerambik": "甲ᶜᴿ", "drozofil": "蝇ᴰ", "beladon": "茄ᴮ",
        "atrop": "茄ᴬᵀ", "tang": "摇ᵀ", "alkekeng": "茄ᴬ", "sku": "摇",
-       "kiras": "甲", "muŝ": "蝇", "anti": "抗ᴬ", "danc": "舞", "cetoni": "甲ᶜ"}
+       "kiras": "甲", "muŝ": "蝇", "anti": "反ᴬᴺ", "danc": "舞", "cetoni": "甲ᶜ"}
 TANGO = ("tango", "tangon", "tangoj", "tangojn")
 
 
@@ -38,12 +38,12 @@ class TangTwelveTests(unittest.TestCase):
             payload = json.loads((app / "置換リスト_漢字.json").read_bytes())
             for key, text in lookup(payload, "localized_string", NEW).items():
                 self.assertEqual(pairs(text), [(NEW[key], key)])
-            normal = {"anti" + stem: [("反ᴬ", "anti"), (glyph, stem)]
+            normal = {"anti" + stem: [("反ᴬᴺ", "anti"), (glyph, stem)]
                       for stem, glyph in (("pod", "足ᴾᴼ"), ("tez", "题ᵀᶻ"), ("korpuskl", "粒ᴷ"),
                                           ("partikl", "粒ᴾ"), ("materi", "质ᴹ"), ("neŭtrin", "中微子"))}
             normal.update({
-                "antiproton": [("反ᴬ", "anti"), ("质子", "prot"), ("子ᴼ", "on")],
-                "antineŭtron": [("反ᴬ", "anti"), ("中ᴺᴱ", "neŭtr"), ("子ᴼ", "on")],
+                "antiproton": [("反ᴬᴺ", "anti"), ("质子", "prot"), ("子ᴼ", "on")],
+                "antineŭtron": [("反ᴬᴺ", "anti"), ("中ᴺᴱ", "neŭtr"), ("子ᴼ", "on")],
                 "tangi": [("摇ᵀ", "tang")], "tangado": [("摇ᵀ", "tang"), ("行", "ad")],
                 **{k: [("舞ᵀ", "tang")] for k in TANGO}})
             for key, text in lookup(payload, "final_list", normal).items():

@@ -14,14 +14,14 @@ RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>.*?</rt></ruby>")
 class ReviewedReadings(unittest.TestCase):
     def test_readings_and_explicit_boundaries(self):
         cases = {
-            "@anthelion@": "反ᴬ日ᴴᴱon", "@antistrofon@": "反ᴬ节ˢᵀon",
+            "@anthelion@": "反ᴬ日ᴴᴱon", "@antistrofon@": "反ᴬᴺ节ˢᵀon",
             "@ikonarton@": "像ᴵ艺on", "@IKONAJXO@": "像ᴵ物O", "ikon@art@o": "像ᴵ艺o",
             "ikon@aĵ@o": "像ᴵ物o", "@ikon@arten": "像ᴵ艺en",
-            "@antheli@": "反ᴬ日ᴴᴱ", "@anthelio@": "反ᴬ日ᴴᴱo", "@antistrof@": "反ᴬ节ˢᵀ",
-            "@ant@": "在", "@anti@": "抗ᴬ", "@heli@o": "气ᴴo", "@strof@o": "节ˢᵀo",
-            "@ant@@heli@o": "在气ᴴo", "@anti@@strof@o": "抗ᴬ节ˢᵀo",
-            "antonimo": "反ᴬ名ᴼo", "antifrazio": "反ᴬ句io", "antikorpo": "抗ᴬ体o",
-            "antigeno": "抗ᴬ原ᴳo", "aĉetanto": "买在o", "kantantoj": "唱在oj",
+            "@antheli@": "反ᴬ日ᴴᴱ", "@anthelio@": "反ᴬ日ᴴᴱo", "@antistrof@": "反ᴬᴺ节ˢᵀ",
+            "@ant@": "在", "@anti@": "反ᴬᴺ", "@heli@o": "气ᴴo", "@strof@o": "节ˢᵀo",
+            "@ant@@heli@o": "在气ᴴo", "@anti@@strof@o": "反ᴬᴺ节ˢᵀo",
+            "antonimo": "反ᴬ名ᴼo", "antifrazio": "反ᴬᴺ句io", "antikorpo": "反ᴬᴺ体o",
+            "antigeno": "反ᴬᴺ原ᴳo", "aĉetanto": "买在o", "kantantoj": "唱在oj",
             "@ik@on": "学ᴵon", "ikon": "学ᴵon", "@ik@onarto": "学ᴵon艺o",
             "@ik@onaĵo": "学ᴵon物o", "leksikono": "词典o", "cikonio": "鸟ᶜo",
             "@ikon@o": "像ᴵo", "ikona": "像ᴵa", "ikono": "像ᴵo",
@@ -29,7 +29,7 @@ class ReviewedReadings(unittest.TestCase):
         }
         for root, label in (
                 ("antheli", "反ᴬ日ᴴᴱ"), ("@antheli@", "反ᴬ日ᴴᴱ"),
-                ("antistrof", "反ᴬ节ˢᵀ"), ("@antistrof@", "反ᴬ节ˢᵀ"),
+                ("antistrof", "反ᴬᴺ节ˢᵀ"), ("@antistrof@", "反ᴬᴺ节ˢᵀ"),
                 ("ikonart", "像ᴵ艺"), ("ikonaĵ", "像ᴵ物"), ("ikonajx", "像ᴵ物"),
                 ("@ikon@@art@", "像ᴵ艺"), ("@ikon@@aĵ@", "像ᴵ物"),
                 ("@ikon@art", "像ᴵ艺"), ("@ikon@aĵ", "像ᴵ物")):

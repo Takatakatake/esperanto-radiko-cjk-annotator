@@ -8,12 +8,12 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
-CURRENT = {"telegraf": "远记ᴳ", "anobi": "甲ᴬ", "antinomi": "反ᴬ律ᴺ", "lamn": "鲨ᴸ",
+CURRENT = {"anti": "反ᴬᴺ", "telegraf": "远记ᴳ", "anobi": "甲ᴬ", "antinomi": "反ᴬᴺ律ᴺ", "lamn": "鲨ᴸ",
            "megateri": "巨ᴹᴱ兽ᵀ", "karab": "甲ᴷᴮ", "elafr": "甲ᴱ", "veŝt": "衣ⱽˢ̂"}
-LEGACY = {"telegraf": "报ᵀ", "anobi": "虫ᴬᴺ", "antinomi": "抗律", "lamn": "鱼ᴸᴹ",
+LEGACY = {"anti": "抗ᴬ", "telegraf": "报ᵀ", "anobi": "虫ᴬᴺ", "antinomi": "抗律", "lamn": "鱼ᴸᴹ",
           "megateri": "兽ᴹᴳ", "karab": "虫ᴷᴮ", "elafr": "虫ᴱᶠ", "veŝt": "坎"}
 PRESERVED = {"kiras": "甲", "vest": "衣", "ŝark": "鲨", "mega": "百万ᴹᴳ",
-             "anti": "抗ᴬ", "nomi": "学ᴺ"}
+             "nomi": "学ᴺ"}
 
 
 def select(payload, section, keys):
@@ -42,7 +42,7 @@ class MegateriTests(unittest.TestCase):
                     ordinary = {
                         "megateri": [("巨ᴹᴱ", "mega"), ("兽ᵀ", "teri")],
                         "telegraf": [("远", "tele"), ("记ᴳ", "graf")],
-                        "antinomi": [("反ᴬ" if current else "抗ᴬ", "anti"), ("律ᴺ", "nomi")],
+                        "antinomi": [("反ᴬᴺ" if current else "抗ᴬ", "anti"), ("律ᴺ", "nomi")],
                     }
                     for key in ("karab", "anobi", "elafr", "veŝt", "vest", "kiras", "lamn", "ŝark"):
                         ordinary[key] = [(values[key], key)]
