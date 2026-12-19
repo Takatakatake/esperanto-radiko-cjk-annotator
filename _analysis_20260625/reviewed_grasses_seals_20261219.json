@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "version": "grasses-seals-20261219",
+  "assignments": {
+    "digitari": {
+      "before": "草ᴰᴳ",
+      "after": "禾ᴰ"
+    },
+    "holk": {
+      "before": "草ᴴᴷ",
+      "after": "禾ᴴ"
+    },
+    "cinozur": {
+      "before": "草ᶜᶻ",
+      "after": "禾ᶜ"
+    },
+    "lige": {
+      "before": "草ᴸᴳ",
+      "after": "禾ᴸ"
+    },
+    "alopekur": {
+      "before": "草ᴬᴸᴼᴾ",
+      "after": "禾ᴬᴸ"
+    },
+    "mirmekofag": {
+      "before": "兽ᴹ",
+      "after": "蚁吞"
+    },
+    "haliker": {
+      "before": "兽ᴴᴸ",
+      "after": "海豹ᴴ"
+    },
+    "haliĥer": {
+      "before": "兽ᴴᴴ̂",
+      "after": "海豹ᴴᴴ̂"
+    },
+    "kiti": {
+      "before": "鸟ᴷᵀ",
+      "after": "鸥ᴷ"
+    }
+  },
+  "retained": {
+    "gramine": "禾",
+    "gramin": "禾ᴳᴿ",
+    "gliceri": "禾ᴳᴸ",
+    "agrostid": "禾ᴬ",
+    "fok": "海豹",
+    "mev": "鸥",
+    "lar": "鸥ᴸ",
+    "lig": "结",
+    "formik": "蚁",
+    "glut": "吞",
+    "silikv": "果ˢ",
+    "anti": "抗ᴬ",
+    "antibiotik": "抗ᴬ生ᴮᴼ布ᵀᴷ"
+  },
+  "rationale": {
+    "digitari": "イネ科のメヒシバ属 Digitaria。中国名は马唐属。イネ科を表す禾は穂のある姿を思わせ、ヌカボ属 agrostid と同じ字を使える。",
+    "holk": "シラゲガヤ属 Holcus はイネ科。植物を草と広く示すより、禾で仲間を示すと4画減り、識別子も頭文字 H で足りる。",
+    "cinozur": "イネ科の Cynosurus 属。PIV に同義の hundovosto もある。犬の尾という比喩に頼らず、禾でイネ科を示す。",
+    "lige": "地中海地域のイネ科 Lygeum 属。草本の仲間を穂の形から覚えやすい。lig＋e の副詞は従来どおり结eとする。",
+    "alopekur": "スズメノテッポウ属 Alopecurus はイネ科。以前の狐尾案には草を外す利点が乏しかった。今回は科を示す禾を共用でき、草の9画から5画へ減る。禾ᴬを使う agrostid の読みを守り、次の子音 L を添える。",
+    "mirmekofag": "オオアリクイ属 Myrmecophaga。学名の「アリを食べるもの」を、日本語のアリクイと同じ順で蚁と吞に表す。辞書の一語根を守り、属から科を作る mirmekofagedoj にも同じ表記を使う。",
+    "haliker": "ハイイロアザラシ属 Halichoerus。海で暮らすことと斑紋を思わせる海豹を共用する。無印の海豹は fok に、灰海豹は griz＋fok の組み合わせに残す。",
+    "haliĥer": "PIV で halikero を参照する haliĥero の語根。同じ海豹に H と Ĥ を添え、綴りの違いを保つ。",
+    "kiti": "ミツユビカモメ。中国名は三趾鸥。PIV の定義にあるカモメ mev と鸥を共用し、鳥の形を字の中に残す。"
+  }
+}
