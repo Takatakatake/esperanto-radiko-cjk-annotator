@@ -124,7 +124,16 @@ class ExplicitNounTests(unittest.TestCase):
                                "@gram@ojnz @okt@obro @met@o@j@ @sistol@o %x @di@o y%")
                     def current(text):
                         return convert(text, PURE, True, "current")
-                    self.assertEqual(current(guarded), convert(guarded, PURE, False, "current"))
+                    # In this synthetic dictionary only the marked chemical
+                    # prefix takes its global reading. Ordinary met stays local.
+                    idx = list(EXPECTED).index("met")
+                    baseline = convert(guarded, PURE, False, "current")
+                    self.assertEqual(baseline.count(f"L{idx}ano"), 1)
+                    self.assertEqual(current(guarded), baseline.replace(f"L{idx}ano", f"N{idx}ano"))
+                    self.assertEqual(current("@met@ano"), current("metano"))
+                    for enabled, edition in ((False, "current"), (True, "legacy")):
+                        self.assertEqual(convert("@met@ano", PURE, enabled, edition),
+                                         f"L{idx}ano")
                     self.assertEqual(current("(@Met@o), @met@ ◆ @met@ojn"),
                                      "(置o), " + current("@met@") + " ◆ 置ojn")
             finally:
