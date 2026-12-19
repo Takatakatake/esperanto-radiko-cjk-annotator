@@ -52,6 +52,17 @@ class VenGenerationTests(unittest.TestCase):
         for relative, expected in BEFORE.items():
             path = ROOT / relative; raw = path.read_bytes()
             payload = json.loads(gzip.decompress(raw) if relative.endswith('.gz') else raw)
+            # Roll back only the reviewed chemical-prefix and root changes.
+            # Check their new values before comparing every other byte with
+            # the original ven fingerprint. No frozen file has a rollback.
+            delta = json.loads((ROOT / 'tests/fixtures/pre_chemical_values.json').read_bytes())
+            if relative.endswith('.gz'):
+                self.assertNotIn(relative, delta)
+            for group, pos, spelling, prior, current in delta.get(relative, []):
+                row = payload[group][pos]
+                self.assertNotIn(spelling, FORMS)
+                self.assertEqual(row[:2], [spelling, current], (relative, group, pos))
+                row[1] = prior
             pure = 'pure.json' in relative or '純粋置換' in relative
             restored = {}
             for group, rows in payload.items():
