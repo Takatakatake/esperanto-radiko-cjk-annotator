@@ -106,8 +106,13 @@ class ExplicitNounTests(unittest.TestCase):
                     for enabled, edition, mode in (
                             (False, "current", PURE), (True, "legacy", PURE),
                             (True, "current", RUBY)):
-                        self.assertEqual(convert(source, mode, enabled, edition),
-                                         convert(source, mode, False, edition))
+                        check = source
+                        if mode == RUBY:
+                            # Four reviewed roots now have dedicated whole-stem glosses.
+                            check = " ◆ ".join(f"@{word}@o" for word in EXPECTED
+                                               if word not in rt._ISOLATED_GLOSSES)
+                        self.assertEqual(convert(check, mode, enabled, edition),
+                                         convert(check, mode, False, edition))
                     for ending in ("o", "on", "oj", "ojn"):
                         marked = " ◆ ".join(f"@{word}@{ending}" for word in EXPECTED)
                         expected = " ◆ ".join(label + ending for label in EXPECTED.values())
