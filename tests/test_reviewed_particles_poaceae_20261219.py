@@ -17,7 +17,7 @@ class ParticlesAndPoaceae(unittest.TestCase):
             "idioto": "愚ᴵo", "@idiot@@ism@o": "愚ᴵ主义o", "kutimlingvo": "习语o",
             "zeinojn": "禾ᶻinojn", "@ze@ino": "禾ᶻino", "@zein@o": "禾ᶻino",
             "@zeino@": "禾ᶻino", "@ze@@in@o": "禾ᶻ女o", "kazeino": "凝ino",
-            "krekso": "鸟ᴷˢo", "aero": "气o", "loligo": "鱼ᴸᴸo",
+            "krekso": "秧鸡ᴷo", "aero": "气o", "loligo": "鱼ᴸᴸo",
             "@on@": "分", "@fon@@on@o": "底ᶠᴼ分o", "@mez@@on@o": "中分o",
             "@nukle@@on@o": "核ᴺ分o", "@neŭtr@@on@o": "中ᴺᴱ分o",
             "%idiotismo%": "idiotismo",
