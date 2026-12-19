@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "version": "anti-alignment-20261219",
+  "assignments": {
+    "anti": {
+      "before": "抗ᴬ",
+      "after": "反ᴬᴺ"
+    },
+    "antibiotik": {
+      "before": "抗ᴬ生ᴮᴼ布ᵀᴷ",
+      "after": "反ᴬᴺ生ᴮᴼ素"
+    },
+    "anticiklon": {
+      "before": "反ᴬ气旋",
+      "after": "反ᴬᴺ气旋"
+    },
+    "antifon": {
+      "before": "反ᴬ声ᶠᴼ",
+      "after": "反ᴬᴺ声ᶠᴼ"
+    },
+    "antifraz": {
+      "before": "反ᴬ句",
+      "after": "反ᴬᴺ句"
+    },
+    "antigen": {
+      "before": "抗ᴬ原ᴳ",
+      "after": "反ᴬᴺ原ᴳ"
+    },
+    "antikorp": {
+      "before": "抗ᴬ体",
+      "after": "反ᴬᴺ体"
+    },
+    "antipartikl": {
+      "before": "反ᴬ粒ᴾ",
+      "after": "反ᴬᴺ粒ᴾ"
+    },
+    "antikorpuskl": {
+      "before": "反ᴬ粒ᴷ",
+      "after": "反ᴬᴺ粒ᴷ"
+    },
+    "antineŭtrin": {
+      "before": "反ᴬ中微子",
+      "after": "反ᴬᴺ中微子"
+    },
+    "antinomi": {
+      "before": "反ᴬ律ᴺ",
+      "after": "反ᴬᴺ律ᴺ"
+    },
+    "antipati": {
+      "before": "反ᴬ情",
+      "after": "反ᴬᴺ情"
+    },
+    "antistrof": {
+      "before": "反ᴬ节ˢᵀ",
+      "after": "反ᴬᴺ节ˢᵀ"
+    },
+    "antitez": {
+      "before": "反ᴬ题ᵀᶻ",
+      "after": "反ᴬᴺ题ᵀᶻ"
+    },
+    "antitoksin": {
+      "before": "抗ᴬ毒ᵀᴺ",
+      "after": "反ᴬᴺ毒ᵀᴺ"
+    },
+    "antipod": {
+      "before": "反ᴬ足ᴾᴼ",
+      "after": "反ᴬᴺ足ᴾᴼ"
+    },
+    "antiseps": {
+      "before": "抗ᴬ腐ˢ",
+      "after": "反ᴬᴺ腐ˢ"
+    },
+    "antiproton": {
+      "before": "反ᴬ质子子ᴼ",
+      "after": "反ᴬᴺ质子子ᴼ"
+    }
+  },
+  "retained": {
+    "ant": "在",
+    "antarkt": "反ᴬ极ᴬ",
+    "antonim": "反ᴬ名ᴼ",
+    "antheli": "反ᴬ日ᴴᴱ",
+    "mal": "反",
+    "opon": "反ᴼ",
+    "ironi": "反ᴵ",
+    "kontra": "反ᴷ",
+    "protest": "抗",
+    "protestant": "抗ᴾᴺ",
+    "rezist": "抗ᴿ",
+    "rezistanc": "抗ᴿᴺ",
+    "bio": "生ᴮᴼ",
+    "tik": "布ᵀᴷ",
+    "cinozur": "禾ᶜ",
+    "agrostid": "禾ᴬ"
+  },
+  "rationale": {
+    "anti": "対抗・反対・逆向きを表す接頭辞に「反」を共用する。異形 ant の反ᴬを守り、anti は次の子音 N を添える。無印は mal のまま。",
+    "antibiotik": "抗生物質。反ᴬᴺは anti、生命の生ᴮᴼは bio、素は中国語の抗生素に通じる物質の手掛かり。ここでの tik を布地と解さず、この語に限って素と書く。",
+    "anticiklon": "高気圧。気旋と逆の向きに回ることを反で示し、移動性高気圧でも anti の表記を保つ。",
+    "antifon": "交唱。相手の声に応答する関係を反で表し、音声の声ᶠᴼを残す。",
+    "antifraz": "反語。反対の意味を込めた言い回しを反と句で表し、anti の識別子をそろえる。",
+    "antigen": "抗原。抗体を生じさせるもの。原ᴳの字義を生かし、語頭は抗体と同じ反ᴬᴺにする。",
+    "antikorp": "抗体。日中の既成名である抗体を語釈に残し、体と組み合わせる接頭辞を反ᴬᴺにそろえる。",
+    "antipartikl": "反粒子。対をなす関係を反、粒子を粒ᴾで示す。partikl の識別子を保つ。",
+    "antikorpuskl": "反粒子の旧称。粒ᴷの K で korpuskl を示し、反ᴬᴺは antipartikl と共用する。",
+    "antineŭtrin": "反ニュートリノ。中微子を保ち、反粒子の仲間と同じ反ᴬᴺを使う。",
+    "antinomi": "二律背反。相反する法則を反と律ᴺで示し、anti をほかの語と同じ識別子で読む。",
+    "antipati": "反感、嫌悪。感情を表す情を残し、反感の反を他の anti 系と共用する。",
+    "antistrof": "先の詩節に応じる対の詩節。反で応答関係を表し、節の字と strof の識別子を残す。",
+    "antitez": "反定立、対照法。反と命題を表す题ᵀᶻを組み合わせ、反対を示す anti の識別子をそろえる。",
+    "antitoksin": "抗毒素。毒ᵀᴺは toksin に対応し、毒の作用を抑える側を反ᴬᴺで示す。",
+    "antipod": "対蹠地など。地球の反対側で足が逆向きになる語源のイメージを反と足ᴾᴼに残す。",
+    "antiseps": "防腐、消毒。腐敗に対抗する意味を反と腐ˢで示す。医学用語でも anti の読みを統一する。",
+    "antiproton": "反陽子。質を表す部分と粒子の接尾要素を含む质子子ᴼを保ち、反だけに anti の識別子を付ける。"
+  }
+}

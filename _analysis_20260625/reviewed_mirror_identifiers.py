@@ -5,6 +5,7 @@ historical generation snapshots. Existing alternate senses are explicit.
 """
 import argparse,csv,hashlib,json,re,subprocess,sys
 from pathlib import Path
+from reviewed_anti_alignment_20261219 import VALUES as ANTI_ALIGNMENT_REVIEW
 from reviewed_grasses_seals_20261219 import VALUES as GRASSES_SEALS_REVIEW
 from reviewed_aircraft_finches_20261218 import VALUES as AIRCRAFT_FINCHES_REVIEW
 from reviewed_wings_birds_20261218 import VALUES as WINGS_BIRDS_REVIEW
@@ -78,6 +79,7 @@ LATER_WHOLE_ROOT_DISPLAYS = {
     "antinomi": MEGATHERIUM_REVIEW["antinomi"]["after"],
     "antifraz": ANTIPHRASIS_REVIEW["antifraz"]["after"],
     "biont": BIONT_REVIEW["biont"]["after"],
+    **{key: value["after"] for key, value in ANTI_ALIGNMENT_REVIEW.items()},
 }
 
 def is_current_reviewed_value(root,value):
