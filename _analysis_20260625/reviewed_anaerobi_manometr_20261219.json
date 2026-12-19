@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "version": "anaerobi-manometr-20261219",
+  "assignments": {
+    "anaerobi": {
+      "before": "无气生",
+      "after": "无ᴬ气生ᴮᴵ"
+    },
+    "arkiteŭt": {
+      "before": "贝ᴬᴿ",
+      "after": "鱼ᴬᴿᴷ"
+    },
+    "kokotraŭst": {
+      "before": "鸟ᴷᴷ",
+      "after": "雀ᴷᴷ"
+    },
+    "gip": {
+      "before": "鸟ᴳᴾ",
+      "after": "鹰ᴳᴾ"
+    },
+    "brunfelsi": {
+      "before": "木ᴮᶠ",
+      "after": "茄ᴮᴿ"
+    },
+    "cestr": {
+      "before": "木ᶜˢ",
+      "after": "茄ᶜ"
+    },
+    "meteorism": {
+      "before": "陨主义",
+      "after": "鼓肠"
+    },
+    "kuret": {
+      "before": "刮匙",
+      "after": "刮勺"
+    },
+    "manometr": {
+      "before": "压计",
+      "after": "压ᴹᴺ计ᴹ"
+    }
+  },
+  "retained": {
+    "akantias": "鲨ᴬ",
+    "anarik": "鱼ᴬᴿ",
+    "kalmar": "鱼ᴷᴹ",
+    "lolig": "鱼ᴸᴸ",
+    "gipaet": "鹰ᴳ",
+    "kanari": "雀ᴷ",
+    "beladon": "茄ᴮ",
+    "atrop": "茄ᴬᵀ",
+    "anoksi": "无ᴬ氧",
+    "aerobi": "气生ᴮᴵ",
+    "man": "手",
+    "markot": "压ᴹ",
+    "prem": "压",
+    "tensimetr": "压ᵀ计ᴹ",
+    "termometr": "热ᵀ计ᴹ",
+    "ism": "主义",
+    "meteor": "陨",
+    "kuler": "勺",
+    "skrap": "刮",
+    "tambur": "鼓",
+    "kolbas": "肠",
+    "idiotism": "习语",
+    "krek": "鸭ᴷᴷ"
+  },
+  "rationale": {
+    "anaerobi": "嫌気性の。否定を表す无ᴬと、aerobi の气生ᴮᴵを合わせる。通常の無気生の語形では n と o が残るため、逆変換でも n を重ねずに復元する。",
+    "arkiteŭt": "ダイオウイカ属。中国名「大王魷魚」の魚から連想でき、kalmar と lolig と共用できる。鱼ᴬᴿ は anarik、鱼ᴬᴷ は akantias の旧表記なので三文字の ᴬᴿᴷ で区別する。",
+    "kokotraŭst": "シメ属。アトリ科の仲間を雀で示し、代表種の中国名「锡嘴雀」と結びつける。kanari の雀ᴷを保ち、二つの k を使う。",
+    "gip": "タカ科のハゲワシの一属 Gyps。鳥一般よりも分類を思い出しやすい鹰を使い、ヒゲワシ gipaet＝鹰ᴳ と区別する。",
+    "brunfelsi": "バンマツリ属。ナス科であることを示す茄を既存の植物名と共有する。茄ᴮ は beladon。語頭の br で区別する。",
+    "cestr": "ヤコウボクなどを含む Cestrum 属。木本であることよりもナス科の共通性を重視し、空いている茄ᶜを使う。",
+    "meteorism": "鼓腸。ギリシャ語にある「膨れ」の意と腸という部位を表す。流星や思想の連想を避け、学習用の区切りを保ったままこの語に限って鼓肠と書く。",
+    "kuret": "鋭匙。刮はかき取る働き、勺はさじの形。中国の医療機器目録に併記される刮勺を使えば kuler の勺を共用でき、専用字の匙が減る。",
+    "manometr": "圧力計。mano- は圧力に関わる結合形で、手の意味とは由来が異なる。対象を压ᴹᴺ、計器を计ᴹとし、通常形の連結母音 o を残す。压ᴹ は markot。"
+  }
+}
