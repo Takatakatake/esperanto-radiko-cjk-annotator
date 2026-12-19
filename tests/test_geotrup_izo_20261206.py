@@ -24,7 +24,7 @@ class GeotrupAndIso(unittest.TestCase):
         ordinary = {
             "geotrup": [("甲ᴳ", "geotrup")],
             "geotruped": [("甲ᴳ", "geotrup"), ("科ᴱ", "ed")],
-            "izopropil": [("等ᴵ", "izo"), ("丙", "prop"), ("基", "il")],
+            "izopropil": [("等ᴵ", "izo"), ("丙ᴾᴿ", "prop"), ("基", "il")],
             "izoleŭcin": [("等ᴵ", "izo"), ("亮ᴸ", "leŭcin")],
             "metastabil": [("超ᴹ", "meta"), ("稳", "stabil")],
             "kalmar": [("鱼ᴷᴹ", "kalmar")],
