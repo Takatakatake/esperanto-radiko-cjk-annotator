@@ -58,7 +58,15 @@ class KokolitFour(unittest.TestCase):
             if end != "o":
                 cases["@baŝ" + end + "@"] = "baŝ" + end
         cases.update({"@baŝo@": "蕉ᴮˢ̂", "@baŝo@n": "蕉ᴮˢ̂n", "@trap@ano": "trap员o",
-                      "spamo": "垃圾o", "rombo": "菱o", "banano": "蕉o"})
+                      "spamo": "废ˢo", "rombo": "菱o", "banano": "蕉o"})
+        for root, expected in {"kopaiv": "脂ᴷⱽ", "kopaivarb": "脂ᴷⱽ树", "kopaivuj": "脂ᴷⱽ器",
+                               "spam": "废ˢ", "spamist": "废ˢ家"}.items():
+            for end in ("o", "oj", "on", "ojn"):
+                for form in (root + end, f"@{root}@{end}", f"@{root}{end}@"):
+                    cases[form] = expected + end
+        cases.update({"@iz@": "化", "@kopaiv@ujo": "脂ᴷⱽ器o",
+                      "@kopaiv@@uj@o": "脂ᴷⱽ器o", "@spam@@ist@o": "废ˢ家o",
+                      "%kopaivo%": "kopaivo", "%spamo%": "spamo"})
         for stem, label in {**APPROVED, "kokolitul": "粒石ᴸᵀ者",
                             "anakardiac": "腰果ᴬᴺ科ᴬ"}.items():
             for end in ("o", "on", "oj", "ojn", "a", "aj", "an", "ajn", "e", "en"):
@@ -78,7 +86,14 @@ class KokolitFour(unittest.TestCase):
     def test_language_and_boundaries(self):
         spec = ROOT / "_analysis_20260625" / "reviewed_kokolit_four_20261220.json"
         for lang, notes in json.loads(spec.read_bytes())["glosses"].items():
-            words = {}
+            resin, spam, worker, container, iz = {
+                "JA": ("コパイバ", "スパム", "従事者", "入れ物", "化"),
+                "ZH": ("古巴香胶", "垃圾邮件", "从事者", "容器", "化"),
+                "KO": ("코파이바", "스팸", "종사자", "그릇", "화"),
+            }[lang]
+            words = {"@spamon@": [spam], "spamistojn": [spam, worker],
+                     "@kopaivujon@": [resin, container], "@kopaiv@ujo": [resin, container],
+                     "@iz@": [iz]}
             for root in ("kokolit", "anakardi", "trap", "Trap", "baŝo", "Baŝo"):
                 for end in ("o", "on", "oj", "ojn"):
                     for word in (root + end, f"@{root}@{end}", f"@{root}{end}@"):
