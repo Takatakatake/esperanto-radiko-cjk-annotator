@@ -549,6 +549,7 @@ from reviewed_kokolit_four_20261220 import migrate_root_map as migrate_kokolit_f
 from reviewed_trap_two_20261220 import migrate_root_map as migrate_trap_two_20261220_roots, migrate_word_pairs as migrate_trap_two_20261220_words
 from reviewed_resin_iz_20261220 import migrate_root_map as migrate_resin_iz_20261220_roots, migrate_word_pairs as migrate_resin_iz_20261220_words
 from reviewed_pod_optics_20261220 import migrate_root_map as migrate_pod_optics_20261220_roots, migrate_word_pairs as migrate_pod_optics_20261220_words
+from reviewed_but_simpati_20261220 import migrate_root_map as migrate_but_simpati_20261220_roots, migrate_word_pairs as migrate_but_simpati_20261220_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -615,6 +616,7 @@ authority = migrate_kokolit_four_20261220_roots(authority)
 authority = migrate_trap_two_20261220_roots(authority)
 authority = migrate_resin_iz_20261220_roots(authority)
 authority = migrate_pod_optics_20261220_roots(authority)
+authority = migrate_but_simpati_20261220_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -681,6 +683,7 @@ wk_new = migrate_kokolit_four_20261220_words(wk_new)
 wk_new = migrate_trap_two_20261220_words(wk_new)
 wk_new = migrate_resin_iz_20261220_words(wk_new)
 wk_new = migrate_pod_optics_20261220_words(wk_new)
+wk_new = migrate_but_simpati_20261220_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv

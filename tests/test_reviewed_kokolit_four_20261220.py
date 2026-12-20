@@ -74,9 +74,12 @@ class KokolitFour(unittest.TestCase):
                 for form in (root + end, f"@{root}@{end}", f"@{root}{end}@"):
                     cases[form] = expected + end
         cases.update({"@dipterokarp@acoj": "二ᴰᴵ翅果科ᴬoj", "traganta gumo": "胶ᵀa 胶ᴳᴹo",
-                      "simpatia": "亲ˢa", "robinio": "木ᴿᴵo", "sarako": "木ˢᴿo",
+                      "simpatia": "共ˢ情a", "robinio": "木ᴿᴵo", "sarako": "木ˢᴿo",
                       "%traganto%": "traganto"})
-        for stem, label in {**APPROVED, "kokolitul": "粒石ᴸᵀ者",
+        cases.update({"simpatie via": "共ˢ情e 你a", "@simpati@@on@": "共ˢ情分",
+                      "%simpatio%": "simpatio"})
+        for stem, label in {**APPROVED, "simpati": "共ˢ情", "malsimpati": "反共ˢ情",
+                            "simpatiant": "共ˢ情在", "malsimpatiant": "反共ˢ情在", "kokolitul": "粒石ᴸᵀ者",
                             "anakardiac": "腰果ᴬᴺ科ᴬ"}.items():
             for end in ("o", "on", "oj", "ojn", "a", "aj", "an", "ajn", "e", "en"):
                 for form in (stem + end, f"@{stem}@{end}", f"@{stem}{end}@"):
@@ -117,6 +120,17 @@ class KokolitFour(unittest.TestCase):
             for word in ("trapano", "@trapano@", "@trap@ano"):
                 words[word] = [notes["Trap"]]
             anti = {"JA": "正反対", "ZH": "反", "KO": "반대"}[lang]
+            empathy, active, fraction = {
+                "JA": ("共感", "能動;継続", "分数"),
+                "ZH": ("共鸣", "现分词", "分之一"),
+                "KO": ("공감", "~는 중인", "분수"),
+            }[lang]
+            words["@simpati@@on@"] = [empathy, fraction]
+            for end in ("on", "an"):
+                words[f"@simpati{end}@"] = [empathy]
+                words[f"@malsimpati{end}@"] = [anti, empathy]
+                words[f"@simpatiant{end}@"] = [empathy, active]
+                words[f"@malsimpatiant{end}@"] = [anti, empathy, active]
             words["malklimatizi"] = [anti, *notes["klimat/iz"]]
             words["malaklimatizi"] = [anti, *notes["a/klimat/iz"]]
             app = ROOT / ("Esperanto-Kanji-Ruby-" + lang)

@@ -40,6 +40,10 @@ def cases():
         "butana": "丁ana", "@but@ana": "丁ana", "@butan@a": "丁ana",
         "Butano": "Butano", "@Butano@": "Butano", "@Butan@o": "Butano",
         "@But@ano": "丁ano", "@BUT@ANO": "丁ANO", "BUTANO": "BUTANO",
+        "buton": "培on", "@buton@": "扣", "@but@on": "培on", "@buton@o": "扣o",
+        "Butanano": "Butan员o", "Butananoj": "Butan员oj", "Butananojn": "Butan员ojn",
+        "@Butan@ano": "Butan员o", "@Butan@@an@on": "Butan员on", "@Butanano@": "Butan员o",
+        "%Butanano%": "Butanano", "%butilaj%": "butilaj", "%buton%": "buton",
         "butono": "扣o", "butero": "黄油o", "butiko": "店o", "buteo": "鹰ᴮo",
         "%butano%": "butano", "%@but@o%": "@but@o", "%butilo%": "butilo",
     }
@@ -60,6 +64,10 @@ def cases():
             table[f"@{stem}@{end}"] = table[word.replace("but", "@but@")] = result + end
         table["@butan@ol" + end] = "丁anol" + end
         table["@but@@il@" + end] = "培具" + end
+    for end in ("a", "aj", "an", "ajn"):
+        for stem in ("butil", "@butil@", "@but@il", "@but@@il@"):
+            table[stem + end] = "培具" + end
+        table["@butil" + end + "@"] = "培具" + end
     return table
 
 
@@ -95,6 +103,12 @@ class ButSenses(unittest.TestCase):
                         target = expected[src] if mode != GLOSS else (
                             src[1:-1] if src.startswith("%") else src.replace("@", ""))
                         self.assertEqual(visible, target, (lang, mode, src))
+                    mixed = run("butilaj alkoholoj, butilaj. @but@@il@a klorido. butila acetato")
+                    if mode != GLOSS:
+                        shown = RUBY.sub(r"\1", mixed).replace("&nbsp;", " ")
+                        self.assertEqual(shown.split()[:3:2], ["丁基aj", "培具aj."])
+                        self.assertIn("培具a ", shown)
+                        self.assertIn("丁基a ", shown)
                     if mode == GLOSS:
                         carbon, soil, tool, gas, country = notes
                         for term in ("@but@", "but"):
@@ -107,6 +121,11 @@ class ButSenses(unittest.TestCase):
                             self.assertIn(gas, actual[term])
                             self.assertNotIn(soil, actual[term])
                         self.assertIn(country, actual["Butano"])
+                        self.assertIn(country, actual["Butanano"])
+                        self.assertIn(tool, actual["butilaj"])
+                        self.assertIn(soil, actual["buton"])
+                        self.assertNotIn(soil, actual["@buton@"])
+                        self.assertIn({"JA": "ブチル基", "ZH": "丁基", "KO": "뷰틸기"}[lang], mixed)
                     if mode == PURE:
                         self.assertEqual(run("butas", extra=[("butas", "manual", "$9100021$")]), "manual")
                         # Old and custom rules continue to govern these contexts.
