@@ -12,7 +12,8 @@ class IsolatedRoots(unittest.TestCase):
             engine = importlib.util.module_from_spec(spec)
             spec.loader.exec_module(engine)
             known = engine._ISOLATED_ROOTS
-            self.assertEqual(len(known), 24)
+            self.assertEqual(len(known), 25)
+            self.assertIn("otus", known)
             self.assertLessEqual(known, engine._MARKED_NOUN_ROOTS)
             labels, _ = engine._explicit_canonical_assignment_data(known)
             roots = sorted(known | {"di", "met", "tetra", "tujon", "milion", "anon", "aloj"}, key=lambda r: (-len(r), r))

@@ -68,17 +68,34 @@ class KokolitFour(unittest.TestCase):
                       "@kopaiv@@uj@o": "脂ᴷⱽ器o", "@spam@@ist@o": "废ˢ家o",
                       "%kopaivo%": "kopaivo", "%spamo%": "spamo"})
         # The new letters reuse the original root boundary, including @...on@.
-        pod_optics = {'pterokarp': '翅果', 'dipterokarp': '二ᴰᴵ翅果', 'tragant': '胶ᵀ', 'monokl': '单镜', 'binokl': '二ᴮ镜', 'kopaifer': '豆ᴷᴾ', 'karagan': '豆ᴷᴳ', 'himene': '豆ᴴᴹ', 'sparti': '豆ˢᴾ', 'cercid': '豆ᶜᴿ', 'delonik': '豆ᴰᴸ', 'eritren': '豆ᴱ', 'kolute': '豆ᴷᴼ', 'sofor': '豆ˢᶠ'}
+        pod_optics = {'pterokarp': '翅果', 'dipterokarp': '二ᴰᴵ翅果', 'tragant': '胶ᵀ', 'monokl': '单镜', 'binokl': '二ᴮ镜', 'kopaifer': '豆ᴷᴾ', 'karagan': '豆ᴷᴳ', 'himene': '豆ᴴᴹ', 'sparti': '木ˢᴬ', 'cercid': '木ᶜᴿ', 'delonik': '豆ᴰᴸ', 'eritren': '豆ᴱ', 'kolute': '木ᴷᴼ', 'sofor': '豆ˢᶠ'}
         for root, expected in {**pod_optics, "dipterokarpac": "二ᴰᴵ翅果科ᴬ"}.items():
             for end in ("o", "oj", "on", "ojn"):
                 for form in (root + end, f"@{root}@{end}", f"@{root}{end}@"):
                     cases[form] = expected + end
         cases.update({"@dipterokarp@acoj": "二ᴰᴵ翅果科ᴬoj", "traganta gumo": "胶ᵀa 胶ᴳᴹo",
-                      "simpatia": "共ˢ情a", "robinio": "木ᴿᴵo", "sarako": "木ˢᴿo",
+                      "simpatia": "共ˢ情a", "robinio": "豆ᴿo", "sarako": "豆ˢᴿo",
                       "%traganto%": "traganto"})
         cases.update({"simpatie via": "共ˢ情e 你a", "@simpati@@on@": "共ˢ情分",
                       "%simpatio%": "simpatio"})
-        for stem, label in {**APPROVED, "simpati": "共ˢ情", "malsimpati": "反共ˢ情",
+        seeds_and_owls = {
+            "koturn": "野鸡ᴷ", "pronom": "代名", "unison": "同声", "cinamom": "桂ᶜ",
+            "agrikultur": "农耕", "agrikulturist": "农耕家", "anagir": "豆ᴬᴳ",
+            "sarak": "豆ˢᴿ", "robini": "豆ᴿ", "sparti": "木ˢᴬ", "cercid": "木ᶜᴿ",
+            "kolute": "木ᴷᴼ", "strig": "枭", "otus": "枭ᴼ", "nikte": "枭ᴺᴷ", "noktu": "枭ᴺ",
+            "striged": "枭科ᴱ", "strigoform": "枭o形", "neĝostrig": "雪o枭",
+            "orelstrig": "耳枭", "turstrig": "塔枭", "tufostrig": "丛o枭",
+        }
+        cases.update({
+            "otus": "待us", "@otus@": "枭ᴼ", "noktu": "夜u", "@noktu@": "枭ᴺ",
+            "@strig@edoj": "枭科ᴱoj", "@strig@oformaj": "枭o形aj", "@negxostrigon@": "雪o枭on",
+            "@neĝ@o@strig@o": "雪o枭o", "@koturn@@on@": "野鸡ᴷ分", "%nikteo%": "nikteo",
+            "niktereŭto": "犬ᴺo", "nokturno": "夜曲o", "striglo": "刷ˢo",
+            "persona pronomo": "人ᴾa 代名o", "@pro@@nom@o": "因ᴾ名o", "agrokulturo": "农o耕o",
+            "agrikultura ekonomio": "农耕a 经济o", "@agrikultur@isto": "农耕家o",
+            "cinamo": "桂o", "laŭro": "桂ᴸo", "kamforo": "樟o", "homofono": "同ᴴ声ᶠᴼo",
+        })
+        for stem, label in {**APPROVED, **seeds_and_owls, "simpati": "共ˢ情", "malsimpati": "反共ˢ情",
                             "simpatiant": "共ˢ情在", "malsimpatiant": "反共ˢ情在", "kokolitul": "粒石ᴸᵀ者",
                             "anakardiac": "腰果ᴬᴺ科ᴬ"}.items():
             for end in ("o", "on", "oj", "ojn", "a", "aj", "an", "ajn", "e", "en"):
@@ -125,6 +142,16 @@ class KokolitFour(unittest.TestCase):
                 "ZH": ("共鸣", "现分词", "分之一"),
                 "KO": ("공감", "~는 중인", "분수"),
             }[lang]
+            owl, quail, snow, family, otus = {
+                "JA": ("[鳥]フクロウ", "[鳥]ウズラ", "[気]雪", "科", "ミミズク"),
+                "ZH": ("猫头鹰", "鹌鹑", "雪", "科", "角鸮"),
+                "KO": ("올빼미", "메추라기", "눈", "과", "소쩍새"),
+            }[lang]
+            words.update({
+                "@strigedoj@": [owl, family], "@strig@edoj": [owl, family],
+                "@neĝostrigon@": [snow, owl], "@koturnon@": [quail],
+                "@otuso@": [otus], "@otusan@": [otus], "@koturn@@on@": [quail, fraction],
+            })
             words["@simpati@@on@"] = [empathy, fraction]
             for end in ("on", "an"):
                 words[f"@simpati{end}@"] = [empathy]
