@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "history": [
+    "klimatizi など空調を指す語は独立語根の调ᴷを用い、元の見出しの klimat と iz の分解は残す。気候順化の aklimatizi は学習者版で a气候化i、@aklimatiz@i は气候化i。a は否定を示す无にしない。",
+    "spam の短縮は保留。trap と baŝo は植物と修道会・人名との区別があるため、割り当てを変えず、検索の説明に両方を残す。"
+  ],
+  "date": "2026-12-20",
+  "version": "kokolit-four-20261220",
+  "assignments": {
+    "kokolit": {
+      "before": "颗石",
+      "after": "粒石ᴸᵀ"
+    },
+    "anakardi": {
+      "before": "木ᴬᴺᴬᴷ",
+      "after": "腰果ᴬᴺ"
+    },
+    "baŭhini": {
+      "before": "木ᴮᵁ̆",
+      "after": "豆ᴮ"
+    },
+    "der": {
+      "before": "木ᴰ",
+      "after": "豆ᴰᴿ"
+    }
+  },
+  "retained": {
+    "er": "粒",
+    "ceratoni": "角豆ᶜ",
+    "mangifer": "芒果ᴹᶠ",
+    "lit": "床",
+    "trap": "草ᵀᴾ",
+    "baŝo": "草ᴮˢ̂",
+    "klimatiz": "调ᴷ",
+    "fab": "豆",
+    "kampeĉ": "豆ᴷᴹ",
+    "desmodi": "豆ᴰ",
+    "vistari": "豆ⱽ",
+    "klimat": "气候",
+    "latir": "豆ᴸᵀ",
+    "akaĵu": "腰果",
+    "karob": "角豆",
+    "mang": "芒果",
+    "spam": "垃圾",
+    "aklimatiz": "气候化",
+    "kuriterapi": "kuri疗",
+    "megalit": "巨ᴹᴱ石ᴸᵀ",
+    "pizolit": "豌石ᴸᵀ",
+    "trilobit": "三叶ᴸ虫"
+  },
+  "rationale": {
+    "kokolit": "円石藻の一属と石灰質の小板。語源の粒と石を表し、pizolit と同じ石ᴸᵀを引き継ぐ。粒はこの語のための意味上の対応で、個別の印を増やさない。颗をほかの語根で使わず、粒の共用で3画と1字種を減らせる。",
+    "anakardi": "カシューナットノキ属。中国語の腰果属と実の形を手掛かりにする。mang と mangifer のように、実の akaĵu は腰果のまま、属にはᴬᴺを付ける。科の名称はウルシ科。",
+    "baŭhini": "ハカマカズラ属 Bauhinia はマメ科。木やつる植物の仲間を、フジの vistari などと同じ豆で示す。識別子はᴮに短縮。",
+    "der": "デリス属 Derris はマメ科。さやと植物の分類を思い出しやすい豆を使い、既存の desmodi＝豆ᴰと区別する。"
+  },
+  "glosses": {
+    "JA": {
+      "trap": "ヒシ属",
+      "Trap": "トラピスト",
+      "baŝo": "バショウ",
+      "Baŝo": "松尾芭蕉",
+      "kuri/terapi": [
+        "キュリー",
+        "療法"
+      ],
+      "klimat/iz": [
+        "空気",
+        "調節"
+      ],
+      "a/klimat/iz": [
+        "気候",
+        "順化"
+      ],
+      "kokolit": "円石藻・円石",
+      "anakardi": "カシューナットノキ属"
+    },
+    "ZH": {
+      "trap": "菱属",
+      "Trap": "特拉普派",
+      "baŝo": "芭蕉",
+      "Baŝo": "松尾芭蕉",
+      "kuri/terapi": [
+        "居里",
+        "疗法"
+      ],
+      "klimat/iz": [
+        "空气",
+        "调节"
+      ],
+      "a/klimat/iz": [
+        "气候",
+        "适应"
+      ],
+      "kokolit": "颗石藻·颗石",
+      "anakardi": "腰果属"
+    },
+    "KO": {
+      "trap": "마름속",
+      "Trap": "트라피스트",
+      "baŝo": "파초",
+      "Baŝo": "마쓰오 바쇼",
+      "kuri/terapi": [
+        "퀴리",
+        "요법"
+      ],
+      "klimat/iz": [
+        "공기",
+        "조절"
+      ],
+      "a/klimat/iz": [
+        "기후",
+        "순응"
+      ],
+      "kokolit": "코콜리스",
+      "anakardi": "캐슈나무속"
+    }
+  },
+  "references": {
+    "円石": "https://www.collinsdictionary.com/dictionary/english/coccolith",
+    "腰果属": "https://www.iplant.cn/z/frps/25562",
+    "Bauhinia": "https://powo.science.kew.org/taxon/327181-2",
+    "Derris": "https://powo.science.kew.org/taxon/331547-2"
+  }
+}
