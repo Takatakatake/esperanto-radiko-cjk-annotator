@@ -62,6 +62,18 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             csv_bytes = replace_checked(csv_bytes, f"{root},{gloss}\n", "", 1)
         csv_bytes = replace_checked(csv_bytes, "krakt,アカオカケス属（古）\n",
                                     "krakt,ペリソレウス属\n", 1)
+        # The latest four Japanese glosses have separate download and
+        # running-text senses. The two homographs list both senses in CSV.
+        # Each tuple is root, previous, current in text, current in CSV, pair count.
+        botanical = (
+            ("kokolit", "円石", "円石藻・円石", "円石藻・円石", 2),  # kokolit and kokolit/ul
+            ("anakardi", "カシューナット", "カシューナットノキ属", "カシューナットノキ属", 1),
+            ("trap", "トラピスト", "ヒシ属", "ヒシ属・トラピスト", 1),
+            ("baŝo", "芭蕉", "バショウ", "バショウ・松尾芭蕉", 1),
+        )
+        for root, previous, _, csv_gloss, _ in botanical:
+            csv_bytes = replace_checked(csv_bytes, f"{root},{csv_gloss}\n",
+                                        f"{root},{previous}\n", 1)
         self.assertEqual(csv_bytes, (legacy / "ruby.csv").read_bytes())
 
         words = (data / "word_anno.json").read_bytes()
@@ -84,6 +96,8 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             words = replace_checked(words, ", " + entry, "", 1)
         words = replace_checked(words, pair("krakt", "アカオカケス属（古）"),
                                 pair("krakt", "ペリソレウス属"), 1)
+        for root, previous, text_gloss, _, count in botanical:
+            words = replace_checked(words, pair(root, text_gloss), pair(root, previous), count)
         self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
 
         payload = (data / "置換リスト_ルビ.json").read_bytes()
@@ -137,4 +151,20 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             ("KRAKT", "XS_S", "アカオカケス属（古）", "S_S", "ペリソレウス属"),
         ):
             payload = replace_checked(payload, atom(root, size, gloss), atom(root, old_size, old_gloss), 6)
+        # Ordinary Trapo and trapano keep their previous sense. Only the
+        # lowercase plant changed. Capitalized Baŝoo now names the poet.
+        for root, size, gloss, old_size, old_gloss, count in (
+            ("kokolit", "S_S", "円石藻・円石", "XXL_L", "円石", 3),
+            ("Kokolit", "S_S", "円石藻・円石", "XXL_L", "円石", 3),
+            ("KOKOLIT", "L_L", "円石藻・円石", "XXL_L", "円石", 3),
+            ("anakardi", "XS_S", "カシューナットノキ属", "S_S", "カシューナット", 3),
+            ("Anakardi", "XS_S", "カシューナットノキ属", "M_M", "カシューナット", 2),
+            ("ANAKARDI", "S_S", "カシューナットノキ属", "L_L", "カシューナット", 2),
+            ("trap", "M_M", "ヒシ属", "XS_S", "トラピスト", 4),
+            ("baŝo", "S_S", "バショウ", "XXL_L", "芭蕉", 4),
+            ("Baŝo", "M_M", "松尾芭蕉", "XXL_L", "芭蕉", 4),
+            ("BAŜO", "L_L", "松尾芭蕉", "XXL_L", "芭蕉", 4),
+        ):
+            payload = replace_checked(payload, atom(root, size, gloss),
+                                      atom(root, old_size, old_gloss), count)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))
