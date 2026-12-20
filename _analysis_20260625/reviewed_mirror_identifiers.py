@@ -8,6 +8,7 @@ from pathlib import Path
 from reviewed_anaerobi_manometr_20261219 import VALUES as ANAEROBI_MANOMETR_REVIEW
 from reviewed_bonvol_five_20261219 import VALUES as BONVOL_FIVE_REVIEW
 from reviewed_chemistry_ten_20261219 import VALUES as CHEMISTRY_TEN_REVIEW
+from reviewed_rhino_six_20261220 import VALUES as RHINO_REVIEW
 from reviewed_antlion_four_20261220 import VALUES as ANTLION_REVIEW
 from reviewed_ortografi_seven_20261220 import VALUES as ORTOGRAFI_REVIEW
 from reviewed_particles_poaceae_20261219 import VALUES as PARTICLES_POACEAE_REVIEW
@@ -85,6 +86,7 @@ LATER_WHOLE_ROOT_DISPLAYS = {
     "antinomi": MEGATHERIUM_REVIEW["antinomi"]["after"],
     "antifraz": ANTIPHRASIS_REVIEW["antifraz"]["after"],
     "biont": BIONT_REVIEW["biont"]["after"],
+    **{key: value["after"] for key, value in RHINO_REVIEW.items()},
     **{key: value["after"] for key, value in ANTLION_REVIEW.items()},
     **{key: value["after"] for key, value in ORTOGRAFI_REVIEW.items()},
     **{key: value["after"] for key, value in CHEMISTRY_TEN_REVIEW.items()},

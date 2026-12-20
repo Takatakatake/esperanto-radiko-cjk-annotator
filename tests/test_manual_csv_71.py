@@ -54,6 +54,12 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'nucifrag': ('鸟ᴺᶜ', '鸦ᴺ'),
+    'perisore': ('鸟ᴾˢ', '鸦ᴾ'),
+    'pirokorak': ('鸟ᴾᴵ', '鸦ᴾᴷ'),
+    'krakt': ('鸟ᴷᴿᴬ', '鸦ᴷᴷ'),
+    'kameciparis': ('木ᴷᴬᴹᴱ', '柏ᴷᴹ'),
+    'gastronomi': ('烹ᴳ', '胃ᴳ学ᴺ'),
     'goliat': ('虫ᴳᴸ', '甲ᴳᴸ'),
     'partenocis': ('草ᴾᴬᴿᵀ', '葡ᴾ'),
     'mirmeleon': ('虫ᴹᴿ', '蚁狮'),

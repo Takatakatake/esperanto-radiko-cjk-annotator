@@ -156,6 +156,7 @@ from reviewed_bonvol_five_20261219 import migrate_payload as migrate_bonvol_five
 from reviewed_chemistry_ten_20261219 import migrate_payload as migrate_chemistry_ten_20261219_payload, migrate_csv as migrate_chemistry_ten_20261219_csv, migrate_word_pairs as migrate_chemistry_ten_20261219_words
 from reviewed_ortografi_seven_20261220 import migrate_payload as migrate_ortografi_seven_20261220_payload, migrate_csv as migrate_ortografi_seven_20261220_csv, migrate_word_pairs as migrate_ortografi_seven_20261220_words
 from reviewed_antlion_four_20261220 import migrate_payload as migrate_antlion_four_20261220_payload, migrate_csv as migrate_antlion_four_20261220_csv, migrate_word_pairs as migrate_antlion_four_20261220_words
+from reviewed_rhino_six_20261220 import migrate_payload as migrate_rhino_six_20261220_payload, migrate_csv as migrate_rhino_six_20261220_csv, migrate_word_pairs as migrate_rhino_six_20261220_words
 from reviewed_ligatur_20261031 import migrate_payload as migrate_ligatur_payload, migrate_csv as migrate_ligatur_csv, migrate_word_pairs as migrate_ligatur_words
 from reviewed_fuz_20261029 import migrate_payload as migrate_fuz_payload, migrate_csv as migrate_fuz_csv, migrate_word_pairs as migrate_fuz_words
 from reviewed_stal import migrate_payload as migrate_stal_payload, migrate_csv as migrate_stal_csv, migrate_word_pairs as migrate_stal_words
@@ -361,6 +362,7 @@ word_kanji = migrate_bonvol_five_20261219_words(word_kanji)
 word_kanji = migrate_chemistry_ten_20261219_words(word_kanji)
 word_kanji = migrate_ortografi_seven_20261220_words(word_kanji)
 word_kanji = migrate_antlion_four_20261220_words(word_kanji)
+word_kanji = migrate_rhino_six_20261220_words(word_kanji)
 print(f"word_kanji {len(word_kanji)}語形 / FMT={FMT}")
 
 # 漢字化「偽分解」(ユーザー方針: 注釈ルビ=コーパス準拠で一体, 漢字=マスター準拠で分解)。
@@ -602,6 +604,8 @@ def process(key, write):
                      migrate_ortografi_seven_20261220_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
         atomic_bytes(Path(lp(DATA+KANJI_CSV_NAME)),
                      migrate_antlion_four_20261220_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
+        atomic_bytes(Path(lp(DATA+KANJI_CSV_NAME)),
+                     migrate_rhino_six_20261220_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
     csvp = DATA+KANJI_CSV_NAME if (write and os.path.exists(lp(DATA+KANJI_CSV_NAME))) else KANJI_CSV_SRC
     kset = _kanji_settings(DATA)
     combined=generate(APPDIR,DATA,csvp,kset,DATA+USER,DATA+ESTEM,DATA+ROOTS,FMT,word_anno=word_kanji,important_stems=IMP)
@@ -747,6 +751,7 @@ def process(key, write):
     combined = migrate_chemistry_ten_20261219_payload(combined, formatter, widths)
     combined = migrate_ortografi_seven_20261220_payload(combined, formatter, widths)
     combined = migrate_antlion_four_20261220_payload(combined, formatter, widths)
+    combined = migrate_rhino_six_20261220_payload(combined, formatter, widths)
     if write:
         # 大JSONはリポジトリの正規形(改行なし)で保存。
         atomic_json_dump(lp(DATA+KANJI_JSON_NAME), combined)

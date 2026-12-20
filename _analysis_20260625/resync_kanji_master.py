@@ -544,6 +544,7 @@ from reviewed_bonvol_five_20261219 import migrate_root_map as migrate_bonvol_fiv
 from reviewed_chemistry_ten_20261219 import migrate_root_map as migrate_chemistry_ten_20261219_roots, migrate_word_pairs as migrate_chemistry_ten_20261219_words
 from reviewed_ortografi_seven_20261220 import migrate_root_map as migrate_ortografi_seven_20261220_roots, migrate_word_pairs as migrate_ortografi_seven_20261220_words
 from reviewed_antlion_four_20261220 import migrate_root_map as migrate_antlion_four_20261220_roots, migrate_word_pairs as migrate_antlion_four_20261220_words
+from reviewed_rhino_six_20261220 import migrate_root_map as migrate_rhino_six_20261220_roots, migrate_word_pairs as migrate_rhino_six_20261220_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -605,6 +606,7 @@ authority = migrate_bonvol_five_20261219_roots(authority)
 authority = migrate_chemistry_ten_20261219_roots(authority)
 authority = migrate_ortografi_seven_20261220_roots(authority)
 authority = migrate_antlion_four_20261220_roots(authority)
+authority = migrate_rhino_six_20261220_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -666,6 +668,7 @@ wk_new = migrate_bonvol_five_20261219_words(wk_new)
 wk_new = migrate_chemistry_ten_20261219_words(wk_new)
 wk_new = migrate_ortografi_seven_20261220_words(wk_new)
 wk_new = migrate_antlion_four_20261220_words(wk_new)
+wk_new = migrate_rhino_six_20261220_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv
