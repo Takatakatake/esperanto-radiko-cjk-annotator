@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "history": [
+    "7月10日に镜で共用した monokl と binokl に、片眼と両眼の違いを加える。11月14日の初回点検で木を支持した pterokarp は、語源と実の形を評価し直した。語源上の構成を漢字に示しても、辞書の語根分解は保つ。",
+    "マメ科18属のうち、莢や種子が目立つ9属で豆を共用する。豆は莢も表し、食用を示さない。残る9属は樹木の姿や材、花、樹脂などの手掛かりを引き続き木で表す。",
+    "simpati＝亲ˢ は好感を抱かせる形容詞の用法もある。共ˢ情 は引き続き比較し、今回は変更しない。",
+    "同じ表記は新版と固定旧版で読み分ける。翅果o は pterokarpo と pterfrukto、二ᴰᴵ翅果o は dipterokarpo と dipterfrukto、单镜o は monoklo と monospegulo、二ᴮ镜o は binoklo と bispegulo の順。"
+  ],
+  "date": "2026-12-20",
+  "version": "pod-optics-20261220",
+  "assignments": {
+    "pterokarp": {
+      "before": "木ᴾᴱ",
+      "after": "翅果"
+    },
+    "dipterokarp": {
+      "before": "木ᴰᵀ",
+      "after": "二ᴰᴵ翅果"
+    },
+    "tragant": {
+      "before": "草ᵀ",
+      "after": "胶ᵀ"
+    },
+    "monokl": {
+      "before": "镜ᴹ",
+      "after": "单镜"
+    },
+    "binokl": {
+      "before": "镜ᴮ",
+      "after": "二ᴮ镜"
+    },
+    "kopaifer": {
+      "before": "木ᴷᴼᴾ",
+      "after": "豆ᴷᴾ"
+    },
+    "karagan": {
+      "before": "木ᴷᴬᴿ",
+      "after": "豆ᴷᴳ"
+    },
+    "himene": {
+      "before": "木ᴴᴹ",
+      "after": "豆ᴴᴹ"
+    },
+    "sparti": {
+      "before": "木ˢᴬ",
+      "after": "豆ˢᴾ"
+    },
+    "cercid": {
+      "before": "木ᶜᴿ",
+      "after": "豆ᶜᴿ"
+    },
+    "delonik": {
+      "before": "木ᴰᴷ",
+      "after": "豆ᴰᴸ"
+    },
+    "eritren": {
+      "before": "木ᴱᴺ",
+      "after": "豆ᴱ"
+    },
+    "kolute": {
+      "before": "木ᴷᴼ",
+      "after": "豆ᴷᴼ"
+    },
+    "sofor": {
+      "before": "木ˢᶠ",
+      "after": "豆ˢᶠ"
+    }
+  },
+  "retained": {
+    "kopaiv": "脂ᴷⱽ",
+    "spam": "废ˢ",
+    "simpati": "亲ˢ",
+    "trap": "菱ᵀ",
+    "baŝo": "蕉ᴮˢ̂",
+    "simetri": "称ˢ",
+    "gum": "胶ᴳᴹ",
+    "genist": "豆ᴳᴺ",
+    "baŭhini": "豆ᴮ",
+    "der": "豆ᴰᴿ",
+    "iz": "化",
+    "fab": "豆",
+    "guŝ": "豆ᴳ",
+    "legumen": "豆ᴸ",
+    "pter": "翅",
+    "frukt": "果",
+    "mono": "单",
+    "spegul": "镜",
+    "karp": "鲤",
+    "but": "培",
+    "robini": "木ᴿᴵ",
+    "sarak": "木ˢᴿ",
+    "anagir": "木ᴬᴺ",
+    "cezalpini": "木ᶜᶻ",
+    "dalbergi": "木ᴰᴮ",
+    "hematoksil": "木ᴴᵀ",
+    "makeri": "木ᴹᴷ",
+    "miroksil": "木ᴹᴵᴿ",
+    "tipuan": "木ᵀᴵ"
+  },
+  "rationale": {
+    "pterokarp": "属名のギリシャ語の pteron（翼）と karpos（果実）を翅・果に対応させ、翼のある果実を表す。魚の karp＝鲤 とは区別する。",
+    "dipterokarp": "二つの翼がある果実から、数の di-＝二ᴰᴵ と翅果を組み合わせる。フタバガキ属とマメ科の pterokarp は別属。",
+    "tragant": "トラガントゴムを表す。草よりも物質の性質が伝わる gum＝胶ᴳᴹ と共用し、上付きᵀは保つ。traganta gumo の各語にも対応させる。",
+    "monokl": "片眼鏡。mono- に单、片目用の光学器具に镜を当て、binokl と対にする。",
+    "binokl": "両眼用の眼鏡・双眼鏡。数を示す bi- の二ᴮと、光学器具を示す镜を組み合わせる。",
+    "kopaifer": "コパイバノキ属には丸い実に黒い種子と橙色の仮種皮が目立つ種があり、中国名の香漆豆属とも結び付く。樹脂 kopaiv＝脂ᴷⱽ と区別する。",
+    "karagan": "ムレスズメ属。細長い円筒形の莢（さや）が特徴で、熟すと開いて種子を飛ばす種もある。",
+    "himene": "Hymenaea 属。硬い莢と、食用にもなる種子の周りの果肉が特徴。中国名の孪叶豆属にも豆を含む。",
+    "sparti": "レダマ属。熟した莢が二つに裂け、らせん状に巻く様子が手掛かり。genist＝豆ᴳᴺともそろう。",
+    "cercid": "ハナズオウ属。平たい莢が長く残る。莢の形は、属名の由来とされる織機の杼（ひ）を思い出す手掛かりにもなる。",
+    "delonik": "ホウオウボク属。多数の種子を収める長く平たい丈夫な莢が目立つ。",
+    "eritren": "デイゴ属。種子の間でくびれる莢や、豆らしい形・色の種子が目立つ種類がある。",
+    "kolute": "Colutea 属。薄い莢が袋のように膨らむ。別名 vezikarbusto とも結び付く。",
+    "sofor": "クララ属。円柱形の莢が特徴で、数珠のように種子の間がくびれる種類もある。"
+  },
+  "pending": [
+    "simpati"
+  ],
+  "references": {
+    "kopaifer・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A331514-2/general-information",
+    "karagan・長居植物園": "https://zukan.nagai-park.jp/official/20230421170843/",
+    "himene・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A22635-1/general-information",
+    "sparti・California Invasive Plant Council": "https://www.cal-ipc.org/resources/library/publications/ipcw/report79/",
+    "cercid・国際樹木学会": "https://www.treesandshrubsonline.org/articles/cercis/",
+    "delonik・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30339041-2/general-information",
+    "eritren・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30007957-2/general-information",
+    "kolute・Flora of China": "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=107734",
+    "sofor・キュー王立植物園": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30012214-2/general-information"
+  }
+}

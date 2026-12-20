@@ -54,6 +54,20 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'pterokarp': ('木ᴾᴱ', '翅果'),
+    'dipterokarp': ('木ᴰᵀ', '二ᴰᴵ翅果'),
+    'tragant': ('草ᵀ', '胶ᵀ'),
+    'monokl': ('镜ᴹ', '单镜'),
+    'binokl': ('镜ᴮ', '二ᴮ镜'),
+    'kopaifer': ('木ᴷᴼᴾ', '豆ᴷᴾ'),
+    'karagan': ('木ᴷᴬᴿ', '豆ᴷᴳ'),
+    'himene': ('木ᴴᴹ', '豆ᴴᴹ'),
+    'sparti': ('木ˢᴬ', '豆ˢᴾ'),
+    'cercid': ('木ᶜᴿ', '豆ᶜᴿ'),
+    'delonik': ('木ᴰᴷ', '豆ᴰᴸ'),
+    'eritren': ('木ᴱᴺ', '豆ᴱ'),
+    'kolute': ('木ᴷᴼ', '豆ᴷᴼ'),
+    'sofor': ('木ˢᶠ', '豆ˢᶠ'),
     'kopaiv': ('木ᴷᴾ', '脂ᴷⱽ'),
     'spam': ('垃圾', '废ˢ'),
     'trap': ('草ᵀᴾ', '菱ᵀ'),
