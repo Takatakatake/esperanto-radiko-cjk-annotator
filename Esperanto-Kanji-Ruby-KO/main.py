@@ -37,8 +37,10 @@ except RuntimeError:
 # esp_text_replacement_module.py内に定義されているツールをまとめて呼び出す
 #=================================================================
 from esp_deployed_engine import current_engine
+from esp_deployed_overlay import current_overlay
 
 _engine = current_engine(APP_DIR)
+_overlay = current_overlay(APP_DIR)
 
 #=================================================================
 # Streamlit の @st.cache_data デコレータを使い、読み込み結果をキャッシュして
@@ -139,7 +141,7 @@ with st.expander("📂 수동 보정 파일(user_corrections.json) 불러오기(
     _cor_up = st.file_uploader("user_corrections.json", type="json", key="main_cor_upload")
     if _cor_up is not None and st.session_state.get("main_cor_loaded") != getattr(_cor_up, "file_id", True):
         try:
-            import esp_overlay_module as _ovu
+            _ovu = _overlay
             _decs = [c.get("decomp") for c in json.load(_cor_up) if isinstance(c, dict) and c.get("decomp")]
             _new = []
             for _dc in _decs:
@@ -305,7 +307,7 @@ def convert_submitted_text(
 
     if bundled_path:
         try:
-            import esp_overlay_module as _ov
+            _ov = _overlay
             _ov_mode = "kanji" if selected_option in ("🈶 한자화（한자＋어근 루비）", "✂️ 한자화·순수 치환（태그 없는 텍스트）") else "ruby"
             _ov_entries_raw = _ov.load_overlay_entries(DATA_DIR, _ov_mode, assignment_edition)
             if selected_option == "✂️ 한자화·순수 치환（태그 없는 텍스트）":
@@ -356,7 +358,7 @@ def convert_submitted_text(
     # 1차 결과에 「어두 1자 고립」 과분해(자음 1자 고립: fero->f/er/o 등)가 있으면,
     # 자동 보정을 최우선으로 merge 하여 2차 렌더링(메커니즘 차원에서 결함 클래스 제거). 고립 없으면 미처리.
     try:
-        import esp_overlay_module as _ovx
+        _ovx = _overlay
         _afmode = "kanji" if selected_option in ("🈶 한자화（한자＋어근 루비）", "✂️ 한자화·순수 치환（태그 없는 텍스트）") else "ruby"  # sample_btn_marker
         _auto_strip_pure = (selected_option == "✂️ 한자화·순수 치환（태그 없는 텍스트）")
         _auto = _ovx.auto_overlay_entries(processed_text, DATA_DIR, _afmode, assignment_edition)
