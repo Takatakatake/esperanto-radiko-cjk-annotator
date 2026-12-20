@@ -8,6 +8,7 @@ from pathlib import Path
 from reviewed_anaerobi_manometr_20261219 import VALUES as ANAEROBI_MANOMETR_REVIEW
 from reviewed_bonvol_five_20261219 import VALUES as BONVOL_FIVE_REVIEW
 from reviewed_chemistry_ten_20261219 import VALUES as CHEMISTRY_TEN_REVIEW
+from reviewed_trap_two_20261220 import VALUES as TRAP_REVIEW
 from reviewed_kokolit_four_20261220 import VALUES as KOKOLIT_REVIEW
 from reviewed_rhino_six_20261220 import VALUES as RHINO_REVIEW
 from reviewed_antlion_four_20261220 import VALUES as ANTLION_REVIEW
@@ -89,6 +90,7 @@ LATER_WHOLE_ROOT_DISPLAYS = {
     "biont": BIONT_REVIEW["biont"]["after"],
     **{key: value["after"] for key, value in RHINO_REVIEW.items()},
     **{key: value["after"] for key, value in KOKOLIT_REVIEW.items()},
+    **{key: value["after"] for key, value in TRAP_REVIEW.items()},
     **{key: value["after"] for key, value in ANTLION_REVIEW.items()},
     **{key: value["after"] for key, value in ORTOGRAFI_REVIEW.items()},
     **{key: value["after"] for key, value in CHEMISTRY_TEN_REVIEW.items()},

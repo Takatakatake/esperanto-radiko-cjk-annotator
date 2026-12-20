@@ -54,6 +54,8 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'trap': ('草ᵀᴾ', '菱ᵀ'),
+    'baŝo': ('草ᴮˢ̂', '蕉ᴮˢ̂'),
     'kokolit': ('颗石', '粒石ᴸᵀ'),
     'anakardi': ('木ᴬᴺᴬᴷ', '腰果ᴬᴺ'),
     'baŭhini': ('木ᴮᵁ̆', '豆ᴮ'),
