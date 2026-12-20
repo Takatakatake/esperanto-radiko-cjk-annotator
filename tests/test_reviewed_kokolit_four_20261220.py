@@ -44,12 +44,21 @@ class KokolitFour(unittest.TestCase):
             "@kuriterapia@": "kuri疗a", "kuriterapia": "kuri疗a",
             "centrigita klimatizo": "央使受a 调ᴷo",
             "malklimatizi": "反调ᴷi", "malaklimatizi": "反气候化i",
-            "trapo": "草ᵀᴾo", "@trap@o": "草ᵀᴾo",
+            "trapo": "菱ᵀo", "@trap@o": "菱ᵀo",
             "trapano": "trap员o", "@trapano@": "trap员o",
-            "baŝoo": "草ᴮˢ̂o", "@Baŝo@o": "草ᴮˢ̂o",
+            "baŝoo": "蕉ᴮˢ̂o", "@Baŝo@o": "蕉ᴮˢ̂o",
             "@anakardi@acoj": "腰果ᴬᴺ科ᴬoj", "@kokolit@uloj": "粒石ᴸᵀ者oj",
             "%anakardio%": "anakardio", "%klimatizi%": "klimatizi",
         }
+        for end in ("o", "on", "oj", "ojn"):
+            for root, label in (("trap", "菱ᵀ"), ("baŝo", "蕉ᴮˢ̂"), ("trapan", "trap员")):
+                for word in (root + end, f"@{root}@{end}", f"@{root}{end}@"):
+                    cases[word] = label + end
+            cases["baŝ" + end] = cases["@baŝ@" + end] = "baŝ" + end
+            if end != "o":
+                cases["@baŝ" + end + "@"] = "baŝ" + end
+        cases.update({"@baŝo@": "蕉ᴮˢ̂", "@baŝo@n": "蕉ᴮˢ̂n", "@trap@ano": "trap员o",
+                      "spamo": "垃圾o", "rombo": "菱o", "banano": "蕉o"})
         for stem, label in {**APPROVED, "kokolitul": "粒石ᴸᵀ者",
                             "anakardiac": "腰果ᴬᴺ科ᴬ"}.items():
             for end in ("o", "on", "oj", "ojn", "a", "aj", "an", "ajn", "e", "en"):
@@ -87,6 +96,11 @@ class KokolitFour(unittest.TestCase):
             words["malklimatizi"] = [anti, *notes["klimat/iz"]]
             words["malaklimatizi"] = [anti, *notes["a/klimat/iz"]]
             app = ROOT / ("Esperanto-Kanji-Ruby-" + lang)
+            tarp = {"JA": "防水シート", "ZH": "防水布", "KO": "방수포"}[lang]
+            for root in ("baŝ", "Baŝ", "BAŜ"):
+                for end in ("on", "oj", "ojn"):
+                    suffix = end.upper() if root.isupper() else end
+                    words[f"@{root}{suffix}@"] = [tarp]
             for word, html in run(app, words, RUBY).items():
                 self.assertEqual(TAG.sub(r"\1", html), word.replace("@", ""), (lang, word))
                 labels = re.findall(r"<rt[^>]*>(.*?)</rt>", html)
