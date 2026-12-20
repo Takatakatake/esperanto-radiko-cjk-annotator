@@ -1,0 +1,140 @@
+"""Verify the frozen Japanese downloads by undoing only explicit later edits."""
+import gzip
+import json
+from pathlib import Path
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class ForwardKarcinPecajTests(unittest.TestCase):
+    def test_legacy_japanese_gloss_downloads_match_all_other_current_bytes(self):
+        # Reconstruct the selected legacy dictionaries from current bytes. These
+        # checks also allow subsequent shared glosses to evolve in both editions.
+        data = ROOT / "Esperanto-Kanji-Ruby-JA/app_data"
+        legacy = ROOT / "assignment_editions/legacy/JA"
+        old = "イソガニ属"
+        new = "ミドリガニの仲間"
+
+        # These headword edits are in addition to the historic karcin and tine edits.
+        # Sizes and counts follow lowercase, title case, uppercase, respectively.
+        headword_edits = (
+            ("perisore", "カケス属", "アカオカケス属",
+             ("S_S", "S_S", "L_L"), ("XXL_L", "XXL_L", "XXL_L"), (2, 2, 2)),
+            ("goliat", "ゴリアテ", "ゴリアテ・甲虫",
+             ("XS_S", "XS_S", "S_S"), ("M_M", "M_M", "XXL_L"), (6, 6, 6)),
+            ("izo", "等", "【接頭】等しい<br>・同じ。化学で<br>は異性体を示す",
+             "XXXS_S", ("XXL_L", "XXL_L", "XXL_L"), (2, 1, 1)),
+            ("meta", "後・超", "【接頭】対象を包括する<br>・その範囲を越える。化<br>学ではメタ位などを示す",
+             "XXXS_S", ("L_L", "L_L", "XXL_L"), (2, 2, 2)),
+            ("leŭcin", "ロイシン", "【化】ロイシン（<br>必須アミノ酸）",
+             "XXS_S", ("M_M", "L_L", "XXL_L"), (6, 6, 6)),
+            ("sakar", "糖", "サトウキビ属。<br>複合語では糖",
+             "XXS_S", ("XXL_L", "XXL_L", "XXL_L"), (6, 6, 6)),
+            ("sakarid", "糖類", "糖類（単糖・二<br>糖・多糖など）",
+             "XXS_S", ("XXL_L", "XXL_L", "XXL_L"), (1, 1, 1)),
+        )
+
+        def replace_checked(payload, current_piece, old_piece, count):
+            current_piece = current_piece.encode("utf-8")
+            self.assertEqual(payload.count(current_piece), count)
+            return payload.replace(current_piece, old_piece.encode("utf-8"))
+
+        csv_bytes = (data / "エスペラント語根-日本語訳ルビ対応リスト.csv").read_bytes()
+        csv_bytes = replace_checked(csv_bytes, "karcin," + new, "karcin," + old, 1)
+        csv_bytes = replace_checked(csv_bytes, "tine,[虫]イガ", "tine,[虫]衣魚", 1)
+        for root, previous, rendered, *_ in headword_edits:
+            # sakarid was only a word entry in the fixed edition. Its
+            # separate root gloss is a new line in the current CSV.
+            prior = "" if root == "sakarid" else root + "," + previous + "\n"
+            entry = root + "," + rendered.replace("<br>", "") + "\n"
+            csv_bytes = replace_checked(csv_bytes, entry, prior, 1)
+        tang_head = "（船が）縦揺れする、タンゴを踊る"
+        csv_bytes = replace_checked(csv_bytes, "tang," + tang_head, "tang,縦揺れ", 1)
+        csv_bytes = replace_checked(csv_bytes, "cinozur,クシガヤ属\n", "cinozur,オオカニツリ属\n", 1)
+        # The new root glosses are explicit-only. Their ordinary analyses
+        # remain in the dictionary and must survive the byte comparison.
+        gastric = (
+            ("gastronom", "美食家・食通", "XL_L", 71003),
+            ("gastronomi", "美食学・料理法", "L_L", 71000),
+        )
+        for root, gloss, _, _ in gastric:
+            csv_bytes = replace_checked(csv_bytes, f"{root},{gloss}\n", "", 1)
+        csv_bytes = replace_checked(csv_bytes, "krakt,アカオカケス属（古）\n",
+                                    "krakt,ペリソレウス属\n", 1)
+        self.assertEqual(csv_bytes, (legacy / "ruby.csv").read_bytes())
+
+        words = (data / "word_anno.json").read_bytes()
+        def pair(root, meaning):
+            return json.dumps([root, meaning], ensure_ascii=False)
+        words = replace_checked(words, pair("karcin", new), pair("karcin", old), 1)
+        for root, previous, rendered, *_ in headword_edits:
+            words = replace_checked(words, pair(root, rendered.replace("<br>", "")), pair(root, previous), 1)
+        words = replace_checked(words, pair("tang", tang_head), pair("tang", "縦揺れ"), 1)
+        # Only the two waterplane entries use the revised sense of plan.
+        # Check their complete segment lists so standalone plan is still protected.
+        for key, middle in (("hidr/o/plan", []),
+                            ("hidr/o/aer/o/plan", [["aer", "空気"], ["o", "o"]])):
+            segments = [["hidr", "水"], ["o", "o"], *middle, ["plan", "翼面"]]
+            entry = json.dumps({key: segments}, ensure_ascii=False)[1:-1]
+            words = replace_checked(words, entry, entry.replace("翼面", "計画"), 1)
+        words = replace_checked(words, pair("cinozur", "クシガヤ属"), pair("cinozur", "オオカニツリ属"), 1)
+        for root, gloss, _, _ in gastric:
+            entry = json.dumps({root: [[root, gloss]]}, ensure_ascii=False)[1:-1]
+            words = replace_checked(words, ", " + entry, "", 1)
+        words = replace_checked(words, pair("krakt", "アカオカケス属（古）"),
+                                pair("krakt", "ペリソレウス属"), 1)
+        self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
+
+        payload = (data / "置換リスト_ルビ.json").read_bytes()
+        def atom(root, size, meaning):
+            html = f'<ruby>{root}<rt class="{size}">{meaning}</rt></ruby>'
+            return json.dumps(html, ensure_ascii=False)[1:-1]
+        # Five ordinary forms and one marked root for each spelling.
+        for root, new_size, old_size in (("karcin", "XS_S", "S_S"),
+                                          ("Karcin", "XS_S", "M_M"),
+                                          ("KARCIN", "S_S", "L_L")):
+            payload = replace_checked(payload, atom(root, new_size, new), atom(root, old_size, old), 6)
+        for root, size in (("tine", "S_S"), ("Tine", "S_S"), ("TINE", "M_M")):
+            payload = replace_checked(payload, atom(root, size, "[虫]イガ"), atom(root, size, "[虫]衣魚"), 1)
+        for root, previous, rendered, new_size, old_sizes, counts in headword_edits:
+            new_sizes = (new_size,) * 3 if isinstance(new_size, str) else new_size
+            for spelling, size, old_size, count in zip((root, root.title(), root.upper()), new_sizes, old_sizes, counts):
+                payload = replace_checked(payload, atom(spelling, size, rendered), atom(spelling, old_size, previous), count)
+        for root, old_size in (("tang", "M_M"), ("Tang", "L_L"), ("TANG", "XXL_L")):
+            old_tang = atom(root, old_size, "縦揺れ")
+            payload = replace_checked(payload, atom(root, old_size, "タンゴ"), old_tang, 4)
+            size, gloss = (("XXS_S", "（船が）縦揺れす<br>る、タンゴを踊る") if root == "TANG"
+                           else ("XXXS_S", "（船が）縦揺<br>れする、タ<br>ンゴを踊る"))
+            payload = replace_checked(payload, atom(root, size, gloss), old_tang, 10)
+        # The fixed download keeps the old readings for all three spellings.
+        for root in ("hidroplan", "hidroaeroplan"):
+            for spelling in (root, root.title(), root.upper()):
+                upper = spelling.isupper()
+                vowel = "O" if upper else "o"
+                prefix = atom(spelling[:4], "XXL_L", "水") + vowel
+                if root == "hidroaeroplan":
+                    prefix += atom(spelling[5:8], "XXL_L" if upper else "L_L", "空気") + vowel
+                entry = f'"{spelling}", "' + prefix + atom(spelling[-4:], "XXL_L", "翼面") + '"'
+                payload = replace_checked(payload, entry, entry.replace("翼面", "計画"), 1)
+        # The corrected genus is shorter. Restore both the gloss and its exact
+        # size for the ordinary entry and explicit root in each spelling.
+        for root, size, old_size in (("cinozur", "M_M", "S_S"),
+                                     ("Cinozur", "L_L", "S_S"),
+                                     ("CINOZUR", "XXL_L", "M_M")):
+            payload = replace_checked(payload, atom(root, size, "クシガヤ属"),
+                                      atom(root, old_size, "オオカニツリ属"), 2)
+        # Each explicit entry was added once, with an exact placeholder.
+        for root, gloss, size, marker in gastric:
+            for offset, spelling in enumerate((root, root.upper(), root.title())):
+                width = "XXL_L" if spelling.isupper() else size
+                ruby = f'<ruby>{spelling}<rt class="{width}">{gloss}</rt></ruby>'
+                entry = json.dumps([spelling, ruby, f"@{marker + offset}@"], ensure_ascii=False)
+                payload = replace_checked(payload, entry + ", ", "", 1)
+        for root, size, gloss, old_size, old_gloss in (
+            ("krakt", "XXS_S", "アカオカケ<br>ス属（古）", "XXS_S", "ペリソレ<br>ウス属"),
+            ("Krakt", "XXS_S", "アカオカケ<br>ス属（古）", "XS_S", "ペリソレウス属"),
+            ("KRAKT", "XS_S", "アカオカケス属（古）", "S_S", "ペリソレウス属"),
+        ):
+            payload = replace_checked(payload, atom(root, size, gloss), atom(root, old_size, old_gloss), 6)
+        self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))

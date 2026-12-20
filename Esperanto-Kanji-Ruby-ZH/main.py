@@ -32,8 +32,10 @@ except RuntimeError:
 
 # 从 esp_text_replacement_module.py 中导入必要函数
 from esp_deployed_engine import current_engine
+from esp_deployed_overlay import current_overlay
 
 _engine = current_engine(APP_DIR)
+_overlay = current_overlay(APP_DIR)
 
 # --------------------------------------------------------------------
 # 通过对函数的结果进行 cache_data，可以加快读取默认的替换用 JSON 文件(可能有 50MB左右)
@@ -136,7 +138,7 @@ with st.expander("📂 读取手动校正文件(user_corrections.json)(可选)")
     _cor_up = st.file_uploader("user_corrections.json", type="json", key="main_cor_upload")
     if _cor_up is not None and st.session_state.get("main_cor_loaded") != getattr(_cor_up, "file_id", True):
         try:
-            import esp_overlay_module as _ovu
+            _ovu = _overlay
             _decs = [c.get("decomp") for c in json.load(_cor_up) if isinstance(c, dict) and c.get("decomp")]
             _new = []
             for _dc in _decs:
@@ -300,7 +302,7 @@ def convert_submitted_text(
 
     if bundled_path:
         try:
-            import esp_overlay_module as _ov
+            _ov = _overlay
             _ov_mode = "kanji" if selected_option in ("🈶 汉字化（汉字＋词根Ruby）", "✂️ 汉字化·纯替换（无标签文本）") else "ruby"
             _ov_entries_raw = _ov.load_overlay_entries(DATA_DIR, _ov_mode, assignment_edition)
             if selected_option == "✂️ 汉字化·纯替换（无标签文本）":
@@ -351,7 +353,7 @@ def convert_submitted_text(
     # 第1遍若出现「词首单字游离」过度分解(辅音单字游离: fero->f/er/o 等),
     # 以最高优先级 merge 自动校正并渲染第2遍(在机制层面清除该缺陷类)。无游离则不处理。
     try:
-        import esp_overlay_module as _ovx
+        _ovx = _overlay
         _afmode = "kanji" if selected_option in ("🈶 汉字化（汉字＋词根Ruby）", "✂️ 汉字化·纯替换（无标签文本）") else "ruby"  # sample_btn_marker
         _auto_strip_pure = (selected_option == "✂️ 汉字化·纯替换（无标签文本）")
         _auto = _ovx.auto_overlay_entries(processed_text, DATA_DIR, _afmode, assignment_edition)
