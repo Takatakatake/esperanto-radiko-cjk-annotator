@@ -1,0 +1,14 @@
+[
+  ["G", 39139, "simpatiant", "<ruby>亲ˢ<rt class=\"XS_S\">simpati</rt></ruby><ruby>在<rt class=\"L_L\">ant</rt></ruby>", "<ruby>共ˢ情<rt class=\"L_L\">simpati</rt></ruby><ruby>在<rt class=\"L_L\">ant</rt></ruby>"],
+  ["G", 39140, "SIMPATIANT", "<ruby>亲ˢ<rt class=\"XS_S\">SIMPATI</rt></ruby><ruby>在<rt class=\"S_S\">ANT</rt></ruby>", "<ruby>共ˢ情<rt class=\"M_M\">SIMPATI</rt></ruby><ruby>在<rt class=\"S_S\">ANT</rt></ruby>"],
+  ["G", 39141, "Simpatiant", "<ruby>亲ˢ<rt class=\"XS_S\">Simpati</rt></ruby><ruby>在<rt class=\"L_L\">ant</rt></ruby>", "<ruby>共ˢ情<rt class=\"L_L\">Simpati</rt></ruby><ruby>在<rt class=\"L_L\">ant</rt></ruby>"],
+  ["G", 42496, "malsimpati", "<ruby>反<rt class=\"M_M\">mal</rt></ruby><ruby>亲ˢ<rt class=\"XS_S\">simpati</rt></ruby>", "<ruby>反<rt class=\"M_M\">mal</rt></ruby><ruby>共ˢ情<rt class=\"L_L\">simpati</rt></ruby>"],
+  ["G", 42497, "MALSIMPATI", "<ruby>反<rt class=\"S_S\">MAL</rt></ruby><ruby>亲ˢ<rt class=\"XS_S\">SIMPATI</rt></ruby>", "<ruby>反<rt class=\"S_S\">MAL</rt></ruby><ruby>共ˢ情<rt class=\"M_M\">SIMPATI</rt></ruby>"],
+  ["G", 42498, "Malsimpati", "<ruby>反<rt class=\"M_M\">Mal</rt></ruby><ruby>亲ˢ<rt class=\"XS_S\">simpati</rt></ruby>", "<ruby>反<rt class=\"M_M\">Mal</rt></ruby><ruby>共ˢ情<rt class=\"L_L\">simpati</rt></ruby>"],
+  ["G", 245907, "simpati", "<ruby>亲ˢ<rt class=\"XS_S\">simpati</rt></ruby>", "<ruby>共ˢ情<rt class=\"L_L\">simpati</rt></ruby>"],
+  ["G", 245908, "SIMPATI", "<ruby>亲ˢ<rt class=\"XS_S\">SIMPATI</rt></ruby>", "<ruby>共ˢ情<rt class=\"M_M\">SIMPATI</rt></ruby>"],
+  ["G", 245909, "Simpati", "<ruby>亲ˢ<rt class=\"XS_S\">Simpati</rt></ruby>", "<ruby>共ˢ情<rt class=\"L_L\">Simpati</rt></ruby>"],
+  ["L", 11892, "simpati", "<ruby>亲ˢ<rt class=\"XS_S\">simpati</rt></ruby>", "<ruby>共ˢ情<rt class=\"L_L\">simpati</rt></ruby>"],
+  ["L", 11893, "SIMPATI", "<ruby>亲ˢ<rt class=\"XS_S\">SIMPATI</rt></ruby>", "<ruby>共ˢ情<rt class=\"M_M\">SIMPATI</rt></ruby>"],
+  ["L", 11894, "Simpati", "<ruby>亲ˢ<rt class=\"XS_S\">Simpati</rt></ruby>", "<ruby>共ˢ情<rt class=\"L_L\">Simpati</rt></ruby>"]
+]
