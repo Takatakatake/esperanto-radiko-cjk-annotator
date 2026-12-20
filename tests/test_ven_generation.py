@@ -52,6 +52,18 @@ class VenGenerationTests(unittest.TestCase):
         for relative, expected in BEFORE.items():
             path = ROOT / relative; raw = path.read_bytes()
             payload = json.loads(gzip.decompress(raw) if relative.endswith('.gz') else raw)
+            # Reverse the pod and optics assignments in the current files
+            # only. All three languages share the same 172 changed ruby rows.
+            if not relative.endswith('.gz'):
+                updates = json.loads((ROOT / 'tests/fixtures/pre_pod_optics_values.json').read_bytes())
+                self.assertEqual(len(updates), 172)
+                for group, pos, spelling, prior, current in updates:
+                    row = payload[{'G': GLOBAL, 'L': LOCAL}[group]][pos]
+                    self.assertNotIn(spelling, FORMS)
+                    if '純粋置換' in relative:
+                        prior, current = strip(prior), strip(current)
+                    self.assertEqual(row[:2], [spelling, current], (relative, group, pos))
+                    row[1] = prior
             # Reverse the resin and spam assignments in the current files
             # only. All three languages share the same 45 changed ruby rows.
             if not relative.endswith('.gz'):

@@ -67,6 +67,15 @@ class KokolitFour(unittest.TestCase):
         cases.update({"@iz@": "化", "@kopaiv@ujo": "脂ᴷⱽ器o",
                       "@kopaiv@@uj@o": "脂ᴷⱽ器o", "@spam@@ist@o": "废ˢ家o",
                       "%kopaivo%": "kopaivo", "%spamo%": "spamo"})
+        # The new letters reuse the original root boundary, including @...on@.
+        pod_optics = {'pterokarp': '翅果', 'dipterokarp': '二ᴰᴵ翅果', 'tragant': '胶ᵀ', 'monokl': '单镜', 'binokl': '二ᴮ镜', 'kopaifer': '豆ᴷᴾ', 'karagan': '豆ᴷᴳ', 'himene': '豆ᴴᴹ', 'sparti': '豆ˢᴾ', 'cercid': '豆ᶜᴿ', 'delonik': '豆ᴰᴸ', 'eritren': '豆ᴱ', 'kolute': '豆ᴷᴼ', 'sofor': '豆ˢᶠ'}
+        for root, expected in {**pod_optics, "dipterokarpac": "二ᴰᴵ翅果科ᴬ"}.items():
+            for end in ("o", "oj", "on", "ojn"):
+                for form in (root + end, f"@{root}@{end}", f"@{root}{end}@"):
+                    cases[form] = expected + end
+        cases.update({"@dipterokarp@acoj": "二ᴰᴵ翅果科ᴬoj", "traganta gumo": "胶ᵀa 胶ᴳᴹo",
+                      "simpatia": "亲ˢa", "robinio": "木ᴿᴵo", "sarako": "木ˢᴿo",
+                      "%traganto%": "traganto"})
         for stem, label in {**APPROVED, "kokolitul": "粒石ᴸᵀ者",
                             "anakardiac": "腰果ᴬᴺ科ᴬ"}.items():
             for end in ("o", "on", "oj", "ojn", "a", "aj", "an", "ajn", "e", "en"):
