@@ -23,9 +23,9 @@ APPROVED = {
 class AntlionFour(unittest.TestCase):
     def test_goliat_preserves_name_and_includes_beetle(self):
         notes = {
-            "JA": "ゴリアテ【虫】オオツノハナムグリ属（甲虫、Goliathus）",
-            "ZH": "歌利亚【昆虫】角金龟属（鞘翅目，Goliathus）",
-            "KO": "골리앗【곤충】골리앗꽃무지속（딱정벌레목，Goliathus）",
+            "JA": "ゴリアテ・甲虫",
+            "ZH": "歌利亚·甲虫",
+            "KO": "골리앗·딱정벌레",
         }
         names = {"JA": "ゴリアテ", "ZH": "歌利亚", "KO": "골리앗"}
         for lang, name in names.items():
@@ -33,7 +33,7 @@ class AntlionFour(unittest.TestCase):
                 data = ROOT / ("Esperanto-Kanji-Ruby-" + lang) / "app_data"
                 terms = json.loads((data / "word_anno.json").read_bytes())
                 self.assertTrue(notes[lang].startswith(name))
-                self.assertIn("Goliathus", notes[lang])
+                self.assertLessEqual(len(notes[lang]), 3 * len("goliat"))
                 self.assertEqual(terms["goliat"], [["goliat", notes[lang]]])
                 self.assertEqual(terms["goljat"], [["goljat", name]])
                 if lang == "JA":
@@ -44,6 +44,25 @@ class AntlionFour(unittest.TestCase):
                     previous = old.read_bytes()
                 self.assertEqual(json.loads(previous)["goliat"], [["goliat", name]])
                 del terms
+
+    def test_brief_readings(self):
+        for lang in ("JA", "ZH", "KO"):
+            app = ROOT / ("Esperanto-Kanji-Ruby-" + lang)
+            spec = importlib.util.spec_from_file_location(
+                "test_brief", app / "esp_text_replacement_module.py")
+            rt = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(rt)
+            for spelling, senses in rt._brief_ruby_notes().items():
+                limit = 3 * sum(c.isalpha() for c in spelling)
+                for long, brief in senses.items():
+                    self.assertGreater(len(long), limit, (spelling, long))
+                    self.assertTrue(0 < len(brief) <= limit, (spelling, brief))
+                    fragment = f'<ruby>{spelling}<rt class="XXXS_S">{long}</rt></ruby>'
+                    actual = rt._RUBY_PAIR.sub(rt._brief_ruby, fragment)
+                    self.assertIn(">" + brief + "</rt>", actual.replace("<br>", ""))
+                    self.assertEqual(rt._RUBY_PAIR.sub(rt._brief_ruby, actual), actual)
+            other = '<ruby>it<rt class="L_L">another meaning</rt></ruby>'
+            self.assertEqual(rt._RUBY_PAIR.sub(rt._brief_ruby, other), other)
 
     def test_current_stems(self):
         cases = {
