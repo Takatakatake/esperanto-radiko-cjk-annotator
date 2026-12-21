@@ -112,7 +112,16 @@ class KokolitFour(unittest.TestCase):
             "neologismemul": "新ᴺᴱ话ᴸ主义倾者", "sfinglipid": "蛾ˢ脂ᴸᴾ",
             "sfingolipid": "蛾ˢo脂ᴸᴾ",
         }
-        for stem, label in {**APPROVED, **plants_and_compounds, **seeds_and_owls, "simpati": "共ˢ情", "malsimpati": "反共ˢ情",
+        condors = {"kondor": "秃鹰ᴷᴺ", "katart": "秃鹰ᴷ", "katarted": "秃鹰ᴷ科ᴱ"}
+        cases.update({
+            "@katart@edoj": "秃鹰ᴷ科ᴱoj", "@katart@@ed@ojn": "秃鹰ᴷ科ᴱojn",
+            "@Katartedoj@": "秃鹰ᴷ科ᴱoj", "@KONDORON@": "秃鹰ᴷᴺON",
+            "@kat@@art@o": "猫艺o", "@kondor@@on@": "秃鹰ᴷᴺ分",
+            "%katartedoj%": "katartedoj", "%kondoro%": "kondoro",
+            "vulturo": "秃鹰o", "@vultur@o": "秃鹰o",
+            "lentisko": "木ᴸˢo", "@lentisk@o": "木ᴸˢo",
+        })
+        for stem, label in {**APPROVED, **plants_and_compounds, **seeds_and_owls, **condors, "simpati": "共ˢ情", "malsimpati": "反共ˢ情",
                             "simpatiant": "共ˢ情在", "malsimpatiant": "反共ˢ情在", "kokolitul": "粒石ᴸᵀ者",
                             "anakardiac": "腰果ᴬᴺ科ᴬ"}.items():
             for end in ("o", "on", "oj", "ojn", "a", "aj", "an", "ajn", "e", "en"):
@@ -185,6 +194,15 @@ class KokolitFour(unittest.TestCase):
                 words[f"@{stem}@o"] = words[f"@{stem}on@"] = [note]
             words.update({"@formi@o": [plant], "@formi@@il@o": [plant, tool],
                           "@neologismemulo@": user, "@sfingolipido@": lipid})
+            # Preserve the existing local glosses and the family suffix ed.
+            condor, cathartes = {
+                "JA": ("[鳥]コンドル", "コンドルモドキ属"),
+                "ZH": ("兀鹫", "美洲鹫属"),
+                "KO": ("콘도르", "대머리수리속"),
+            }[lang]
+            words.update({"@kondoron@": [condor], "@katartan@": [cathartes],
+                          "@katartedoj@": [cathartes, family], "@katart@edoj": [cathartes, family],
+                          "@katart@@ed@ojn": [cathartes, family], "@kondor@@on@": [condor, fraction]})
             words["@simpati@@on@"] = [empathy, fraction]
             for end in ("on", "an"):
                 words[f"@simpati{end}@"] = [empathy]

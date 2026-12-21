@@ -1,0 +1,32 @@
+"""Update only the labelled kondor and katart roots, preserving katart/ed."""
+import json
+from pathlib import Path
+
+import reviewed_flan_20261118 as migration
+
+SCOPE_PATH = Path(__file__).with_suffix(".json")
+SCOPE = json.loads(SCOPE_PATH.read_bytes())
+VALUES = SCOPE["assignments"]
+if (SCOPE["schema_version"] != 1 or SCOPE["version"] != "condor-20261221"
+        or set(VALUES) != {"kondor", "katart"}):
+    raise ValueError("Unexpected condor review scope")
+
+
+def migrate_root_map(authority):
+    return migration.migrate_root_map(authority, assignments=VALUES)
+
+
+def migrate_csv(raw):
+    return migration.migrate_csv(raw, assignments=VALUES)
+
+
+def migrate_word_pairs(words):
+    return migration.migrate_word_pairs(words, assignments=VALUES)
+
+
+def migrate_payload(payload, formatter, widths):
+    return migration.migrate_payload(payload, formatter, widths, assignments=VALUES)
+
+
+if __name__ == "__main__":
+    migration.main(assignments=VALUES, scope_path=SCOPE_PATH)

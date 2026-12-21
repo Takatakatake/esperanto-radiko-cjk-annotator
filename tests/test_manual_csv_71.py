@@ -54,6 +54,8 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'kondor': ('鸟ᴷᴼ', '秃鹰ᴷᴺ'),
+    'katart': ('鸟ᴷᴬ', '秃鹰ᴷ'),
     'formiat': ('形盐ᴬ', '蚁盐ᴬ'),
     'formiil': ('形基ᴵ', '蚁基ᴵ'),
     'tonk': ('木ᵀᴺ', '豆ᵀᴺ'),
