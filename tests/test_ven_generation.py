@@ -64,6 +64,18 @@ class VenGenerationTests(unittest.TestCase):
                         prior, current = strip(prior), strip(current)
                     self.assertEqual(row[:2], [spelling, current], (relative, group, pos))
                     row[1] = prior
+            # Reverse the nine root assignments in the current files
+            # only. All three languages share the same 66 changed ruby rows.
+            if not relative.endswith('.gz'):
+                updates = json.loads((ROOT / 'tests/fixtures/pre_formi_nine_values.json').read_bytes())
+                self.assertEqual(len(updates), 66)
+                for group, pos, spelling, prior, current in updates:
+                    row = payload[{'G': GLOBAL, 'L': LOCAL}[group]][pos]
+                    self.assertNotIn(spelling, FORMS)
+                    if '純粋置換' in relative:
+                        prior, current = strip(prior), strip(current)
+                    self.assertEqual(row[:2], [spelling, current], (relative, group, pos))
+                    row[1] = prior
             # Reverse the simpati assignment in the current files
             # only. All three languages share the same 12 changed ruby rows.
             if not relative.endswith('.gz'):
