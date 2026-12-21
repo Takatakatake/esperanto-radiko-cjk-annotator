@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "history": [
+    "PIVで別項の化学用 formi を確認した。化学の二語だけで蚁を使い、形を示す form と植物を指す formi の一般の表記は変えない。",
+    "11月29日に独立語根 sfinglipid は天蛾脂ᴸᴾに据え置いた。今回は明示の選択により、化学義を保ったまま上付きも含めて学習者版の蛾ˢ脂ᴸᴾとそろえた。",
+    "構成要素を共用する場合は元の識別子も使う。trilobit＝三叶ᴸ虫 の虫のような語ごとの例外にまで印を足す必要はない。読み戻しの難しさは採否の基準から外し、旧表記の復元は別に照合する。"
+  ],
+  "date": "2026-12-21",
+  "version": "formi-nine-20261221",
+  "assignments": {
+    "formiat": {
+      "before": "形盐ᴬ",
+      "after": "蚁盐ᴬ"
+    },
+    "formiil": {
+      "before": "形基ᴵ",
+      "after": "蚁基ᴵ"
+    },
+    "tonk": {
+      "before": "木ᵀᴺ",
+      "after": "豆ᵀᴺ"
+    },
+    "elektrodinamism": {
+      "before": "电力主义",
+      "after": "电力ᴰᴵ主义"
+    },
+    "neologismem": {
+      "before": "新话主义倾",
+      "after": "新ᴺᴱ话ᴸ主义倾"
+    },
+    "aŭstralopitek": {
+      "before": "猴ᴬᵁ̆",
+      "after": "南猿"
+    },
+    "neologism": {
+      "before": "新ᴺᴸ",
+      "after": "新ᴺᴱ话ᴸ主义"
+    },
+    "heve": {
+      "before": "木ᴴ",
+      "after": "胶ᴴ"
+    },
+    "sfinglipid": {
+      "before": "天蛾脂ᴸᴾ",
+      "after": "蛾ˢ脂ᴸᴾ"
+    }
+  },
+  "retained": {
+    "form": "形",
+    "formi": "草ᶠᴿ",
+    "formik": "蚁",
+    "fab": "豆",
+    "trigonel": "豆ᵀ",
+    "dipterik": "木ᴰᴾ",
+    "elektr": "电",
+    "dinamism": "力ᴰᴵ主义",
+    "dinamometr": "力ᴰᴵ计ᴹ",
+    "neo": "新ᴺᴱ",
+    "nov": "新",
+    "neolog": "新ᴺᴱ话ᴸ",
+    "ism": "主义",
+    "em": "倾",
+    "silogism": "论ˢ主义",
+    "simi": "猿",
+    "sud": "南",
+    "kaŭĉuk": "胶ᴷ",
+    "gum": "胶ᴳᴹ",
+    "tragant": "胶ᵀ",
+    "sfing": "蛾ˢ",
+    "sfinks": "人面狮",
+    "lipid": "脂ᴸᴾ",
+    "simetri": "称ˢ",
+    "trilobit": "三叶ᴸ虫"
+  },
+  "rationale": {
+    "formiat": "ギ酸塩。PIVの化学用 formi は formiko（アリ）の略。蟻酸の蚁を formik と共用し、塩を表す盐ᴬを引き継ぐ。学習者版の form＋i＋at の i は残す。",
+    "formiil": "ホルミル基。formiat と同様に蟻酸から蚁を取り、化学の基を表す基ᴵを合わせる。7月に比較した蚁酸基より短く、マオラン属の formi とも区別できる。",
+    "tonk": "トンカ豆の木。果実の中の一粒はクマリンを多く含み、加工すると独特の香りを放つ。種子そのものに特徴があるため豆を採用。豆ᵀは trigonel が使い、tonk はᵀᴺで区別する。",
+    "elektrodinamism": "動電現象、電気力学。电は電気、力は運動や力に関わる要素。dinamism＝力ᴰᴵ主义 の識別子をそのまま使い、通常形の接続母音 o を保つ。",
+    "neologismem": "新語を好んで使う傾向。neolog と同じ新ᴺᴱ话ᴸに、ism＝主义 と em＝倾を重ねる。通常の分解で使っていた上付きを一語根にも引き継ぐ。",
+    "aŭstralopitek": "アウストラロピテクス。国際名の「南の猿」を sud と simi に使う南と猿で表し、中国語の南方古猿にも結び付ける。語源を覚える手掛かりである。",
+    "neologism": "新語、新語法。新しさを新ᴺᴱ、言葉を话ᴸで表し、国際語の語尾 -ism を主义で示す。従来の新ᴺᴸは短いが、neolog から neologismem へのつながりを優先する。",
+    "heve": "パラゴムノキ属。乳液からゴムを得る代表種と中国語の橡胶树属を手掛かりに、kaŭĉuk などと胶を共用する。実用的なゴムが採れるのは属内の一部の種。",
+    "sfinglipid": "スフィンゴ脂質。sfing と lipid の綴りから既存の蛾ˢと脂ᴸᴾを組み合わせ、通常表記にそろえる。化学用の sfing と昆虫は別義。中国語の鞘脂にある鞘を追加せず、天を省く。"
+  },
+  "glosses": {
+    "JA": {
+      "formiat": "ギ酸塩",
+      "formiil": "ホルミル基",
+      "elektrodinamism": "動電現象・電気力学"
+    },
+    "ZH": {
+      "formiat": "甲酸盐",
+      "formiil": "甲酰基",
+      "elektrodinamism": "电动力学"
+    },
+    "KO": {
+      "formiat": "개미산염",
+      "formiil": "포르밀기",
+      "elektrodinamism": "전기역학"
+    }
+  },
+  "pending": [],
+  "references": {
+    "tonk・PROSEA": "https://prosea.prota4u.org/view.aspx?id=517",
+    "heve・キュー王立植物園": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:349913-1/general-information",
+    "aŭstralopitek・スミソニアン": "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-africanus",
+    "neologism・ReVo": "https://www.reta-vortaro.de/revo/art/neolog.html",
+    "formi・UCLA": "https://www.chem.ucla.edu/~harding/IGOC/F/formic_acid.html",
+    "sfing・11月29日の記録": "_instinkt_sfing_and_nine_followup_20261129.json"
+  }
+}

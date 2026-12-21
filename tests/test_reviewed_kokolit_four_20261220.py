@@ -95,7 +95,24 @@ class KokolitFour(unittest.TestCase):
             "agrikultura ekonomio": "农耕a 经济o", "@agrikultur@isto": "农耕家o",
             "cinamo": "桂o", "laŭro": "桂ᴸo", "kamforo": "樟o", "homofono": "同ᴴ声ᶠᴼo",
         })
-        for stem, label in {**APPROVED, **seeds_and_owls, "simpati": "共ˢ情", "malsimpati": "反共ˢ情",
+        cases.update({"@formi@o": "草ᶠᴿo", "@formi@@at@o": "草ᶠᴿ被o",
+                      "@form@i@il@o": "形i具o", "@formi@@il@o": "草ᶠᴿ具o",
+                      "%formiilo%": "formiilo", "@auxstralopiteko@": "南猿o",
+                      "tonka fabo": "豆ᵀᴺa 豆o"})
+        # The learner's connecting vowel stays visible in unmarked input.
+        for root, plain, marked in (("formiat", "蚁i盐ᴬ", "蚁盐ᴬ"),
+                                     ("formiil", "蚁i基ᴵ", "蚁基ᴵ"),
+                                     ("elektrodinamism", "电o力ᴰᴵ主义", "电力ᴰᴵ主义")):
+            for ending in ("o", "on", "oj", "ojn", "a", "an", "aj", "ajn"):
+                cases[root + ending] = plain + ending
+                cases[f"@{root}@{ending}"] = cases[f"@{root}{ending}@"] = marked + ending
+        plants_and_compounds = {
+            "tonk": "豆ᵀᴺ", "heve": "胶ᴴ", "aŭstralopitek": "南猿",
+            "neologism": "新ᴺᴱ话ᴸ主义", "neologismem": "新ᴺᴱ话ᴸ主义倾",
+            "neologismemul": "新ᴺᴱ话ᴸ主义倾者", "sfinglipid": "蛾ˢ脂ᴸᴾ",
+            "sfingolipid": "蛾ˢo脂ᴸᴾ",
+        }
+        for stem, label in {**APPROVED, **plants_and_compounds, **seeds_and_owls, "simpati": "共ˢ情", "malsimpati": "反共ˢ情",
                             "simpatiant": "共ˢ情在", "malsimpatiant": "反共ˢ情在", "kokolitul": "粒石ᴸᵀ者",
                             "anakardiac": "腰果ᴬᴺ科ᴬ"}.items():
             for end in ("o", "on", "oj", "ojn", "a", "aj", "an", "ajn", "e", "en"):
@@ -152,6 +169,22 @@ class KokolitFour(unittest.TestCase):
                 "@neĝostrigon@": [snow, owl], "@koturnon@": [quail],
                 "@otuso@": [otus], "@otusan@": [otus], "@koturn@@on@": [quail, fraction],
             })
+            salt, group, dynamics, plant, tool, user, lipid = {
+                "JA": (("ギ酸", "塩"), ("ホルミル", "基"), ("電気", "力学"),
+                       "マオラン属", "道具", ["[文]新語", "傾向", "人"], ["スフィンゴ", "脂質"]),
+                "ZH": (("甲酸", "盐"), ("甲酰", "基"), ("电", "动力学"),
+                       "新西兰麻属", "工具", ["新词", "倾向", "人"], ["鞘氨醇", "脂质"]),
+                "KO": (("개미산", "염"), ("포르밀", "기"), ("전기", "역학"),
+                       "뉴질랜드삼속", "도구", ["신조어", "경향", "사람"], ["스핑고", "지질"]),
+            }[lang]
+            for stem, pieces in (("formiat", salt), ("formiil", group), ("elektrodinamism", dynamics)):
+                note = "".join(pieces)
+                if lang == "JA" and stem == "elektrodinamism":
+                    note = "動電現象・" + note
+                words[stem + "o"] = list(pieces)
+                words[f"@{stem}@o"] = words[f"@{stem}on@"] = [note]
+            words.update({"@formi@o": [plant], "@formi@@il@o": [plant, tool],
+                          "@neologismemulo@": user, "@sfingolipido@": lipid})
             words["@simpati@@on@"] = [empathy, fraction]
             for end in ("on", "an"):
                 words[f"@simpati{end}@"] = [empathy]

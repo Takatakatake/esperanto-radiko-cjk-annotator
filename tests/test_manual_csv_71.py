@@ -54,6 +54,15 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'formiat': ('形盐ᴬ', '蚁盐ᴬ'),
+    'formiil': ('形基ᴵ', '蚁基ᴵ'),
+    'tonk': ('木ᵀᴺ', '豆ᵀᴺ'),
+    'elektrodinamism': ('电力主义', '电力ᴰᴵ主义'),
+    'neologismem': ('新话主义倾', '新ᴺᴱ话ᴸ主义倾'),
+    'aŭstralopitek': ('猴ᴬᵁ̆', '南猿'),
+    'neologism': ('新ᴺᴸ', '新ᴺᴱ话ᴸ主义'),
+    'heve': ('木ᴴ', '胶ᴴ'),
+    'sfinglipid': ('天蛾脂ᴸᴾ', '蛾ˢ脂ᴸᴾ'),
     'koturn': ('鸟ᴷᴼᵀ', '野鸡ᴷ'),
     'pronom': ('代ᴾ', '代名'),
     'unison': ('同ᵁ', '同声'),
