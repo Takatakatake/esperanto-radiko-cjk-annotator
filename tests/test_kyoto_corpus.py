@@ -25,6 +25,13 @@ platon/ist/ojn plur/kultur/ism/o posten/akir/ad/o posten/akir/ajn pov/ant/aj
 protagonism/a pur/eg/an real/ig/il/o regul/ar/ojn ri/n
 rub/o saĝ/eg/a sen/de/ten/ec/o sidnej/an/o skan/aĵ/oj
 spion/il/oj tekno/muzik/o valenci/an/oj vid/ebl/ec/o ŝtat/ec/o
+Land/ar/o Land/ar/on Emoci/eg/o Ekran/kapt/o Filozofi/on
+Opozici/aj Uni/a inter/mond/a jutub/kanal/oj Gem/o/log/oj
+Tekno Niĝer/io NIĜER/IO niĝer/ia filozof/ioj
+Manĉu/land/o Manĝur/io MANĈOŬKU/O Manĉoŭku/o Manĉoŭku/on
+Manĉoŭkŭ/o Manĉoŭkŭ/on Manĝoŭkŭ/o Sinĉin/o Ŝinkin/o
+Kvantung/a Guomindang/o Haloven/o Haloven/on haloven/a
+Portharkort/o Lukian/o Samosat/o Apulej/o Antisten/o
 """.split()
 TAG = re.compile(r'<ruby[^>]*>(.*?)<rt[^>]*>(.*?)</rt></ruby>', re.S)
 
@@ -40,8 +47,10 @@ class KyotoWords(unittest.TestCase):
     def test_boundaries(self):
         app = load("esp_text_replacement_module")
         expected = {w.replace("/", ""): w for w in EXPECTED}
-        self.assertEqual(len(expected), 80)
-        self.assertEqual({k: "/".join(filter(None, parts)) for k, parts in app._KYOTO_PARTS.items()}, expected)
+        self.assertEqual(len(expected), 115)
+        self.assertEqual({k: "/".join(filter(None, parts)) for k, parts in app._KYOTO_PARTS.items()
+                          if k not in app._KYOTO_FOREIGN}, expected)
+        self.assertTrue(all(app._KYOTO_PARTS[word] == (word,) for word in app._KYOTO_FOREIGN))
         line = "mi amas vin amas-movado rubo rubo-reciklejo rin aŭskultas rin emoĝion2. xapo apog"
         matches, _ = app._kyoto_words(line, [], "")
         self.assertEqual([m[1] for m in matches], ["amas", "rubo", "rin", "emoĝion"])
@@ -59,7 +68,11 @@ class KyotoWords(unittest.TestCase):
                   "rubo": "rubo-reciklejo"}.get(w, w) for w in words]
         lines += ["Mi amas vin.", "butana acido kaj butana kulturo.", "butananoj",
                   "butana", "Butano", "butono", "rinoangulo", "@team@@an@ojn",
-                  "%teamanojn%", "Green", "Pegasus", "emoĝion2.", "sene", "@rin@"]
+                  "%teamanojn%", "Green", "Pegasus", "emoĝion2.", "sene", "@rin@", "nenie", "@sen@e", "%sene%",
+                  "Landaron", "Opoziciaj", "Ekrankapto", "Unia", "intermonda",
+                  "Filozofion", "Emociego", "Gemologoj", "Niĝerio", "Harvard",
+                  "Manĉoŭkuo", "Hiro", "Hiroko", "Spotify", "jutubkanaloj", "https://example.org/lingvo",
+                  "https://example.org/@kaj@/cx/%20?q=lando"]
         text = "\n".join(lines)
         outputs = {}
         for mode, fmt in (("ruby", "HTML格式_Ruby文字_大小调整"),
@@ -87,15 +100,29 @@ class KyotoWords(unittest.TestCase):
         self.assertLess(mixed.index("ブタン"), mixed.index("ブータン"))
         self.assertIn("ブータン", gloss["butananoj"])
         self.assertIn("文化", gloss["plurkulturismo"])
+        self.assertIn("ナイジェリア", gloss["Niĝerio"])
+        self.assertIn("学者", gloss["Gemologoj"])
+        self.assertIn("満洲国", gloss["Manĉoŭkuo"])
+        self.assertIn("チャンネル", gloss["jutubkanaloj"])
         pure = outputs["pure"]
+        for word in ("Spotify", "Harvard", "Hiroko", "https://example.org/lingvo",
+                     "https://example.org/@kaj@/cx/%20?q=lando"):
+            self.assertEqual(pure[word], word)
+            self.assertNotIn("<ruby>", gloss[word])
+        for word, expected in (("sene", "无e"), ("@sen@e", "无e"), ("%sene%", "sene"),
+                               ("nenie", "无e"), ("intermonda", "间界ᴹa"), ("Unia", "联a"),
+                               ("Filozofion", "哲ᶠᴵon"), ("Emociego", "情ᴱ巨o"),
+                               ("Landaron", "国群on"), ("Opoziciaj", "对ᴼaj"),
+                               ("Ekrankapto", "屏捕o")):
+            self.assertEqual(pure[word], expected)
+        self.assertIn(">sen</rt>", outputs["kanji"]["sene"])
+        self.assertIn(">nenie</rt>", outputs["kanji"]["nenie"])
         for sent, expected in (("teamanojn", "队员ojn"), ("tradukteamanojn", "译队员ojn"),
                                ("@team@@an@ojn", "队员ojn"), ("%teamanojn%", "teamanojn"),
                                ("Green", "Green"), ("Pegasus", "Pegasus"), ("butananoj", "butan员oj"),
                                ("butana", "丁ana"), ("Butano", "Butano"), ("rinoangulo", "鼻ᴿo角o")):
             self.assertEqual(pure[sent], expected)
         for sent in lines:
-            if sent == "sene":  # previous, explicitly retained pure-only behavior
-                continue
             visible = TAG.sub(lambda t: t[1], outputs["kanji"][sent]).replace("&nbsp;", " ")
             self.assertEqual(visible, pure[sent], sent)
 
