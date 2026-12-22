@@ -2285,6 +2285,13 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
             if joined:
                 prefixes = {k: v for k, v, _ in local_rules if k.lower() == 'sam'}
                 endings = _render_nouns({m[1][4:]: 'klasan' for m in joined}, local_rules, format_type)
+                if format_type == 'HTML格式_Ruby文字_大小调整':
+                    # In sam-klas-an-o the shared class is a school class.
+                    formatter, widths = _brief_ruby_formatter()
+                    for word in endings:
+                        endings[word] = (formatter(word[:4], '학급', format_type, widths)
+                                         + formatter(word[4:6], '구성원', format_type, widths)
+                                         + word[6:])
                 for m in joined:
                     if m[1][:3] in prefixes and m[1][4:] in endings:
                         checked.append(m)
