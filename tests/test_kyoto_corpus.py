@@ -73,6 +73,65 @@ class KyotoWords(unittest.TestCase):
                   "Filozofion", "Emociego", "Gemologoj", "Niĝerio", "Harvard",
                   "Manĉoŭkuo", "Hiro", "Hiroko", "Spotify", "jutubkanaloj", "https://example.org/lingvo",
                   "https://example.org/@kaj@/cx/%20?q=lando"]
+        inflected = {
+            "atributoj": "归ᴬᵀoj",
+            "atributojn": "归ᴬᵀojn",
+            "atributon": "归ᴬᵀon",
+            "blogon": "blogon",
+            "celatoj": "标被oj",
+            "celatojn": "标被ojn",
+            "celaton": "标被on",
+            "deirigojn": "从往使ojn",
+            "devenoj": "从来oj",
+            "devenojn": "从来ojn",
+            "devenon": "从来on",
+            "diskonigadon": "散认使行on",
+            "drinkadoj": "饮ᴰ行oj",
+            "drinkadojn": "饮ᴰ行ojn",
+            "drinkadon": "饮ᴰ行on",
+            "generalojn": "将ᴳojn",
+            "geologiojn": "地ᴳ学ᴸᴳojn",
+            "insularojn": "岛群ojn",
+            "kaŝobservadon": "藏观行on",
+            "kleroj": "文oj",
+            "klerojn": "文ojn",
+            "kleron": "文on",
+            "komplezeton": "惠小on",
+            "malsimetriojn": "反称ˢojn",
+            "mikadojn": "mikadojn",
+            "monuloj": "钱者oj",
+            "monulojn": "钱者ojn",
+            "monulon": "钱者on",
+            "pedagogioj": "教ᴾᴵoj",
+            "pedagogiojn": "教ᴾᴵojn",
+            "pedagogion": "教ᴾᴵon",
+            "planŝanĝadon": "划变行on",
+            "psikanalizistoj": "心ᴾˢ析家oj",
+            "psikanalizistojn": "心ᴾˢ析家ojn",
+            "psikanaliziston": "心ᴾˢ析家on",
+            "radarojn": "radarojn",
+            "realigiloj": "实使具oj",
+            "realigilon": "实使具on",
+            "reprezentadon": "再呈行on",
+            "rigardadojn": "看行ojn",
+            "rokokojn": "rokokojn",
+            "rokokon": "rokokon",
+            "silabarojn": "节ˢ群ojn",
+            "trinkadojn": "饮行ojn",
+            "ĝojadojn": "喜行ojn",
+        }
+        checked = {
+            "manĉura": "manĉura", "Masao": "Masao", "Chopin": "Chopin",
+            "kampuso": "kampuso", "mangao": "mangao", "jutubo": "jutubo",
+            "jutubon": "jutubon", "jutuboj": "jutuboj", "jutubojn": "jutubojn",
+            "milionfoje": "百万次e", "dekokjarulojn": "十八年者ojn",
+            "DEGUĈI Onisaburo": "DEGUĈI Onisaburo", "Victor Petitjean": "Victor Petitjean",
+            "polo": "马球", "poloj, germanoj": "poloj, germanoj",
+            "sendota": "无妆a", "letero sendota": "信ᴸo 送待a",
+            "@kler@on": "文on", "%kleron%": "kleron", "@insul@@ar@ojn": "岛群ojn",
+        }
+        lines.extend(inflected)
+        lines.extend(checked)
         text = "\n".join(lines)
         outputs = {}
         for mode, fmt in (("ruby", "HTML格式_Ruby文字_大小调整"),
@@ -105,6 +164,16 @@ class KyotoWords(unittest.TestCase):
         self.assertIn("満洲国", gloss["Manĉoŭkuo"])
         self.assertIn("チャンネル", gloss["jutubkanaloj"])
         pure = outputs["pure"]
+        for form, expected in {**checked, **inflected}.items():
+            self.assertEqual(pure[form], expected, form)
+        for word, parts in {"atributon": ["atribut"], "kleron": ["kler"],
+                            "geologiojn": ["geo", "logi"], "insularojn": ["insul", "ar"],
+                            "devenojn": ["deven"], "psikanaliziston": ["psikanalizist"],
+                            "pedagogion": ["pedagogi"], "realigilon": ["real", "ig", "il"],
+                            "planŝanĝadon": ["plan", "ŝanĝ", "ad"]}.items():
+            self.assertEqual([m[1] for m in TAG.finditer(gloss[word])], parts, word)
+        self.assertIn("満州", gloss["manĉura"])
+        self.assertIn("正男", gloss["Masao"])
         for word in ("Spotify", "Harvard", "Hiroko", "https://example.org/lingvo",
                      "https://example.org/@kaj@/cx/%20?q=lando"):
             self.assertEqual(pure[word], word)
