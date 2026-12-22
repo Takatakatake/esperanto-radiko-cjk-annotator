@@ -393,15 +393,18 @@ def convert_submitted_text(
         pass
 
     # letter_type에 따라 최종 에스페란토 문자 표기를 변환
+    letter_replacer = (_engine._convert_outside_http
+                       if reviewed_local_decompositions and assignment_edition == "current"
+                       else _engine.replace_esperanto_chars)
     if letter_type == 'ĉ ĝ ĥ ĵ ŝ ŭ (표준)':
-        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.x_to_circumflex)
-        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.hat_to_circumflex)
+        processed_text = letter_replacer(processed_text, _engine.x_to_circumflex)
+        processed_text = letter_replacer(processed_text, _engine.hat_to_circumflex)
     elif letter_type == 'cx gx hx jx sx ux (x형식)':
-        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.circumflex_to_x)
-        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.hat_to_x)
+        processed_text = letter_replacer(processed_text, _engine.circumflex_to_x)
+        processed_text = letter_replacer(processed_text, _engine.hat_to_x)
     elif letter_type == 'c^ g^ h^ j^ s^ u^ (^형식)':
-        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.x_to_hat)
-        processed_text = _engine.replace_esperanto_chars(processed_text, _engine.circumflex_to_hat)
+        processed_text = letter_replacer(processed_text, _engine.x_to_hat)
+        processed_text = letter_replacer(processed_text, _engine.circumflex_to_hat)
 
     return _engine.apply_ruby_html_header_and_footer(processed_text, format_type)
 
