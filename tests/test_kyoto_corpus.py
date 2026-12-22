@@ -182,6 +182,83 @@ class KyotoWords(unittest.TestCase):
             "sendota": "无妆a", "letero sendota": "信ᴸo 送待a",
             "@kler@on": "文on", "%kleron%": "kleron", "@insul@@ar@ojn": "岛群ojn",
         }
+        # Independent inflections of 62 more nouns. The spelling of a
+        # compound can differ from the units used for explanatory glosses.
+        noun_cases = {
+            "ag manier": ("办式", "ojn"),
+            "akuz ant": ("诉ᴬ在", "on oj ojn"),
+            "ali konstru ad": ("别建行", "on"),
+            "anark ist": ("无政家", "ojn"),
+            "aplik ad": ("用ᴬ行", "on oj ojn"),
+            "arog ant aĵ": ("傲在物", "on oj ojn"),
+            "aseptik": ("aseptik", "on oj ojn"),
+            "atom ism": ("子ᴬ主义", "on oj ojn"),
+            "aĉet um ad": ("买um行", "on"),
+            "aŭtor in": ("作ᴬ女", "ojn"),
+            "barok": ("barok", "ojn"),
+            "bicikl ad": ("车ᴮᶜ行", "on oj ojn"),
+            "brigad an": ("旅ᴮ员", "on oj ojn"),
+            "diskriminaci ad": ("歧行", "on"),
+            "el japan ig ad": ("出japan使行", "on"),
+            "etno log": ("族ᴱo学家", "ojn"),
+            "film direktor": ("影ᶠ导ᴰ", "ojn"),
+            "frand aĵ": ("品物", "on oj ojn"),
+            "grand duk uj": ("大爵ᴰ器", "on"),
+            "gvid ist": ("导家", "ojn"),
+            "help ad": ("助行", "ojn"),
+            "help int": ("助过", "ojn"),
+            "inform ad": ("告行", "ojn"),
+            "inter ag ad": ("间办行", "on"),
+            "invent aĵ": ("创ᴵ物", "ojn"),
+            "klaŭstr": ("修院ᴷᵁ̆", "ojn"),
+            "kok in ej": ("鸡女所", "ojn"),
+            "konserv il": ("存ᴷ具", "on oj ojn"),
+            "kontakt ad": ("接行", "on"),
+            "krokodil ad": ("鳄行", "on"),
+            "labor eg": ("劳巨", "on"),
+            "labor feri ad": ("劳假行", "on oj ojn"),
+            "mal dik ul et": ("反厚者小", "on"),
+            "mal util": ("反益", "ojn"),
+            "mastr ad": ("主行", "ojn"),
+            "oksid ad": ("氧化行", "on oj ojn"),
+            "pli bon ig ad": ("更良使行", "on"),
+            "pren ad": ("拿行", "ojn"),
+            "radio eter": ("radioeter", "on oj ojn"),
+            "raport ad": ("报ᴿ行", "ojn"),
+            "sam klub an": ("同社ᴷ员", "on oj ojn"),
+            "sam lok an": ("同处员", "on oj ojn"),
+            "selekt": ("选ˢ", "on"),
+            "sen hav": ("无有", "on"),
+            "sever ec": ("严性", "ojn"),
+            "sin mort ig": ("己n死使", "ojn"),
+            "sin prezent": ("己n呈", "ojn"),
+            "singapur an": ("singapur员", "on oj ojn"),
+            "taks ant": ("评在", "ojn"),
+            "tegment et": ("顶ᵀ小", "on"),
+            "telefon int": ("远声ᶠᴼ过", "on oj ojn"),
+            "tibetolog": ("tibeto学家", "on oj ojn"),
+            "tra ir": ("穿往", "ojn"),
+            "trans port ad": ("越运行", "on"),
+            "uro logi": ("尿ᵁᴼ学ᴸᴳ", "ojn"),
+            "ven ig": ("来使", "on oj ojn"),
+            "verk ant": ("作在", "ojn"),
+            "vor em": ("贪食倾", "ojn"),
+            "ĉef urb an": ("首市员", "on oj ojn"),
+            "ĉeval et": ("马小", "ojn"),
+            "ĉiĉeron ad": ("导ᶜ̂行", "on"),
+            "ŝpar kont": ("省账", "ojn"),
+        }
+        boundaries = {}
+        for decomposition, (han, endings) in noun_cases.items():
+            parts = decomposition.split()
+            for ending in endings.split():
+                form = "".join(parts) + ending
+                self.assertNotIn(form, inflected)
+                inflected[form] = han + ending
+                boundaries[form] = parts
+        self.assertEqual(len(boundaries), 100)
+        inflected.update({"%selekton%": "selekton", "TELEFONINTOJN": "远声ᶠᴼ过OJN",
+                          "Sinprezentojn": "己n呈ojn", "krokodilo": "鳄o"})
         lines.extend(inflected)
         lines.extend(checked)
         text = "\n".join(lines)
@@ -233,6 +310,13 @@ class KyotoWords(unittest.TestCase):
         self.assertIn("髄膜炎", gloss["@meningit@on"])
         self.assertIn("硝酸塩", gloss["@nitrat@ojn"])
         self.assertNotIn("分数", gloss["spiciston"])
+        for form, parts in boundaries.items():
+            self.assertEqual([m[1] for m in TAG.finditer(gloss[form])], parts, form)
+        for form in ("selekton", "senhavon"):
+            self.assertNotIn("分数", gloss[form])
+        self.assertIn("学者", gloss["etnologojn"])
+        self.assertIn("ワニ", gloss["krokodilo"])
+        self.assertIn("他言語", gloss["krokodiladon"])
         self.assertIn("満州", gloss["manĉura"])
         self.assertIn("正男", gloss["Masao"])
         for word in ("Spotify", "Harvard", "Hiroko", "https://example.org/lingvo",
