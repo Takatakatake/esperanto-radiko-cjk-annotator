@@ -44,6 +44,16 @@ def load(filename):
 
 
 class KyotoWords(unittest.TestCase):
+    def test_marker_lookalikes(self):
+        app = load("esp_text_replacement_module")
+        for text in ("@RADİO@@ETER@OJN", "@sın@@prezent@ojn", "@testo kaj tranſportadon@"):
+            matches = app._at_enclosed_matches(text)
+            overrides = {}
+            result = app._local_noun_context(
+                text, matches, overrides, [], "HTML格式_Ruby文字_大小调整", str)
+            self.assertEqual(result, matches)
+            self.assertEqual(overrides, {})
+
     def test_boundaries(self):
         app = load("esp_text_replacement_module")
         expected = {w.replace("/", ""): w for w in EXPECTED}

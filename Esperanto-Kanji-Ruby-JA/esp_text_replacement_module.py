@@ -1888,7 +1888,7 @@ def _local_noun_context(text, matches, overrides, local_rules, format_type, rend
     for m in _LOCAL_CUT_NOUN.finditer(text):
         parts = [p.span() for p in AT_PATTERN.finditer(text, *m.span())]
         word = m[1].replace('@', '')
-        if (all(p in spans for p in parts) and
+        if (word.isascii() and all(p in spans for p in parts) and
                 (word.islower() or word.istitle() or word.isupper())):
             targets[word] = re.sub('oj?n?$', '', word.lower())
             groups.append((m, parts, word))
@@ -1901,7 +1901,7 @@ def _local_noun_context(text, matches, overrides, local_rules, format_type, rend
         hits = []
         for m in _LOCAL_PHRASE_NOUN.finditer(payload):
             word = m[0]
-            if not (word.islower() or word.istitle() or word.isupper()):
+            if not word.isascii() or not (word.islower() or word.istitle() or word.isupper()):
                 continue
             # An explicit transport atom is valid even before another marker.
             # Never extend a phrase-final noun into a following word fragment.
