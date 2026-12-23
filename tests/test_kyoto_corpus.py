@@ -61,6 +61,13 @@ class KyotoWords(unittest.TestCase):
         app = load("esp_text_replacement_module")
         ed = load("esp_assignment_edition")
         ov = load("esp_overlay_module")
+        # A hyphenated fragment can also go through stranded-letter repair.
+        # The accusative must not turn into the fractional suffix there.
+        for word, decomposition in (("selekton", "selekt/o/n"), ("senhavon", "sen/hav/o/n")):
+            self.assertEqual(ov.autofix_decomp(word, str(DATA), "current"), decomposition)
+            candidate = ov.build_correction(decomposition, str(DATA), "current")
+            for mode in ("kanji", "ruby"):
+                self.assertTrue(dict(candidate[mode])[word].endswith("on"))
         skip = app.import_placeholders(str(DATA / "placeholders_skip.txt"))
         local = app.import_placeholders(str(DATA / "placeholders_localcapture.txt"))
         words = [s.replace("/", "") for s in EXPECTED]
@@ -259,6 +266,15 @@ class KyotoWords(unittest.TestCase):
         self.assertEqual(len(boundaries), 100)
         inflected.update({"%selekton%": "selekton", "TELEFONINTOJN": "远声ᶠᴼ过OJN",
                           "Sinprezentojn": "己n呈ojn", "krokodilo": "鳄o"})
+        # A local reading in the same input can trigger an automatic
+        # second pass. It must not redefine ordinary trans + port + ad.
+        lines.extend(["@transportadon@", "@maldikuleton@", "test-%selekton%",
+                      "https://example.org/test-selekton"])
+        tails = ("selekton", "senhavon", "maldikuleton", "transportadon")
+        for word in tails:
+            inflected["test-" + word] = "测ᵀ-" + inflected[word]
+            boundaries["test-" + word] = ["test"] + boundaries[word]
+        inflected.update({"Transportadon": "越运行on", "TRANSPORTADON": "越运行ON"})
         lines.extend(inflected)
         lines.extend(checked)
         text = "\n".join(lines)
@@ -314,6 +330,17 @@ class KyotoWords(unittest.TestCase):
             self.assertEqual([m[1] for m in TAG.finditer(gloss[form])], parts, form)
         for form in ("selekton", "senhavon"):
             self.assertNotIn("分数", gloss[form])
+        for word in ("Transportadon", "TRANSPORTADON"):
+            self.assertEqual([m[1].lower() for m in TAG.finditer(gloss[word])],
+                             ["trans", "port", "ad"])
+        for word in tails:
+            form = "test-" + word
+            self.assertEqual([m[2] for m in TAG.finditer(outputs["kanji"][form])],
+                             boundaries[form])
+            self.assertTrue(gloss[form].endswith("on"))
+        self.assertTrue(pure["test-%selekton%"].endswith("-selekton"))
+        self.assertEqual(pure["https://example.org/test-selekton"],
+                         "https://example.org/test-selekton")
         self.assertIn("学者", gloss["etnologojn"])
         self.assertIn("ワニ", gloss["krokodilo"])
         self.assertIn("他言語", gloss["krokodiladon"])

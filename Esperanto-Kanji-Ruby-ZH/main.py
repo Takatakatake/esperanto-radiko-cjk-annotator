@@ -300,6 +300,7 @@ def convert_submitted_text(
         bundled_path and editions.supports_reviewed_local_decompositions(bundled_path)
     )
 
+    _protected_overlay_forms = set()
     if bundled_path:
         try:
             _ov = _overlay
@@ -313,6 +314,8 @@ def convert_submitted_text(
             if _ov_entries:
                 # 自作JSONモードは形式が不明のため補正オーバーレイ(HTML)は適用しない
                 replacements_final_list = _ov.merge_overlay(replacements_final_list, _ov_entries)
+                if assignment_edition == "current":
+                    _protected_overlay_forms = {entry[0].strip() for entry in _ov_entries}
                 st.info(f"正在自动应用 {len(_ov.load_corrections(DATA_DIR))} 条词根分解质量校正（**无需操作**。可在「词根分解的手动校正」页面查看·编辑）。")
         except Exception:
             pass
@@ -357,6 +360,10 @@ def convert_submitted_text(
         _afmode = "kanji" if selected_option in ("🈶 汉字化（汉字＋词根Ruby）", "✂️ 汉字化·纯替换（无标签文本）") else "ruby"  # sample_btn_marker
         _auto_strip_pure = (selected_option == "✂️ 汉字化·纯替换（无标签文本）")
         _auto = _ovx.auto_overlay_entries(processed_text, DATA_DIR, _afmode, assignment_edition)
+        # An @ span can trigger a second pass for the same word elsewhere.
+        # Keep corrections actually applied above, including their case variants.
+        if _auto and _protected_overlay_forms:
+            _auto = [entry for entry in _auto if entry[0].strip() not in _protected_overlay_forms]
         if _auto and _auto_strip_pure:
             import re as _re_af
             _auto = [[o, _re_af.sub(r"</?ruby>", "", _re_af.sub(r"<rt[^>]*>.*?</rt>", "", n, flags=_re_af.DOTALL | _re_af.IGNORECASE), flags=_re_af.IGNORECASE), ph] for o, n, ph in _auto]
