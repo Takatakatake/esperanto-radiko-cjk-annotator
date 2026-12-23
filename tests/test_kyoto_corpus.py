@@ -264,6 +264,19 @@ class KyotoWords(unittest.TestCase):
                 inflected[form] = han + ending
                 boundaries[form] = parts
         self.assertEqual(len(boundaries), 100)
+        marked_parts = {}
+        for form, parts in boundaries.items():
+            key = "@" + form + "@"
+            # The local dictionary permits independent arogant. Keep it.
+            if form.startswith("arogantaĵ"):
+                inflected[key] = "傲ᴬᴺ物" + form[len("arogantaĵ"):]
+                marked_parts[key] = ["arogant", "aĵ"]
+            else:
+                inflected[key] = inflected[form]
+                marked_parts[key] = parts
+        inflected.update({"@arogant@@aĵ@on": "傲ᴬᴺ物on", "@on@": "分",
+                          "@aseptik@on": "aseptikon", "@barok@ojn": "barokojn",
+                          "@tibetolog@oj": "tibeto学家oj"})
         inflected.update({"%selekton%": "selekton", "TELEFONINTOJN": "远声ᶠᴼ过OJN",
                           "Sinprezentojn": "己n呈ojn", "krokodilo": "鳄o"})
         # A local reading in the same input can trigger an automatic
@@ -347,6 +360,12 @@ class KyotoWords(unittest.TestCase):
         self.assertIn("髄膜炎", gloss["@meningit@on"])
         self.assertIn("硝酸塩", gloss["@nitrat@ojn"])
         self.assertNotIn("分数", gloss["spiciston"])
+        for key, parts in marked_parts.items():
+            self.assertEqual([m[1] for m in TAG.finditer(gloss[key])], parts, key)
+        for key, term in (("@granddukujon@", "国"), ("@aseptik@on", "無菌"),
+                          ("@krokodiladon@", "他言語"), ("@urologiojn@", "尿"),
+                          ("@etnologojn@", "学者"), ("@tibetolog@oj", "チベット学者")):
+            self.assertIn(term, gloss[key])
         for form, parts in boundaries.items():
             self.assertEqual([m[1] for m in TAG.finditer(gloss[form])], parts, form)
         for form in ("selekton", "senhavon"):
