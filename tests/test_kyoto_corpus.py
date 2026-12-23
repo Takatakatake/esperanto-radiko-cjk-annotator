@@ -44,6 +44,16 @@ def load(filename):
 
 
 class KyotoWords(unittest.TestCase):
+    def test_marker_lookalikes(self):
+        app = load("esp_text_replacement_module")
+        for text in ("@RADİO@@ETER@OJN", "@sın@@prezent@ojn", "@testo kaj tranſportadon@"):
+            matches = app._at_enclosed_matches(text)
+            overrides = {}
+            result = app._local_noun_context(
+                text, matches, overrides, [], "HTML格式_Ruby文字_大小调整", str)
+            self.assertEqual(result, matches)
+            self.assertEqual(overrides, {})
+
     def test_boundaries(self):
         app = load("esp_text_replacement_module")
         expected = {w.replace("/", ""): w for w in EXPECTED}
@@ -309,6 +319,22 @@ class KyotoWords(unittest.TestCase):
                 ("test--", "测ᵀ--", "", ""), ("test_", "测ᵀ_", "", ""),
             ):
                 inflected[left + word + right] = pre + inflected[word] + post
+        # Resolve ambiguous atoms only inside the reviewed nouns. Keep the
+        # selected independent arogant alternative and fraction marker.
+        for ending in ("on", "oj", "ojn"):
+            inflected["@arogant@@aĵ@" + ending] = "傲ᴬᴺ物" + ending
+            inflected["@radio@@eter@" + ending] = "radioeter" + ending
+            inflected["@singapur@@an@" + ending] = "singapur员" + ending
+        inflected.update({
+            "@el@@japan@@ig@@ad@on": "出japan使行on", "@etno@@log@ojn": "族ᴱo学家ojn",
+            "@sin@@mort@@ig@ojn": "己n死使ojn", "@sin@@prezent@ojn": "己n呈ojn",
+            "@sin@": "怀", "@trans@@port@@ad@@on@": "越运行分",
+            "@testo kaj transportadon@": "测ᵀo 和ᴷ 越运行on",
+            "@testo kaj %transportadon%@": "测ᵀo 和ᴷ transportadon",
+        })
+        for marker in ("@transport@@ad@on", "@transport@adon", "@trans@@port@adon",
+                       "@transportado@n", "@transport@@adon@", "@trans@@port@@adon@"):
+            inflected[marker] = "越运行on"
         lines.extend(inflected)
         lines.extend(checked)
         text = "\n".join(lines)
@@ -328,6 +354,11 @@ class KyotoWords(unittest.TestCase):
             ed._load_lists_cached.clear()
             del rules, atoms, short
         gloss = outputs["ruby"]
+        self.assertIn("学者", gloss["@etno@@log@ojn"])
+        for key in ("@transport@@ad@on", "@testo kaj transportadon@", "@transport@adon"):
+            self.assertEqual([m[1] for m in TAG.finditer(gloss[key])][-3:], ["trans", "port", "ad"])
+            self.assertTrue(gloss[key].endswith("on"))
+
         for exp, word, sent in zip(EXPECTED, words, lines[:len(words)], strict=True):
             raw = re.sub("<[^>]+>", "", TAG.sub(lambda t: "|" + t[1] + "|", gloss[sent]))
             actual = raw.replace("&nbsp;", " ").replace("||", "|").strip("|")
