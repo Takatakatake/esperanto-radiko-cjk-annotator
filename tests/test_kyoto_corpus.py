@@ -268,13 +268,34 @@ class KyotoWords(unittest.TestCase):
                           "Sinprezentojn": "己n呈ojn", "krokodilo": "鳄o"})
         # A local reading in the same input can trigger an automatic
         # second pass. It must not redefine ordinary trans + port + ad.
-        lines.extend(["@transportadon@", "@maldikuleton@", "test-%selekton%",
-                      "https://example.org/test-selekton"])
+        lines.extend(["test-%selekton%", "https://example.org/test-selekton"])
         tails = ("selekton", "senhavon", "maldikuleton", "transportadon")
         for word in tails:
             inflected["test-" + word] = "测ᵀ-" + inflected[word]
             boundaries["test-" + word] = ["test"] + boundaries[word]
         inflected.update({"Transportadon": "越运行on", "TRANSPORTADON": "越运行ON"})
+        # An entire local word may be a noun with an accusative ending.
+        # Internal @ cuts, % protection and the surrounding text stay separate.
+        for word in tails:
+            inflected["@" + word + "@"] = inflected[word]
+            inflected["%" + word + "%"] = word
+        inflected["@trans@@port@@ad@on"] = inflected["transportadon"]
+        inflected["@mal@@dik@@ul@@et@on"] = inflected["maldikuleton"]
+        inflected["@TRANSPORTADON@"] = "越运行ON"
+        for word in ("maldikuleton", "transportadon"):
+            stem, han = word[:-2], inflected[word][:-2]
+            for ending in ("", "o", "on", "oj", "ojn"):
+                inflected["@" + stem + ending + "@"] = han + ending
+                inflected["@" + stem + "@" + ending] = han + ending
+            for left, pre, right, post in (
+                ("-", "-", "", ""), ("--", "--", "", ""),
+                ("provo-", "试o-", "-test", "-测ᵀ"), ("test-", "测ᵀ-", "-", "-"),
+                ("xx_", "xx_", "", ""), ("*", "*", "-o", "-o"),
+                ("test-", "测ᵀ-", "-al", "-向"), ("1-", "1-", "", ""),
+                ("test-", "测ᵀ-", "-ojn", "-ojn"), ("test-", "测ᵀ-", "-kaj", "-和ᴷ"),
+                ("test--", "测ᵀ--", "", ""), ("test_", "测ᵀ_", "", ""),
+            ):
+                inflected[left + word + right] = pre + inflected[word] + post
         lines.extend(inflected)
         lines.extend(checked)
         text = "\n".join(lines)
@@ -341,6 +362,12 @@ class KyotoWords(unittest.TestCase):
         self.assertTrue(pure["test-%selekton%"].endswith("-selekton"))
         self.assertEqual(pure["https://example.org/test-selekton"],
                          "https://example.org/test-selekton")
+        for word in tails:
+            key = "@" + word + "@"
+            self.assertEqual([m[1] for m in TAG.finditer(gloss[key])], boundaries[word])
+            self.assertEqual([m[2] for m in TAG.finditer(outputs["kanji"][key])], boundaries[word])
+            self.assertTrue(gloss[key].endswith("on"))
+            self.assertNotIn("<ruby>", gloss["%" + word + "%"])
         self.assertIn("学者", gloss["etnologojn"])
         self.assertIn("ワニ", gloss["krokodilo"])
         self.assertIn("他言語", gloss["krokodiladon"])

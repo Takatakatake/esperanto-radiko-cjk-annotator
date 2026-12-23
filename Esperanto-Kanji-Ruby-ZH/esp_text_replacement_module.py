@@ -1671,9 +1671,19 @@ _NOUN_ORDINARY = {
     for stem, (_, kanji, glosses) in _NOUN_PARADIGMS.items()
     for ending in (kanji + ' ' + glosses).split()
 }
+# Whole local inputs only. Do not infer local readings for the rest
+# of the ordinary-only paradigms or override an explicit internal cut.
+_MARKED_REVIEWED = {
+    stem + ending: stem for stem in ('transportad', 'maldikulet')
+    for ending in ('', 'o', 'on', 'oj', 'ojn')
+}
+_MARKED_REVIEWED.update({'selekton': 'selekt', 'senhavon': 'senhav'})
+_NOUN_MARKED.update(_MARKED_REVIEWED)
 # Only these complete accusatives have also been reviewed as the final
 # element of a hyphenated word. Leave the head and hyphen to their own rules.
 _REVIEWED_NOUN_TAILS = frozenset(('selekton', 'senhavon', 'maldikuleton', 'transportadon'))
+# At punctuation keep the complete item; never consume the separators.
+_DELIMITED_ACCUSATIVES = frozenset(('maldikuleton', 'transportadon'))
 _SAM_CLASSMATE = re.compile(r"(?<![\w@%-])(sam-klasanoj?n?)(?![\w@%-])", re.I)
 _NOUN_LATIN = frozenset(('arab', 'grek', 'salat', 'gotik', 'tereftalat',
                          'barok', 'aseptik', 'radioeter'))
@@ -1789,9 +1799,11 @@ def _marked_paradigm_readings(text, matches, local_rules, format_type):
             continue
         left = text[match.start()-1:match.start()] if match.start() else ''
         tail = text[match.end():match.end()+5]
-        if _JOINED_ROOT.match(left):
+        reviewed = word.lower() in _MARKED_REVIEWED
+        if _JOINED_ROOT.match(left) and not (reviewed and left in ('-', '_')):
             continue
-        if _JOINED_ROOT.match(tail) and not (len(word) == len(stem) and _MARKED_NOUN_END.match(tail)):
+        if (_JOINED_ROOT.match(tail) and not (reviewed and tail[0] in ('-', '_'))
+                and not (len(word) == len(stem) and _MARKED_NOUN_END.match(tail))):
             continue
         chosen[match.start()] = (word, stem)
     values = _render_nouns(dict(chosen.values()), local_rules, format_type, marked=True)
@@ -1804,18 +1816,23 @@ def _reviewed_inflections(text, local_rules, format_type):
         return [], {}
     rules = _INFLECTED_GLOSSES if gloss else _INFLECTED_HAN
     matches, selected, nouns = [], {}, {}
-    for match in _RECHECK_WORD.finditer(text):
+    # Look through underscores only for the two complete forms below.
+    # The scan is length-preserving; inspect actual neighbours on the input.
+    for match in _RECHECK_WORD.finditer(text.replace('_', ' ')):
         word = match[1]
         key = word.lower()
         regular = word.islower() or word.istitle() or word.isupper()
+        left = text[match.start()-1:match.start()] if match.start() else ''
+        right = text[match.end():match.end()+1]
+        delimited = regular and key in _DELIMITED_ACCUSATIVES
+        if not delimited and '_' in (left, right):
+            continue
         if not gloss and (word in _KANJI_SPELLINGS or (regular and key in _KANJI_UNMAPPED)):
             parts = ()
         elif regular and key in _NOUN_ORDINARY:
-            left = text[match.start()-1:match.start()] if match.start() else ''
-            right = text[match.end():match.end()+1]
-            if _JOINED_ROOT.match(right):
+            if _JOINED_ROOT.match(right) and not (delimited and right in ('-', '_')):
                 continue
-            if _JOINED_ROOT.match(left):
+            if _JOINED_ROOT.match(left) and not (delimited and left in ('-', '_')):
                 # Do not interpret a bare suffix, an explicit boundary or
                 # the middle of a longer compound as an ordinary noun.
                 if not (left == '-' and key in _REVIEWED_NOUN_TAILS
