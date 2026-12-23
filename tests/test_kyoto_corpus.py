@@ -335,6 +335,14 @@ class KyotoWords(unittest.TestCase):
         for marker in ("@transport@@ad@on", "@transport@adon", "@trans@@port@adon",
                        "@transportado@n", "@transport@@adon@", "@trans@@port@@adon@"):
             inflected[marker] = "越运行on"
+        inflected.update({
+            "Mi vidis transportadon.": "我 见is 越运行on.",
+            "@Mi vidis transportadon.@": "我 见is 越运行on.",
+            "@Mi vidus transportadon.@": "我 见us 越运行on.",
+            "@vidis@": "见is", "@VIDIS@": "见IS", "@Vidus@": "见us",
+            "@vid@is": "见is", "@vid@@is@": "见is", "@vi@@dis@": "你散",
+            "%vidis%": "vidis", "%Mi vidis transportadon.%": "Mi vidis transportadon.",
+        })
         lines.extend(inflected)
         lines.extend(checked)
         text = "\n".join(lines)
@@ -354,6 +362,14 @@ class KyotoWords(unittest.TestCase):
             ed._load_lists_cached.clear()
             del rules, atoms, short
         gloss = outputs["ruby"]
+        for end in ("is", "us"):
+            key = "@Mi vid" + end + " transportadon.@"
+            self.assertEqual([m[1] for m in TAG.finditer(gloss[key])],
+                             ["Mi", "vid", end, "trans", "port", "ad"])
+            self.assertIn("見る", gloss[key])
+        self.assertEqual([m[1] for m in TAG.finditer(gloss["@vi@@dis@"])], ["vi", "dis"])
+        self.assertNotIn("<ruby>", gloss["%vidis%"])
+
         self.assertIn("学者", gloss["@etno@@log@ojn"])
         for key in ("@transport@@ad@on", "@testo kaj transportadon@", "@transport@adon"):
             self.assertEqual([m[1] for m in TAG.finditer(gloss[key])][-3:], ["trans", "port", "ad"])
