@@ -553,6 +553,7 @@ from reviewed_but_simpati_20261220 import migrate_root_map as migrate_but_simpat
 from reviewed_seed_twelve_20261221 import migrate_root_map as migrate_seed_twelve_20261221_roots, migrate_word_pairs as migrate_seed_twelve_20261221_words
 from reviewed_formi_nine_20261221 import migrate_root_map as migrate_formi_nine_20261221_roots, migrate_word_pairs as migrate_formi_nine_20261221_words
 from reviewed_condor_20261221 import migrate_root_map as migrate_condor_20261221_roots, migrate_word_pairs as migrate_condor_20261221_words
+from reviewed_raflezi_five_20261224 import migrate_root_map as migrate_raflezi_five_20261224_roots, migrate_word_pairs as migrate_raflezi_five_20261224_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -623,6 +624,7 @@ authority = migrate_but_simpati_20261220_roots(authority)
 authority = migrate_seed_twelve_20261221_roots(authority)
 authority = migrate_formi_nine_20261221_roots(authority)
 authority = migrate_condor_20261221_roots(authority)
+authority = migrate_raflezi_five_20261224_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -693,6 +695,7 @@ wk_new = migrate_but_simpati_20261220_words(wk_new)
 wk_new = migrate_seed_twelve_20261221_words(wk_new)
 wk_new = migrate_formi_nine_20261221_words(wk_new)
 wk_new = migrate_condor_20261221_words(wk_new)
+wk_new = migrate_raflezi_five_20261224_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv

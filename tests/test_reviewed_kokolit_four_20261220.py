@@ -121,7 +121,12 @@ class KokolitFour(unittest.TestCase):
             "vulturo": "秃鹰o", "@vultur@o": "秃鹰o",
             "lentisko": "木ᴸˢo", "@lentisk@o": "木ᴸˢo",
         })
-        for stem, label in {**APPROVED, **plants_and_compounds, **seeds_and_owls, **condors, "simpati": "共ˢ情", "malsimpati": "反共ˢ情",
+        new_roots = {"birg": "蟹ᴮ", "raflezi": "花ᴿ", "kamemor": "果ᴷᴹ",
+                     "simfalang": "猿ˢᶠ", "gibon": "猿ᴳ"}
+        cases.update({"@birg@@on@": "蟹ᴮ分", "@Raflezion@": "花ᴿon",
+                      "@SIMFALANGON@": "猿ˢᶠON", "%gibono%": "gibono",
+                      "%kamemorojn%": "kamemorojn"})
+        for stem, label in {**APPROVED, **plants_and_compounds, **seeds_and_owls, **condors, **new_roots, "simpati": "共ˢ情", "malsimpati": "反共ˢ情",
                             "simpatiant": "共ˢ情在", "malsimpatiant": "反共ˢ情在", "kokolitul": "粒石ᴸᵀ者",
                             "anakardiac": "腰果ᴬᴺ科ᴬ"}.items():
             for end in ("o", "on", "oj", "ojn", "a", "aj", "an", "ajn", "e", "en"):
@@ -203,6 +208,14 @@ class KokolitFour(unittest.TestCase):
             words.update({"@kondoron@": [condor], "@katartan@": [cathartes],
                           "@katartedoj@": [cathartes, family], "@katart@edoj": [cathartes, family],
                           "@katart@@ed@ojn": [cathartes, family], "@kondor@@on@": [condor, fraction]})
+            glosses = {
+                "JA": ("ヤシガニ", "ラフレシア属", "ホロムイイチゴ", "フクロテナガザル", "テナガザル"),
+                "ZH": ("椰子蟹", "大王花属", "云莓", "合趾猿", "长臂猿"),
+                "KO": ("야자집게", "라플레시아속", "클라우드베리", "시아망", "긴팔원숭이"),
+            }[lang]
+            for stem, gloss in zip(("birg", "raflezi", "kamemor", "simfalang", "gibon"), glosses):
+                words[f"@{stem}on@"] = [gloss]
+                words[f"@{stem}@@on@"] = [gloss, fraction]
             words["@simpati@@on@"] = [empathy, fraction]
             for end in ("on", "an"):
                 words[f"@simpati{end}@"] = [empathy]

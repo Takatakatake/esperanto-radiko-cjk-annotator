@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "history": [
+    "花・果・猿・蟹の上付きなしの表記は、それぞれ flor・frukt・simi・krab が引き続き使う。ヤシガニはヤドカリの仲間で、蟹は呼び名に基づく目印として使う。",
+    "旧表記の草ᴿᶠ、草ᴷᴬᴹ、猴ˢᴹ、猴ᴳ、虾ᴮはそれぞれ従来の語根に戻せるように確保する。"
+  ],
+  "date": "2026-12-24",
+  "version": "raflezi-five-20261224",
+  "assignments": {
+    "birg": {
+      "before": "虾ᴮ",
+      "after": "蟹ᴮ"
+    },
+    "raflezi": {
+      "before": "草ᴿᶠ",
+      "after": "花ᴿ"
+    },
+    "kamemor": {
+      "before": "草ᴷᴬᴹ",
+      "after": "果ᴷᴹ"
+    },
+    "simfalang": {
+      "before": "猴ˢᴹ",
+      "after": "猿ˢᶠ"
+    },
+    "gibon": {
+      "before": "猴ᴳ",
+      "after": "猿ᴳ"
+    }
+  },
+  "retained": {
+    "flor": "花",
+    "frukt": "果",
+    "simi": "猿",
+    "krab": "蟹",
+    "pagur": "蟹ᴾ",
+    "rubus": "果ᴿᴮ",
+    "frag": "果ᶠᴳ",
+    "kankr": "虾",
+    "goril": "猩",
+    "makak": "猴ᴹᴷ",
+    "orangutan": "猩ᴼ",
+    "kondor": "秃鹰ᴷᴺ",
+    "katart": "秃鹰ᴷ",
+    "lentisk": "木ᴸˢ"
+  },
+  "rationale": {
+    "raflezi": "ラフレシア属。PIV が挙げる巨大な花を手掛かりに、花を意味する flor と花を共用する。頭文字のᴿで区別する。",
+    "kamemor": "ホロムイイチゴ。PIV では植物とその果実の両方を指す。食べられる橙黄色の実に着目し、frukt や同じキイチゴ属の rubus と果を共用する。k と m からᴷᴹを取る。",
+    "simfalang": "フクロテナガザル。PIV はテナガザルに近縁と説明する。gibon とともに simi の猿を共用し、s と f から取ったˢᶠで区別する。",
+    "gibon": "テナガザル。和名と、PIV が述べる長い腕をもつ類人猿という特徴から、simi や simfalang と猿を共用する。識別子ᴳは従来どおり。",
+    "birg": "ヤシガニ。和名の「ガニ」が記憶の手掛かりになり、ヤドカリを表す pagur の表記ともそろうため、蟹を共用する。識別子ᴮは従来どおり。"
+  },
+  "pending": [],
+  "references": {
+    "PIV 2020・raflezio": "https://vortaro.net/#raflezio_kd",
+    "PIV 2020・kamemoro": "https://vortaro.net/#kamemoro_kd",
+    "PIV 2020・simfalango": "https://vortaro.net/#simfalango_kd",
+    "PIV 2020・gibono": "https://vortaro.net/#gibono_kd",
+    "PIV 2020・birgo": "https://vortaro.net/#birgo_kd",
+    "PIV 2020・paguro": "https://vortaro.net/#paguro_kd"
+  }
+}
