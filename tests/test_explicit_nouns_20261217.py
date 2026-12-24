@@ -44,7 +44,7 @@ EXPECTED = {
     "metencefal": "后ᴹ脑ᴱ",
     "milion": "百万",
     "morfi": "形ᴹᴵ",
-    "naftil": "原油基",
+    "naftil": "原油基ᴵ",
     "nan": "矮",
     "nukleozid": "核ᴺ糖ᴼ子",
     "okt": "八度ᴼᴷ",
