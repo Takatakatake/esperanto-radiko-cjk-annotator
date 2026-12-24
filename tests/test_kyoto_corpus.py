@@ -346,6 +346,18 @@ class KyotoWords(unittest.TestCase):
             "@malfermita@": "反闭受a", "@venu@": "来u", "@ŝin@": "她n",
             "@ridemaj@": "笑倾aj", "@pacigas@": "和使as", "@manon@": "手on",
             "@malbelan@": "反美an", "@plian@": "更an",
+            "tion": "那on", "tionon": "tionon", "83@Tion@": "83那on",
+            "@tion@@o@": "tiono", "@naftil@@o@": "原油基o",
+            "@tion@": "那on", "@tio@n": "那on", "@TION@": "那ON",
+            "@tion@o": "tiono", "@tiono@": "tiono", "@tionon@": "tionon",
+            "@Tion@ojn": "Tionojn", "@TIONOJN@": "TIONOJN",
+            "@tion@ kaj @tion@o": "那on 和ᴷ tiono",
+            "@Mi vidis tion.@": "我 见is 那on.",
+            "@Mi vidis tionon.@": "我 见is tionon.",
+            "@naftilo@": "原油基o", "@naftil@o": "原油基o",
+            "@Naftilon@": "原油基on", "@NAFTILOJN@": "原油基OJN",
+            "@Mi vidis naftilon.@": "我 见is 原油基on.",
+            "@naft@@il@o": "原油具o", "%naftilo%": "naftilo", "%tion%": "tion",
             "@vidis@": "见is", "@VIDIS@": "见IS", "@Vidus@": "见us",
             "@vid@is": "见is", "@vid@@is@": "见is", "@vi@@dis@": "你散",
             "%vidis%": "vidis", "%Mi vidis transportadon.%": "Mi vidis transportadon.",
@@ -369,6 +381,15 @@ class KyotoWords(unittest.TestCase):
             ed._load_lists_cached.clear()
             del rules, atoms, short
         gloss = outputs["ruby"]
+        self.assertEqual([m[1] for m in TAG.finditer(gloss["@tion@ kaj @tion@o"])],
+                         ["tio", "kaj", "tion"])
+        self.assertIn("それ", gloss["@tion@"])
+        for key in ("@tion@o", "@tiono@", "@tionon@"):
+            self.assertIn("チオン", gloss[key])
+            self.assertEqual([m[1] for m in TAG.finditer(gloss[key])], ["tion"])
+        for key in ("@naftilo@", "@naftil@o", "@Naftilon@"):
+            self.assertIn("ナフチル", gloss[key])
+            self.assertEqual([m[1].lower() for m in TAG.finditer(gloss[key])], ["naftil"])
         for end in ("is", "us"):
             key = "@Mi vid" + end + " transportadon.@"
             self.assertEqual([m[1] for m in TAG.finditer(gloss[key])],
