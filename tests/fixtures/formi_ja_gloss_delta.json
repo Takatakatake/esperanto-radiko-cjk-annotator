@@ -1,0 +1,267 @@
+{
+  "headwords": {
+    "formiat": "ギ酸塩",
+    "formiil": "ホルミル基",
+    "elektrodinamism": "動電現象・電気力学"
+  },
+  "segments": [
+    [
+      "elektr/o/dinam/ism",
+      [
+        [
+          "elektr",
+          "電気"
+        ],
+        [
+          "o",
+          "o"
+        ],
+        [
+          "dinam",
+          "力動"
+        ],
+        [
+          "ism",
+          "主義"
+        ]
+      ],
+      [
+        [
+          "elektr",
+          "電気"
+        ],
+        [
+          "o",
+          "o"
+        ],
+        [
+          "dinam",
+          "力"
+        ],
+        [
+          "ism",
+          "学"
+        ]
+      ]
+    ],
+    [
+      "form/i/at",
+      [
+        [
+          "form",
+          "蟻酸"
+        ],
+        [
+          "i",
+          "i"
+        ],
+        [
+          "at",
+          "酸塩"
+        ]
+      ],
+      [
+        [
+          "form",
+          "ギ酸"
+        ],
+        [
+          "i",
+          "i"
+        ],
+        [
+          "at",
+          "塩"
+        ]
+      ]
+    ],
+    [
+      "form/i/il",
+      [
+        [
+          "form",
+          "蟻酸"
+        ],
+        [
+          "i",
+          "i"
+        ],
+        [
+          "il",
+          "道具"
+        ]
+      ],
+      [
+        [
+          "form",
+          "ホルミル"
+        ],
+        [
+          "i",
+          "i"
+        ],
+        [
+          "il",
+          "基"
+        ]
+      ]
+    ]
+  ],
+  "ordinary": [
+    [
+      [
+        "elektrodinamism",
+        "<ruby>elektr<rt class=\"XXL_L\">電気</rt></ruby>o<ruby>dinamism<rt class=\"XXL_L\">力動主義</rt></ruby>",
+        "$21815$"
+      ],
+      [
+        "elektrodinamism",
+        "<ruby>elektr<rt class=\"XXL_L\">電気</rt></ruby>o<ruby>dinamism<rt class=\"XXL_L\">力学</rt></ruby>",
+        "$21815$"
+      ]
+    ],
+    [
+      [
+        "ELEKTRODINAMISM",
+        "<ruby>ELEKTR<rt class=\"XXL_L\">電気</rt></ruby>O<ruby>DINAMISM<rt class=\"XXL_L\">力動主義</rt></ruby>",
+        "$21815up$"
+      ],
+      [
+        "ELEKTRODINAMISM",
+        "<ruby>ELEKTR<rt class=\"XXL_L\">電気</rt></ruby>O<ruby>DINAMISM<rt class=\"XXL_L\">力学</rt></ruby>",
+        "$21815up$"
+      ]
+    ],
+    [
+      [
+        "Elektrodinamism",
+        "<ruby>Elektr<rt class=\"XXL_L\">電気</rt></ruby>o<ruby>dinamism<rt class=\"XXL_L\">力動主義</rt></ruby>",
+        "$21815cap$"
+      ],
+      [
+        "Elektrodinamism",
+        "<ruby>Elektr<rt class=\"XXL_L\">電気</rt></ruby>o<ruby>dinamism<rt class=\"XXL_L\">力学</rt></ruby>",
+        "$21815cap$"
+      ]
+    ],
+    [
+      [
+        "formiil",
+        "<ruby>form<rt class=\"XXL_L\">蟻酸</rt></ruby>i<ruby>il<rt class=\"XXS_S\">道<br>具</rt></ruby>",
+        "$115610$"
+      ],
+      [
+        "formiil",
+        "<ruby>form<rt class=\"S_S\">ホルミル</rt></ruby>i<ruby>il<rt class=\"S_S\">基</rt></ruby>",
+        "$115610$"
+      ]
+    ],
+    [
+      [
+        "FORMIIL",
+        "<ruby>FORM<rt class=\"XXL_L\">蟻酸</rt></ruby>I<ruby>IL<rt class=\"XS_S\">道具</rt></ruby>",
+        "$115610up$"
+      ],
+      [
+        "FORMIIL",
+        "<ruby>FORM<rt class=\"L_L\">ホルミル</rt></ruby>I<ruby>IL<rt class=\"XL_L\">基</rt></ruby>",
+        "$115610up$"
+      ]
+    ],
+    [
+      [
+        "Formiil",
+        "<ruby>Form<rt class=\"XXL_L\">蟻酸</rt></ruby>i<ruby>il<rt class=\"XXS_S\">道<br>具</rt></ruby>",
+        "$115610cap$"
+      ],
+      [
+        "Formiil",
+        "<ruby>Form<rt class=\"M_M\">ホルミル</rt></ruby>i<ruby>il<rt class=\"S_S\">基</rt></ruby>",
+        "$115610cap$"
+      ]
+    ],
+    [
+      [
+        "formiat",
+        "<ruby>form<rt class=\"XXL_L\">蟻酸</rt></ruby>i<ruby>at<rt class=\"XS_S\">酸塩</rt></ruby>",
+        "$115612$"
+      ],
+      [
+        "formiat",
+        "<ruby>form<rt class=\"XXL_L\">ギ酸</rt></ruby>i<ruby>at<rt class=\"XL_L\">塩</rt></ruby>",
+        "$115612$"
+      ]
+    ],
+    [
+      [
+        "FORMIAT",
+        "<ruby>FORM<rt class=\"XXL_L\">蟻酸</rt></ruby>I<ruby>AT<rt class=\"M_M\">酸塩</rt></ruby>",
+        "$115612up$"
+      ],
+      [
+        "FORMIAT",
+        "<ruby>FORM<rt class=\"XXL_L\">ギ酸</rt></ruby>I<ruby>AT<rt class=\"XXL_L\">塩</rt></ruby>",
+        "$115612up$"
+      ]
+    ],
+    [
+      [
+        "Formiat",
+        "<ruby>Form<rt class=\"XXL_L\">蟻酸</rt></ruby>i<ruby>at<rt class=\"XS_S\">酸塩</rt></ruby>",
+        "$115612cap$"
+      ],
+      [
+        "Formiat",
+        "<ruby>Form<rt class=\"XXL_L\">ギ酸</rt></ruby>i<ruby>at<rt class=\"XL_L\">塩</rt></ruby>",
+        "$115612cap$"
+      ]
+    ]
+  ],
+  "explicit": [
+    [
+      "formiat",
+      "<ruby>formiat<rt class=\"XXL_L\">ギ酸塩</rt></ruby>",
+      "@83000000@"
+    ],
+    [
+      "FORMIAT",
+      "<ruby>FORMIAT<rt class=\"XXL_L\">ギ酸塩</rt></ruby>",
+      "@83000001@"
+    ],
+    [
+      "Formiat",
+      "<ruby>Formiat<rt class=\"XXL_L\">ギ酸塩</rt></ruby>",
+      "@83000002@"
+    ],
+    [
+      "formiil",
+      "<ruby>formiil<rt class=\"S_S\">ホルミル基</rt></ruby>",
+      "@83000003@"
+    ],
+    [
+      "FORMIIL",
+      "<ruby>FORMIIL<rt class=\"XL_L\">ホルミル基</rt></ruby>",
+      "@83000004@"
+    ],
+    [
+      "Formiil",
+      "<ruby>Formiil<rt class=\"M_M\">ホルミル基</rt></ruby>",
+      "@83000005@"
+    ],
+    [
+      "elektrodinamism",
+      "<ruby>elektrodinamism<rt class=\"XL_L\">動電現象・電気力学</rt></ruby>",
+      "@83000006@"
+    ],
+    [
+      "ELEKTRODINAMISM",
+      "<ruby>ELEKTRODINAMISM<rt class=\"XXL_L\">動電現象・電気力学</rt></ruby>",
+      "@83000007@"
+    ],
+    [
+      "Elektrodinamism",
+      "<ruby>Elektrodinamism<rt class=\"XL_L\">動電現象・電気力学</rt></ruby>",
+      "@83000008@"
+    ]
+  ]
+}
