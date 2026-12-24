@@ -357,7 +357,7 @@ class KyotoWords(unittest.TestCase):
             "@naftolo@": "原油olo", "@naftolon@": "原油olon",
             "@naftol@@o@": "原油olo", "@naft@@ol@o": "原油比o",
             "@naftaleno@": "naftaleno", "@naftalen@on": "naftalenon",
-            "@Naftalio@": "Naftalio", "@naftalino@": "naftalino", "@nafteno@": "nafteno", "@naften@": "naften",
+            "@Naftalio@": "Naftalio", "@naftalino@": "naftalino", "@nafteno@": "nafteno", "@naften@": "naften", "@naft@en": "原油en",
             "@NAFTALENOJN@": "NAFTALENOJN", "@Mi vidis naftolon.@": "我 见is 原油olon.",
             "naftata acido": "原油盐ᴬa 酸o", "@naftata acido@": "原油盐ᴬa 酸o",
             "@naftata@ acido": "原油盐ᴬa 酸o",
