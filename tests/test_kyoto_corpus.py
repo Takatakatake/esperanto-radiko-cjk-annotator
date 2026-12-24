@@ -347,16 +347,30 @@ class KyotoWords(unittest.TestCase):
             "@ridemaj@": "笑倾aj", "@pacigas@": "和使as", "@manon@": "手on",
             "@malbelan@": "反美an", "@plian@": "更an",
             "tion": "那on", "tionon": "tionon", "83@Tion@": "83那on",
-            "@tion@@o@": "tiono", "@naftil@@o@": "原油基o",
+            "@tion@@o@": "tiono", "@naftil@@o@": "原油基ᴵo",
+            "naftan": "原油an", "naftaj": "原油aj", "naftajn": "原油ajn",
+            "naften": "naften", "naftena": "naftena", "naftenan": "naftenan",
+            "naftenaj": "naftenaj", "naftenajn": "naftenajn", "naftene": "naftene",
+            "naftenen": "naftenen", "Naftaliojn": "Naftaliojn",
+            "nafto": "原油o", "@nafton@": "原油on", "@naft@o": "原油o",
+            "naftilo": "原油基ᴵo", "naftolo": "原油olo", "@naftol@o": "原油olo",
+            "@naftolo@": "原油olo", "@naftolon@": "原油olon",
+            "@naftol@@o@": "原油olo", "@naft@@ol@o": "原油比o",
+            "@naftaleno@": "naftaleno", "@naftalen@on": "naftalenon",
+            "@Naftalio@": "Naftalio", "@naftalino@": "naftalino", "@nafteno@": "nafteno", "@naften@": "naften",
+            "@NAFTALENOJN@": "NAFTALENOJN", "@Mi vidis naftolon.@": "我 见is 原油olon.",
+            "naftata acido": "原油盐ᴬa 酸o", "@naftata acido@": "原油盐ᴬa 酸o",
+            "@naftata@ acido": "原油盐ᴬa 酸o",
+            "%naftolo%": "naftolo", "%naftaleno%": "naftaleno",
             "@tion@": "那on", "@tio@n": "那on", "@TION@": "那ON",
             "@tion@o": "tiono", "@tiono@": "tiono", "@tionon@": "tionon",
             "@Tion@ojn": "Tionojn", "@TIONOJN@": "TIONOJN",
             "@tion@ kaj @tion@o": "那on 和ᴷ tiono",
             "@Mi vidis tion.@": "我 见is 那on.",
             "@Mi vidis tionon.@": "我 见is tionon.",
-            "@naftilo@": "原油基o", "@naftil@o": "原油基o",
-            "@Naftilon@": "原油基on", "@NAFTILOJN@": "原油基OJN",
-            "@Mi vidis naftilon.@": "我 见is 原油基on.",
+            "@naftilo@": "原油基ᴵo", "@naftil@o": "原油基ᴵo",
+            "@Naftilon@": "原油基ᴵon", "@NAFTILOJN@": "原油基ᴵOJN",
+            "@Mi vidis naftilon.@": "我 见is 原油基ᴵon.",
             "@naft@@il@o": "原油具o", "%naftilo%": "naftilo", "%tion%": "tion",
             "@vidis@": "见is", "@VIDIS@": "见IS", "@Vidus@": "见us",
             "@vid@is": "见is", "@vid@@is@": "见is", "@vi@@dis@": "你散",
@@ -387,6 +401,12 @@ class KyotoWords(unittest.TestCase):
         for key in ("@tion@o", "@tiono@", "@tionon@"):
             self.assertIn("チオン", gloss[key])
             self.assertEqual([m[1] for m in TAG.finditer(gloss[key])], ["tion"])
+        for key in ("nafto", "@naft@o"):
+            self.assertIn("原油・ナフタレンの略", gloss[key])
+        self.assertEqual([m[2] for m in TAG.finditer(outputs["kanji"]["naftilo"])], ["naft", "il"])
+        self.assertIn("ナフタレン", gloss["@naftaleno@"])
+        self.assertIn("ナフトール", gloss["@naftolo@"])
+        self.assertNotIn("受動", gloss["naftata acido"])
         for key in ("@naftilo@", "@naftil@o", "@Naftilon@"):
             self.assertIn("ナフチル", gloss[key])
             self.assertEqual([m[1].lower() for m in TAG.finditer(gloss[key])], ["naftil"])

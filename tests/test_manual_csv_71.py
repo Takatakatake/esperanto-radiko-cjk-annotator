@@ -23,6 +23,8 @@ assert ADDED['antheli']['current'] == '抗ᴬᴺ日ᴴᴱ'
 ADDED['antheli'] = dict(ADDED['antheli'], current='反ᴬ日ᴴᴱ')
 assert ADDED['biplan']['current'] == '二ᴮ划'
 ADDED['biplan'] = dict(ADDED['biplan'], current='二ᴮ翼')
+assert ADDED['naftil']['current'] == '原油基'
+ADDED['naftil'] = dict(ADDED['naftil'], current='原油基ᴵ')
 REPORT = {'csv': [], 'manual': [], 'runtime': [], 'metadata': []}
 FORMATS = {'pure':'替换后文字列のみ(仅)保留(简单替换)',
            'kanji':'HTML格式_Ruby文字_大小调整_汉字替换',
@@ -748,7 +750,7 @@ class ManualCsv71Tests(unittest.TestCase):
         self.assertEqual(maps['legacy','JA'], authority)
         for root in ('prioritat', 'spermatozo'):
             self.assertNotIn(root, authority)
-        self.assertEqual({r for r,v in ADDED.items() if v['current'] != v['legacy']}, {'endoskopi','mikroskopi','antheli','biplan'})
+        self.assertEqual({r for r,v in ADDED.items() if v['current'] != v['legacy']}, {'endoskopi','mikroskopi','antheli','biplan','naftil'})
 
     def test_02_every_added_root_manual_preview_variants_and_stored_decomposition(self):
         for lang in ('JA','ZH','KO'):

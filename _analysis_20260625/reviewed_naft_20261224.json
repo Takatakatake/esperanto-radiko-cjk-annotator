@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "history": [
+    "PIV 2020 の naft ①は原油、②は複合語でナフタレンを表す短縮形。ナフタレンという名前には naphtha と共通の語源があり、石油にも石炭にも含まれる。原油は語形を覚える手掛かりであり、物質の由来を原油に限定しない。新しい専用字「萘」は採用しない。",
+    "2026年8月2日には学習者版の無印の基を優先して原油基とした。今回は化学の il に対応する識別子を踏襲し、旧表記の原油基も naftil に復元できるよう残す。",
+    "naftolo は原油olo とし、化学の ol をラテン文字で残す。比較の ol＝比と区別する。学習者版の naft＋ol と学術版の naftol の区切りは保つ。naftaleno、naftalino、nafteno、Naftalio は別の独立語根で、先頭が一致しても naft として切り出さない。"
+  ],
+  "date": "2026-12-24",
+  "version": "naft-20261224",
+  "assignments": {
+    "naftil": {
+      "before": "原油基",
+      "after": "原油基ᴵ"
+    }
+  },
+  "retained": {
+    "naft": "原油",
+    "petrol": "岩ᴾ油",
+    "il": "具",
+    "ol": "比",
+    "baz": "基",
+    "formiil": "蚁基ᴵ",
+    "benzoil": "安息香基ᴵ",
+    "jodil": "碘基ᴵ",
+    "karbonil": "碳基ᴵ",
+    "fosforil": "磷ᶠᴿ基ᴵ",
+    "kromiil": "金ᴷᴿ基ᴵ"
+  },
+  "rationale": {
+    "naftil": "ナフチル基。naft はナフタレンの短縮形にも原油を使う。化学の il は formiil＝蚁基ᴵ と同じ基ᴵを引き継ぐ。ᴵは基に属し、語根全体への追加識別子はない。"
+  },
+  "pending": [],
+  "references": {
+    "PIV 2020・nafto": "https://vortaro.net/#nafto_kd",
+    "PIV 2020・naftaleno": "https://vortaro.net/#naftaleno_kd",
+    "語源": "https://www.etymonline.com/word/naphthalene",
+    "ナフタレンの存在": "https://www.ncbi.nlm.nih.gov/sites/books/NBK615482/"
+  },
+  "glosses": {
+    "JA": {
+      "naft": "原油・ナフタレンの略"
+    }
+  }
+}
