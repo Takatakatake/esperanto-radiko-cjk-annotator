@@ -3088,7 +3088,7 @@ def orchestrate_comprehensive_esperanto_text_replacement(
     placeholders_for_localized_replacement: List[str],
     replacements_final_list: List[Tuple[str, str, str]],
     replacements_list_for_2char: List[Tuple[str, str, str]],
-    format_type: str, reviewed_local_decompositions: bool = False, explicit_occurrences=(), assignment_edition=None ) -> str:
+    format_type: str, reviewed_local_decompositions: bool = False, explicit_occurrences=(), assignment_edition=None, capture_autofix=False ):
     """
     複数の変換ルールに従ってエスペラント文を文字列(漢字)置換するメイン関数。
 
@@ -3241,6 +3241,10 @@ def orchestrate_comprehensive_esperanto_text_replacement(
     # 局所(@)・スキップ(%) の復元
     # Remove only the actual delimiters captured above, never literal markers
     # inside protected text or unrelated occurrences of the same payload.
+    # A local choice such as @sia@ can leave a leading bare consonant.
+    # Scan only the global pass for automatic fixes. At this point the
+    # protected spans are still opaque placeholders, including nested %...%.
+    scan = text if capture_autofix and localized_parts else None
     for token, rendered in localized_parts:
         text = text.replace(token, rendered)
     if (reviewed_local_decompositions and assignment_edition == "current"
@@ -3260,6 +3264,8 @@ def orchestrate_comprehensive_esperanto_text_replacement(
         text = re.sub(r"   ", "&nbsp;&nbsp;&nbsp;", text)  # 3つ以上の空白を変換
         text = re.sub(r"  ", "&nbsp;&nbsp;", text)  # 2つ以上の空白を変換
 
+    if capture_autofix:
+        return text, text if scan is None else scan
     return text
 
 # ================================
@@ -3300,7 +3306,7 @@ def parallel_process(
     placeholders_for_localized_replacement: List[str],
     replacements_final_list: List[Tuple[str, str, str]],
     replacements_list_for_2char: List[Tuple[str, str, str]],
-    format_type: str, reviewed_local_decompositions: bool = False, explicit_occurrences=(), assignment_edition=None ) -> str:
+    format_type: str, reviewed_local_decompositions: bool = False, explicit_occurrences=(), assignment_edition=None, capture_autofix=False):
     """
     与えられた text を行単位で分割し、process_segment を
     マルチプロセスで並列実行した結果を結合する。
@@ -3314,7 +3320,7 @@ def parallel_process(
             placeholders_for_localized_replacement, replacements_final_list,
             replacements_list_for_2char, format_type,
             reviewed_local_decompositions=reviewed_local_decompositions,
-            explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition,
+            explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition, capture_autofix=capture_autofix,
         )
     if num_processes <= 1:
         # シングルコアで直接orchestrate_comprehensive_esperanto_text_replacementを呼ぶ
@@ -3325,7 +3331,7 @@ def parallel_process(
             placeholders_for_localized_replacement,
             replacements_final_list,
             replacements_list_for_2char,
-            format_type, reviewed_local_decompositions=reviewed_local_decompositions, assignment_edition=assignment_edition
+            format_type, reviewed_local_decompositions=reviewed_local_decompositions, assignment_edition=assignment_edition, capture_autofix=capture_autofix
         )
 
     # 行ごとに分割 (改行込み)
@@ -3340,7 +3346,7 @@ def parallel_process(
             placeholders_for_localized_replacement,
             replacements_final_list,
             replacements_list_for_2char,
-            format_type, reviewed_local_decompositions=reviewed_local_decompositions, assignment_edition=assignment_edition
+            format_type, reviewed_local_decompositions=reviewed_local_decompositions, assignment_edition=assignment_edition, capture_autofix=capture_autofix
         )
 
     lines_per_process = max(num_lines // num_processes, 1)
@@ -3364,6 +3370,8 @@ def parallel_process(
                 for (start, end) in ranges
             ]
         )
+    if capture_autofix:
+        return ''.join(x[0] for x in results), ''.join(x[1] for x in results)
     return ''.join(results)
 
 

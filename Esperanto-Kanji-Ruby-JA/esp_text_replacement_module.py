@@ -3110,8 +3110,8 @@ def orchestrate_comprehensive_esperanto_text_replacement(
     placeholders_for_localized_replacement: List[str] , 
     replacements_final_list: List[Tuple[str, str, str]] , 
     replacements_list_for_2char: List[Tuple[str, str, str]] , 
-    format_type: str, reviewed_local_decompositions: bool = False, explicit_occurrences=(), assignment_edition=None
-    )-> str:
+    format_type: str, reviewed_local_decompositions: bool = False, explicit_occurrences=(), assignment_edition=None, capture_autofix=False
+    ):
     """
     複数の変換ルールに従ってエスペラント文を文字列(漢字)置換するメイン関数。
 
@@ -3287,6 +3287,10 @@ def orchestrate_comprehensive_esperanto_text_replacement(
         text = text.replace(placeholder, new)
     # Remove only the actual delimiters captured above, never literal markers
     # inside protected text or unrelated occurrences of the same payload.
+    # A local choice such as @sia@ can leave a leading bare consonant.
+    # Scan only the global pass for automatic fixes. At this point the
+    # protected spans are still opaque placeholders, including nested %...%.
+    scan = text if capture_autofix and localized_parts else None
     for token, rendered in localized_parts:
         text = text.replace(token, rendered)
     if (reviewed_local_decompositions and assignment_edition == "current"
@@ -3306,6 +3310,8 @@ def orchestrate_comprehensive_esperanto_text_replacement(
         text = re.sub(r"   ", "&nbsp;&nbsp;&nbsp;", text)  # 3つ以上の空白を変換
         text = re.sub(r"  ", "&nbsp;&nbsp;", text)  # 2つ以上の空白を変換
     
+    if capture_autofix:
+        return text, text if scan is None else scan
     return text
 
 # ================================
@@ -3315,13 +3321,13 @@ def process_segment(lines: List[str],
                     
     placeholders_for_skipping_replacements: List[str] , replacements_list_for_localized_string: List[Tuple[str, str, str]] , 
     placeholders_for_localized_replacement: List[str] , replacements_final_list: List[Tuple[str, str, str]] , 
-    replacements_list_for_2char: List[Tuple[str, str, str]] , format_type: str, reviewed_local_decompositions: bool = False, assignment_edition=None ) -> str:# orchestrate_comprehensive_esperanto_text_replacementの引数をそのまま持って来た。
+    replacements_list_for_2char: List[Tuple[str, str, str]] , format_type: str, reviewed_local_decompositions: bool = False, assignment_edition=None, capture_autofix=False):# orchestrate_comprehensive_esperanto_text_replacementの引数をそのまま持って来た。
 
     # 文字列のリストを結合してから置換処理を実行 linesには\nが含まれていない状態の文字列群が格納されている。
     segment = ''.join(lines)# 202502変更
     result = orchestrate_comprehensive_esperanto_text_replacement(
     segment, placeholders_for_skipping_replacements, replacements_list_for_localized_string, 
-    placeholders_for_localized_replacement, replacements_final_list, replacements_list_for_2char, format_type, reviewed_local_decompositions=reviewed_local_decompositions, assignment_edition=assignment_edition)# ここでメインの文字列(漢字)置換関数'orchestrate_comprehensive_esperanto_text_replacement'の実行!
+    placeholders_for_localized_replacement, replacements_final_list, replacements_list_for_2char, format_type, reviewed_local_decompositions=reviewed_local_decompositions, assignment_edition=assignment_edition, capture_autofix=capture_autofix)# ここでメインの文字列(漢字)置換関数'orchestrate_comprehensive_esperanto_text_replacement'の実行!
 
     return result
 
@@ -3330,7 +3336,7 @@ def parallel_process(text: str, num_processes: int ,
 
     placeholders_for_skipping_replacements: List[str] , replacements_list_for_localized_string: List[Tuple[str, str, str]] , 
     placeholders_for_localized_replacement: List[str] , replacements_final_list: List[Tuple[str, str, str]] , 
-    replacements_list_for_2char: List[Tuple[str, str, str]] , format_type: str, reviewed_local_decompositions: bool = False, explicit_occurrences=(), assignment_edition=None ) -> str:# orchestrate_comprehensive_esperanto_text_replacementの引数をそのまま持って来た。
+    replacements_list_for_2char: List[Tuple[str, str, str]] , format_type: str, reviewed_local_decompositions: bool = False, explicit_occurrences=(), assignment_edition=None, capture_autofix=False):# orchestrate_comprehensive_esperanto_text_replacementの引数をそのまま持って来た。
     """
     与えられた text を行単位で分割し、'process_segment' をマルチプロセスで並列実行した結果を結合。
     """
@@ -3343,7 +3349,7 @@ def parallel_process(text: str, num_processes: int ,
             placeholders_for_localized_replacement, replacements_final_list,
             replacements_list_for_2char, format_type,
             reviewed_local_decompositions=reviewed_local_decompositions,
-            explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition,
+            explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition, capture_autofix=capture_autofix,
         )
     if num_processes <= 1:
         # ここで「シングルコアで orche～ を直呼び」する
@@ -3354,7 +3360,7 @@ def parallel_process(text: str, num_processes: int ,
             placeholders_for_localized_replacement,
             replacements_final_list,
             replacements_list_for_2char,
-            format_type, reviewed_local_decompositions=reviewed_local_decompositions, assignment_edition=assignment_edition
+            format_type, reviewed_local_decompositions=reviewed_local_decompositions, assignment_edition=assignment_edition, capture_autofix=capture_autofix
         )
     
     lines = re.findall(r'.*?\n|.+$', text)# 202502変更 '\n'を末尾に残したまま分割。(split('\n')は、'\n'を消してしまう。)
@@ -3371,7 +3377,7 @@ def parallel_process(text: str, num_processes: int ,
             placeholders_for_localized_replacement,
             replacements_final_list,
             replacements_list_for_2char,
-            format_type, reviewed_local_decompositions=reviewed_local_decompositions, assignment_edition=assignment_edition
+            format_type, reviewed_local_decompositions=reviewed_local_decompositions, assignment_edition=assignment_edition, capture_autofix=capture_autofix
         )
 
     # 通常ケース: 行数が2以上
@@ -3386,9 +3392,11 @@ def parallel_process(text: str, num_processes: int ,
         results = pool.starmap(process_segment,
             [(lines[start:end],
                 placeholders_for_skipping_replacements,replacements_list_for_localized_string,placeholders_for_localized_replacement,
-                replacements_final_list,replacements_list_for_2char,format_type, reviewed_local_decompositions, assignment_edition)
+                replacements_final_list,replacements_list_for_2char,format_type, reviewed_local_decompositions, assignment_edition, capture_autofix)
                 for (start, end) in ranges])
     # 結果を結合
+    if capture_autofix:
+        return ''.join(x[0] for x in results), ''.join(x[1] for x in results)
     return ''.join(results)# 202502変更
 
 

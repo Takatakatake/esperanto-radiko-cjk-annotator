@@ -392,6 +392,7 @@ class KyotoWords(unittest.TestCase):
             "@bazan@": "基员", "@baz@@an@": "基员",
             "%patrineto%": "patrineto", "%Mi amas vin.%": "Mi amas vin.",
         })
+        lines.extend(["sia @sia@ sia", "faligis @faligis@ faligis"])
         lines.extend(inflected)
         lines.extend(checked)
         text = "\n".join(lines)
@@ -400,12 +401,13 @@ class KyotoWords(unittest.TestCase):
                           ("kanji", "HTML格式_Ruby文字_大小调整_汉字替换"),
                           ("pure", "替换后文字列のみ(仅)保留(简单替换)")):
             rules, atoms, short = ed.load_lists(DATA, mode, "current")
-            def convert(g):
+            def convert(g, capture=False):
                 return app.orchestrate_comprehensive_esperanto_text_replacement(
                     text, skip, atoms, local, g, short, fmt,
-                    reviewed_local_decompositions=True, assignment_edition="current")
-            first = convert(rules)
-            automatic = ov.auto_overlay_entries(first, str(DATA), "kanji" if mode == "pure" else mode, "current")
+                    reviewed_local_decompositions=True, assignment_edition="current",
+                    capture_autofix=capture)
+            first, scan = convert(rules, True)
+            automatic = ov.auto_overlay_entries(scan, str(DATA), "kanji" if mode == "pure" else mode, "current")
             result = convert(ov.merge_overlay(rules, automatic)) if automatic else first
             outputs[mode] = dict(zip(lines, result.replace("<br>", "").splitlines(), strict=True))
             ed._load_lists_cached.clear()
@@ -452,6 +454,12 @@ class KyotoWords(unittest.TestCase):
             self.assertEqual([m[1] for m in TAG.finditer(gloss[line])], parts, line)
         self.assertIn("愛する", gloss["Mi @am@as @vi@n."])
         self.assertIn("ぶどう酒", gloss["@Mi amas vin.@"])
+        # A bare initial inside @...@ is intentional. Never let it
+        # trigger replacement of the other two words by an automatic rule.
+        self.assertEqual([m[1] for m in TAG.finditer(gloss["sia @sia@ sia"])],
+                         ["si", "ia", "si"])
+        marked = outputs["kanji"]["faligis @faligis@ faligis"]
+        self.assertEqual([m[2] for m in TAG.finditer(marked) if m[2] == "fal"], ["fal", "fal"])
         self.assertNotIn("ぶどう酒", gloss["Mi amas vin."])
         mixed = gloss["butana acido kaj butana kulturo."]
         self.assertLess(mixed.index("ブタン"), mixed.index("ブータン"))
