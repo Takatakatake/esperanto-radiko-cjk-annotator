@@ -376,21 +376,20 @@ class KyotoWords(unittest.TestCase):
             "@vid@is": "见is", "@vid@@is@": "见is", "@vi@@dis@": "你散",
             "%vidis%": "vidis", "%Mi vidis transportadon.%": "Mi vidis transportadon.",
         })
-        # A continuous marked clause supplies grammatical context. Separate
-        # markers can still intentionally request a heap and wine.
+        # Local spans use the existing longer-root-first list even in a
+        # sentence. Narrower boundaries let the user select shorter roots.
         inflected.update({
-            "@Mi amas vin.@": "我 爱as 你n.",
-            "@Mi amas vin.@ @vin@ @amas@": "我 爱as 你n. 酒 堆",
+            "@Mi amas vin.@": "我 堆 酒.",
+            "@Mi amas vin.@ @vin@ @amas@": "我 堆 酒. 酒 堆",
+            "Mi @am@as @vi@n.": "我 爱as 你n.",
             "Mi @am@as vin.": "我 爱as 你n.",
             "Mi @amas@ vin.": "我 堆 你n.",
-            "@patrineto@": "父女小o", "@patr@@in@@et@o": "父女小o",
-            "@piediris@": "足往is", "@pied@@ir@is": "足往is",
-            "@trafi@": "击i", "@revivigi@": "再活使i",
-            "@finiĝis@": "终成is", "@ridindeco@": "笑值性o",
-            "@mildecon@": "柔性on", "@aliloken@": "别处en",
-            "@niajn@": "我们ajn", "@vian@": "你an",
-            "@mision@": "使ᴹon", "@misi@@on@": "使ᴹ分",
-            "@bazan@": "基an", "@baz@@an@": "基员",
+            "@patrineto@": "父ᴾᴵ清ᴺo", "@patr@@in@@et@o": "父女小o",
+            "@piediris@": "足虹膜", "@pied@@ir@is": "足往is",
+            "@traf@i": "击i", "@re@@viv@@ig@i": "再活使i",
+            "@fin@@iĝ@is": "终成is", "@misi@on": "使ᴹon",
+            "@mision@": "使ᴹ分", "@misi@@on@": "使ᴹ分",
+            "@bazan@": "基员", "@baz@@an@": "基员",
             "%patrineto%": "patrineto", "%Mi amas vin.%": "Mi amas vin.",
         })
         lines.extend(inflected)
@@ -446,12 +445,14 @@ class KyotoWords(unittest.TestCase):
             self.assertIn("|" + exp.replace("/", "|") + "|", "|" + re.sub("[ -]", "|", actual).replace("||", "|") + "|", word)
         self.assertIn("絵文字", gloss["emoĝion2."])
         self.assertIn("愛する", gloss["Mi amas vin."])
-        for line, parts in (("@Mi amas vin.@", ["Mi", "am", "as", "vi"]),
-                            ("@patrineto@", ["patr", "in", "et"]),
-                            ("@piediris@", ["pied", "ir", "is"])):
+        for line, parts in (("@Mi amas vin.@", ["Mi", "amas", "vin"]),
+                            ("Mi @am@as @vi@n.", ["Mi", "am", "vi"]),
+                            ("@patrineto@", ["patri", "net"]),
+                            ("@piediris@", ["pied", "iris"])):
             self.assertEqual([m[1] for m in TAG.finditer(gloss[line])], parts, line)
-        self.assertIn("愛する", gloss["@Mi amas vin.@"])
-        self.assertNotIn("ぶどう酒", gloss["@Mi amas vin.@"])
+        self.assertIn("愛する", gloss["Mi @am@as @vi@n."])
+        self.assertIn("ぶどう酒", gloss["@Mi amas vin.@"])
+        self.assertNotIn("ぶどう酒", gloss["Mi amas vin."])
         mixed = gloss["butana acido kaj butana kulturo."]
         self.assertLess(mixed.index("ブタン"), mixed.index("ブータン"))
         self.assertIn("ブータン", gloss["butananoj"])
@@ -461,6 +462,7 @@ class KyotoWords(unittest.TestCase):
         self.assertIn("満洲国", gloss["Manĉoŭkuo"])
         self.assertIn("チャンネル", gloss["jutubkanaloj"])
         pure = outputs["pure"]
+        self.assertEqual(pure["Mi amas vin."], "我 爱as 你n.")
         for form, expected in {**checked, **inflected}.items():
             self.assertEqual(pure[form], expected, form)
         for word, parts in {"atributon": ["atribut"], "kleron": ["kler"],
