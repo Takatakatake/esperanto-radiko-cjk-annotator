@@ -3279,8 +3279,8 @@ def process_segment(
     placeholders_for_localized_replacement: List[str],
     replacements_final_list: List[Tuple[str, str, str]],
     replacements_list_for_2char: List[Tuple[str, str, str]],
-    format_type: str, reviewed_local_decompositions: bool = False, assignment_edition=None
-) -> str:
+    format_type: str, reviewed_local_decompositions: bool = False, assignment_edition=None, capture_autofix=False
+):
     """
     multiprocessing用の下請け関数。
     lines (文字列リスト) を結合してから orchestrate_comprehensive_esperanto_text_replacement を実行。
@@ -3293,7 +3293,8 @@ def process_segment(
         placeholders_for_localized_replacement,
         replacements_final_list,
         replacements_list_for_2char,
-        format_type, reviewed_local_decompositions=reviewed_local_decompositions, assignment_edition=assignment_edition
+        format_type, reviewed_local_decompositions=reviewed_local_decompositions, assignment_edition=assignment_edition,
+        capture_autofix=capture_autofix
     )
     return result
 
@@ -3365,7 +3366,7 @@ def parallel_process(
                     placeholders_for_localized_replacement,
                     replacements_final_list,
                     replacements_list_for_2char,
-                    format_type, reviewed_local_decompositions, assignment_edition
+                    format_type, reviewed_local_decompositions, assignment_edition, capture_autofix
                 )
                 for (start, end) in ranges
             ]

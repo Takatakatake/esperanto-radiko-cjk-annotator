@@ -44,6 +44,19 @@ def load(filename):
 
 
 class KyotoWords(unittest.TestCase):
+    def test_local_scan_in_workers(self):
+        for lang in ("JA", "ZH", "KO"):
+            path = ROOT / ("Esperanto-Kanji-Ruby-" + lang) / "esp_text_replacement_module.py"
+            spec = importlib.util.spec_from_file_location("_worker_" + lang, path)
+            worker = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(worker)
+            args = ([], [("vin", "酒", "$1001$")], ["@101@"], [], [],
+                    "HTML格式_Ruby文字_大小调整_汉字替换", True, "current")
+            text, scan = worker.process_segment(["@vin@"], *args, capture_autofix=True)
+            self.assertIn("酒", text, lang)
+            self.assertNotIn("酒", scan, lang)
+            self.assertEqual(text, worker.process_segment(["@vin@"], *args))
+
     def test_marker_lookalikes(self):
         app = load("esp_text_replacement_module")
         for text in ("@RADİO@@ETER@OJN", "@sın@@prezent@ojn", "@testo kaj tranſportadon@"):
