@@ -332,6 +332,10 @@ def convert_submitted_text(
         os.path.join(DATA_DIR, 'placeholders_localcapture.txt')
     )
 
+    # Explicit local roots should never trigger a correction elsewhere.
+    capture = bool(reviewed_local_decompositions and assignment_edition == "current"
+                   and "@" in text0 and "HTML" in format_type)
+    scan_options = {"capture_autofix": True} if capture else {}
     if use_parallel:
         processed_text = _engine.parallel_process(
             text=text0,
@@ -343,7 +347,8 @@ def convert_submitted_text(
             replacements_list_for_2char=replacements_list_for_2char,
             format_type=format_type,
             reviewed_local_decompositions=reviewed_local_decompositions,
-            explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition
+            explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition,
+            **scan_options,
         )
     else:
         processed_text = _engine.orchestrate_comprehensive_esperanto_text_replacement(
@@ -355,8 +360,13 @@ def convert_submitted_text(
             replacements_list_for_2char=replacements_list_for_2char,
             format_type=format_type,
             reviewed_local_decompositions=reviewed_local_decompositions,
-            explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition
+            explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition,
+            **scan_options,
         )
+    if capture:
+        processed_text, scan_text = processed_text
+    else:
+        scan_text = processed_text
 
     # 1차 결과에 「어두 1자 고립」 과분해(자음 1자 고립: fero->f/er/o 등)가 있으면,
     # 자동 보정을 최우선으로 merge 하여 2차 렌더링(메커니즘 차원에서 결함 클래스 제거). 고립 없으면 미처리.
@@ -364,7 +374,7 @@ def convert_submitted_text(
         _ovx = _overlay
         _afmode = "kanji" if selected_option in ("🈶 한자화（한자＋어근 루비）", "✂️ 한자화·순수 치환（태그 없는 텍스트）") else "ruby"  # sample_btn_marker
         _auto_strip_pure = (selected_option == "✂️ 한자화·순수 치환（태그 없는 텍스트）")
-        _auto = _ovx.auto_overlay_entries(processed_text, DATA_DIR, _afmode, assignment_edition)
+        _auto = _ovx.auto_overlay_entries(scan_text, DATA_DIR, _afmode, assignment_edition)
         # An @ span can trigger a second pass for the same word elsewhere.
         # Keep corrections actually applied above, including their case variants.
         if _auto and _protected_overlay_forms:

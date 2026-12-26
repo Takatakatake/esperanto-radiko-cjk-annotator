@@ -327,6 +327,10 @@ def convert_submitted_text(
         os.path.join(DATA_DIR, 'placeholders_localcapture.txt')
     )
 
+    # Explicit local roots should never trigger a correction elsewhere.
+    capture = bool(reviewed_local_decompositions and assignment_edition == "current"
+                   and "@" in text0 and "HTML" in format_type)
+    scan_options = {"capture_autofix": True} if capture else {}
     if use_parallel:
         processed_text = _engine.parallel_process(
             text=text0,
@@ -338,7 +342,8 @@ def convert_submitted_text(
             replacements_list_for_2char=replacements_list_for_2char,
             format_type=format_type,
             reviewed_local_decompositions=reviewed_local_decompositions,
-            explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition
+            explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition,
+            **scan_options,
         )
     else:
         processed_text = _engine.orchestrate_comprehensive_esperanto_text_replacement(
@@ -350,8 +355,13 @@ def convert_submitted_text(
             replacements_list_for_2char=replacements_list_for_2char,
             format_type=format_type,
             reviewed_local_decompositions=reviewed_local_decompositions,
-            explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition
+            explicit_occurrences=explicit_occurrences, assignment_edition=assignment_edition,
+            **scan_options,
         )
+    if capture:
+        processed_text, scan_text = processed_text
+    else:
+        scan_text = processed_text
 
     # 第1遍若出现「词首单字游离」过度分解(辅音单字游离: fero->f/er/o 等),
     # 以最高优先级 merge 自动校正并渲染第2遍(在机制层面清除该缺陷类)。无游离则不处理。
@@ -359,7 +369,7 @@ def convert_submitted_text(
         _ovx = _overlay
         _afmode = "kanji" if selected_option in ("🈶 汉字化（汉字＋词根Ruby）", "✂️ 汉字化·纯替换（无标签文本）") else "ruby"  # sample_btn_marker
         _auto_strip_pure = (selected_option == "✂️ 汉字化·纯替换（无标签文本）")
-        _auto = _ovx.auto_overlay_entries(processed_text, DATA_DIR, _afmode, assignment_edition)
+        _auto = _ovx.auto_overlay_entries(scan_text, DATA_DIR, _afmode, assignment_edition)
         # An @ span can trigger a second pass for the same word elsewhere.
         # Keep corrections actually applied above, including their case variants.
         if _auto and _protected_overlay_forms:

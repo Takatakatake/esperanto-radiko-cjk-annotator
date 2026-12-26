@@ -44,6 +44,19 @@ def load(filename):
 
 
 class KyotoWords(unittest.TestCase):
+    def test_local_scan_in_workers(self):
+        for lang in ("JA", "ZH", "KO"):
+            path = ROOT / ("Esperanto-Kanji-Ruby-" + lang) / "esp_text_replacement_module.py"
+            spec = importlib.util.spec_from_file_location("_worker_" + lang, path)
+            worker = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(worker)
+            args = ([], [("vin", "酒", "$1001$")], ["@101@"], [], [],
+                    "HTML格式_Ruby文字_大小调整_汉字替换", True, "current")
+            text, scan = worker.process_segment(["@vin@"], *args, capture_autofix=True)
+            self.assertIn("酒", text, lang)
+            self.assertNotIn("酒", scan, lang)
+            self.assertEqual(text, worker.process_segment(["@vin@"], *args))
+
     def test_marker_lookalikes(self):
         app = load("esp_text_replacement_module")
         for text in ("@RADİO@@ETER@OJN", "@sın@@prezent@ojn", "@testo kaj tranſportadon@"):
@@ -376,23 +389,23 @@ class KyotoWords(unittest.TestCase):
             "@vid@is": "见is", "@vid@@is@": "见is", "@vi@@dis@": "你散",
             "%vidis%": "vidis", "%Mi vidis transportadon.%": "Mi vidis transportadon.",
         })
-        # A continuous marked clause supplies grammatical context. Separate
-        # markers can still intentionally request a heap and wine.
+        # Local spans use the existing longer-root-first list even in a
+        # sentence. Narrower boundaries let the user select shorter roots.
         inflected.update({
-            "@Mi amas vin.@": "我 爱as 你n.",
-            "@Mi amas vin.@ @vin@ @amas@": "我 爱as 你n. 酒 堆",
+            "@Mi amas vin.@": "我 堆 酒.",
+            "@Mi amas vin.@ @vin@ @amas@": "我 堆 酒. 酒 堆",
+            "Mi @am@as @vi@n.": "我 爱as 你n.",
             "Mi @am@as vin.": "我 爱as 你n.",
             "Mi @amas@ vin.": "我 堆 你n.",
-            "@patrineto@": "父女小o", "@patr@@in@@et@o": "父女小o",
-            "@piediris@": "足往is", "@pied@@ir@is": "足往is",
-            "@trafi@": "击i", "@revivigi@": "再活使i",
-            "@finiĝis@": "终成is", "@ridindeco@": "笑值性o",
-            "@mildecon@": "柔性on", "@aliloken@": "别处en",
-            "@niajn@": "我们ajn", "@vian@": "你an",
-            "@mision@": "使ᴹon", "@misi@@on@": "使ᴹ分",
-            "@bazan@": "基an", "@baz@@an@": "基员",
+            "@patrineto@": "父ᴾᴵ清ᴺo", "@patr@@in@@et@o": "父女小o",
+            "@piediris@": "足虹膜", "@pied@@ir@is": "足往is",
+            "@traf@i": "击i", "@re@@viv@@ig@i": "再活使i",
+            "@fin@@iĝ@is": "终成is", "@misi@on": "使ᴹon",
+            "@mision@": "使ᴹ分", "@misi@@on@": "使ᴹ分",
+            "@bazan@": "基员", "@baz@@an@": "基员",
             "%patrineto%": "patrineto", "%Mi amas vin.%": "Mi amas vin.",
         })
+        lines.extend(["sia @sia@ sia", "faligis @faligis@ faligis"])
         lines.extend(inflected)
         lines.extend(checked)
         text = "\n".join(lines)
@@ -401,12 +414,13 @@ class KyotoWords(unittest.TestCase):
                           ("kanji", "HTML格式_Ruby文字_大小调整_汉字替换"),
                           ("pure", "替换后文字列のみ(仅)保留(简单替换)")):
             rules, atoms, short = ed.load_lists(DATA, mode, "current")
-            def convert(g):
+            def convert(g, capture=False):
                 return app.orchestrate_comprehensive_esperanto_text_replacement(
                     text, skip, atoms, local, g, short, fmt,
-                    reviewed_local_decompositions=True, assignment_edition="current")
-            first = convert(rules)
-            automatic = ov.auto_overlay_entries(first, str(DATA), "kanji" if mode == "pure" else mode, "current")
+                    reviewed_local_decompositions=True, assignment_edition="current",
+                    capture_autofix=capture)
+            first, scan = convert(rules, True)
+            automatic = ov.auto_overlay_entries(scan, str(DATA), "kanji" if mode == "pure" else mode, "current")
             result = convert(ov.merge_overlay(rules, automatic)) if automatic else first
             outputs[mode] = dict(zip(lines, result.replace("<br>", "").splitlines(), strict=True))
             ed._load_lists_cached.clear()
@@ -446,12 +460,20 @@ class KyotoWords(unittest.TestCase):
             self.assertIn("|" + exp.replace("/", "|") + "|", "|" + re.sub("[ -]", "|", actual).replace("||", "|") + "|", word)
         self.assertIn("絵文字", gloss["emoĝion2."])
         self.assertIn("愛する", gloss["Mi amas vin."])
-        for line, parts in (("@Mi amas vin.@", ["Mi", "am", "as", "vi"]),
-                            ("@patrineto@", ["patr", "in", "et"]),
-                            ("@piediris@", ["pied", "ir", "is"])):
+        for line, parts in (("@Mi amas vin.@", ["Mi", "amas", "vin"]),
+                            ("Mi @am@as @vi@n.", ["Mi", "am", "vi"]),
+                            ("@patrineto@", ["patri", "net"]),
+                            ("@piediris@", ["pied", "iris"])):
             self.assertEqual([m[1] for m in TAG.finditer(gloss[line])], parts, line)
-        self.assertIn("愛する", gloss["@Mi amas vin.@"])
-        self.assertNotIn("ぶどう酒", gloss["@Mi amas vin.@"])
+        self.assertIn("愛する", gloss["Mi @am@as @vi@n."])
+        self.assertIn("ぶどう酒", gloss["@Mi amas vin.@"])
+        # A bare initial inside @...@ is intentional. Never let it
+        # trigger replacement of the other two words by an automatic rule.
+        self.assertEqual([m[1] for m in TAG.finditer(gloss["sia @sia@ sia"])],
+                         ["si", "ia", "si"])
+        marked = outputs["kanji"]["faligis @faligis@ faligis"]
+        self.assertEqual([m[2] for m in TAG.finditer(marked) if m[2] == "fal"], ["fal", "fal"])
+        self.assertNotIn("ぶどう酒", gloss["Mi amas vin."])
         mixed = gloss["butana acido kaj butana kulturo."]
         self.assertLess(mixed.index("ブタン"), mixed.index("ブータン"))
         self.assertIn("ブータン", gloss["butananoj"])
@@ -461,6 +483,7 @@ class KyotoWords(unittest.TestCase):
         self.assertIn("満洲国", gloss["Manĉoŭkuo"])
         self.assertIn("チャンネル", gloss["jutubkanaloj"])
         pure = outputs["pure"]
+        self.assertEqual(pure["Mi amas vin."], "我 爱as 你n.")
         for form, expected in {**checked, **inflected}.items():
             self.assertEqual(pure[form], expected, form)
         for word, parts in {"atributon": ["atribut"], "kleron": ["kler"],
