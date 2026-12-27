@@ -56,6 +56,13 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'metodologi': ('方法学', '法ᴹ学ᴸᴳ'),
+    'ontologi': ('存在学', '在ᴼ学ᴸᴳ'),
+    'leŭkemi': ('白血病', '白ᴸᴱ血ᴱ病'),
+    'gaŭr': ('兽ᴳ', '牛ᴳ'),
+    'heteronomi': ('他律', '他律ᴺ'),
+    'anemi': ('贫血', '贫血ᴱ'),
+    'notakant': ('刺背', '背刺ᴬ'),
     'dafn': ('瑞香', '木ᴰᶠ'),
     'guf': ('鸟ᴳᶠ', '枭ᴳ'),
     'flog': ('木ᶠ', '棕ᶠᴸ'),

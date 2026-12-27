@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "version": "logi-20261227",
+  "assignments": {
+    "metodologi": {
+      "before": "方法学",
+      "after": "法ᴹ学ᴸᴳ"
+    },
+    "ontologi": {
+      "before": "存在学",
+      "after": "在ᴼ学ᴸᴳ"
+    },
+    "leŭkemi": {
+      "before": "白血病",
+      "after": "白ᴸᴱ血ᴱ病"
+    },
+    "gaŭr": {
+      "before": "兽ᴳ",
+      "after": "牛ᴳ"
+    },
+    "heteronomi": {
+      "before": "他律",
+      "after": "他律ᴺ"
+    },
+    "anemi": {
+      "before": "贫血",
+      "after": "贫血ᴱ"
+    },
+    "notakant": {
+      "before": "刺背",
+      "after": "背刺ᴬ"
+    }
+  },
+  "retained": {
+    "lagop": "鸟ᴸᴳ",
+    "lagopod": "鸟ᴸᴰ",
+    "dafn": "木ᴰᶠ",
+    "metod": "法ᴹ",
+    "ont": "将",
+    "paleontologi": "古ᴾ在ᴼ学ᴸᴳ",
+    "biontologi": "生ᴮᴵ在ᴼ学ᴸᴳ",
+    "ontogenez": "在ᴼ源ᴳ"
+  },
+  "rationale": {
+    "metodologi": "metod の法ᴹと logi の学ᴸᴳをそのまま並べる。旧表記の方は加えず、通常分解の連結母音は保つ。",
+    "ontologi": "存在を表す ont の在ᴼと学ᴸᴳを並べる。旧表記の存は加えず、未来分詞の将と区別する。",
+    "leŭkemi": "leŭk の白ᴸᴱ、emi の血ᴱを保ち、既成名を補う病は無印とする。",
+    "gaŭr": "ウシ属の動物であることを牛で示し、7画減らす。",
+    "heteronomi": "他律の規範を表す nomi は antinomi と同じ律ᴺ。",
+    "anemi": "貧血という名称を保って emi の血ᴱを共用する。",
+    "notakant": "背と棘という語源順で、棘を表す akant の刺ᴬを用いる。"
+  },
+  "history": [
+    "7月19日には法学と在学の誤読回避を目的に方と存を補った。今回は識別子を含む元の成分の組み合わせを優先する。",
+    "lagop と lagopod は同じライチョウ属。雷は慣用名を想起させるが、体の特徴や語源を直接表さないため、鸟ᴸᴳと鸟ᴸᴰを保つ。",
+    "語根分解、2文字語根の隣接処理、固定旧版は維持する。指定範囲の語義は日中韓の局所辞書で補う。"
+  ],
+  "pending": []
+}
