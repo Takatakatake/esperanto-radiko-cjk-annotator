@@ -76,6 +76,18 @@ class VenGenerationTests(unittest.TestCase):
                         prior, current = strip(prior), strip(current)
                     self.assertEqual(row[:2], [spelling, current], (relative, group, pos))
                     row[1] = prior
+            # Reverse the dafn assignment approved on 2026-12-27 in the current files
+            # only. All three languages share the same 18 changed ruby rows.
+            if not relative.endswith('.gz'):
+                updates = json.loads((ROOT / 'tests/fixtures/pre_dafn_20261227_values.json').read_bytes())
+                self.assertEqual(len(updates), 18)
+                for group, pos, spelling, prior, current in updates:
+                    row = payload[{'G': GLOBAL, 'L': LOCAL}[group]][pos]
+                    self.assertNotIn(spelling, FORMS)
+                    if '純粋置換' in relative:
+                        prior, current = strip(prior), strip(current)
+                    self.assertEqual(row[:2], [spelling, current], (relative, group, pos))
+                    row[1] = prior
             # Reverse the nine assignments approved on 2026-12-26 in the current files
             # only. All three languages share the same 156 changed ruby rows.
             if not relative.endswith('.gz'):
