@@ -56,6 +56,7 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'dafn': ('瑞香', '木ᴰᶠ'),
     'guf': ('鸟ᴳᶠ', '枭ᴳ'),
     'flog': ('木ᶠ', '棕ᶠᴸ'),
     'biceps': ('二头肌', '二ᴮ头肌'),

@@ -13,7 +13,7 @@ APPROVED = {
     "biceps": "二ᴮ头肌", "diod": "二ᴰᴵ极管", "mikoz": "菌ᴹ症ᴼ",
     "konioz": "尘症ᴼ", "pneŭmonokonioz": "肺ᴾᴺ尘症ᴼ",
 }
-RETAINED = {"fenik": "棕ᶠ", "paŭs": "复ᴾ", "dafn": "瑞香", "dual": "双ᴰ",
+RETAINED = {"fenik": "棕ᶠ", "paŭs": "复ᴾ", "dafn": "木ᴰᶠ", "dual": "双ᴰ",
             "singular": "单ˢ", "mono": "单", "ripet": "复", "mezere": "木ᴹᶻ"}
 TAG = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
 PURE = "替换后文字列のみ(仅)保留(简单替换)"

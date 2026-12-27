@@ -8,6 +8,7 @@ from pathlib import Path
 from reviewed_anaerobi_manometr_20261219 import VALUES as ANAEROBI_MANOMETR_REVIEW
 from reviewed_bonvol_five_20261219 import VALUES as BONVOL_FIVE_REVIEW
 from reviewed_chemistry_ten_20261219 import VALUES as CHEMISTRY_TEN_REVIEW
+from reviewed_dafn_20261227 import VALUES as DAFN_20261227_REVIEW
 from reviewed_nine_20261226 import VALUES as NINE_20261226_REVIEW
 from reviewed_naft_20261224 import VALUES as NAFT_REVIEW
 from reviewed_raflezi_five_20261224 import VALUES as RAFLEZI_REVIEW
@@ -109,6 +110,7 @@ LATER_WHOLE_ROOT_DISPLAYS = {
     **{key: value["after"] for key, value in RAFLEZI_REVIEW.items()},
     **{key: value["after"] for key, value in NAFT_REVIEW.items()},
     **{key: value["after"] for key, value in NINE_20261226_REVIEW.items()},
+    **{key: value["after"] for key, value in DAFN_20261227_REVIEW.items()},
     **{key: value["after"] for key, value in ANTLION_REVIEW.items()},
     **{key: value["after"] for key, value in ORTOGRAFI_REVIEW.items()},
     **{key: value["after"] for key, value in CHEMISTRY_TEN_REVIEW.items()},
