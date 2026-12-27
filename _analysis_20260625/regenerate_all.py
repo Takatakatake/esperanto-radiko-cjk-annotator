@@ -799,6 +799,7 @@ STEPS = [
     ([sys.executable, os.path.join(HERE, 'reviewed_naft_20261224.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_nine_20261226.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_dafn_20261227.py'), '--write'], {}),
+    ([sys.executable, os.path.join(HERE, 'reviewed_logi_20261227.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_elegi_annotation_20261101.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_ake_annotations.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_pumili_annotations.py'), '--write'], {}),
@@ -812,6 +813,7 @@ STEPS = [
     ([sys.executable, os.path.join(HERE, 'reviewed_rhino_glosses.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_kokolit_glosses.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_formi_glosses.py'), '--write'], {}),
+    ([sys.executable, os.path.join(HERE, 'reviewed_logi_glosses_20261227.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_naft_glosses.py'), '--write'], {}),
     # 全工程合格後に .bak_* を掃除(放置すると3GB超に膨張。現行成果物はgit+SSDで三重保全済み)
     ([sys.executable, os.path.join(HERE, 'prune_baks.py')], {}),
@@ -972,6 +974,7 @@ KANJI_WRITE_SCRIPTS = frozenset({
     "reviewed_naft_20261224.py",
     "reviewed_nine_20261226.py",
     "reviewed_dafn_20261227.py",
+    "reviewed_logi_20261227.py",
 })
 RUBY_ONLY_EXCLUDED_SCRIPTS = KANJI_WRITE_SCRIPTS | {"prune_baks.py"}
 if ARGS.ruby_only:
