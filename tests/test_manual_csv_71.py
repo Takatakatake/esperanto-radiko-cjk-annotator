@@ -56,6 +56,15 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'guf': ('鸟ᴳᶠ', '枭ᴳ'),
+    'flog': ('木ᶠ', '棕ᶠᴸ'),
+    'biceps': ('二头肌', '二ᴮ头肌'),
+    'diod': ('二极管', '二ᴰᴵ极管'),
+    'mikoz': ('菌症', '菌ᴹ症ᴼ'),
+    'konioz': ('尘症', '尘症ᴼ'),
+    'pneŭmonokonioz': ('肺ᴾᴺ尘症', '肺ᴾᴺ尘症ᴼ'),
+    'plural': ('复数', '复ᴾᴸ'),
+    'gnidi': ('草ᴳᴺ', '木ᴳᴵ'),
     'birg': ('虾ᴮ', '蟹ᴮ'),
     'raflezi': ('草ᴿᶠ', '花ᴿ'),
     'kamemor': ('草ᴷᴬᴹ', '果ᴷᴹ'),
