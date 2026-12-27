@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "history": [
+    "各要素の意味が対応する場合は bi-、di-、病名の -oz などの識別子も引き継ぐ。語ごとの例外には一律に適用しない。",
+    "fenik と paŭs の既存識別子を保護する。dafn の瑞香は12月6日に既成名と花の香りを根拠に維持した。現在再検討中のため据え置く。",
+    "現行版の順変換では分解、語釈、2文字語根の隣接処理、@ と % の処理を維持し、旧版は固定する。"
+  ],
+  "date": "2026-12-26",
+  "version": "nine-20261226",
+  "assignments": {
+    "guf": {
+      "before": "鸟ᴳᶠ",
+      "after": "枭ᴳ"
+    },
+    "flog": {
+      "before": "木ᶠ",
+      "after": "棕ᶠᴸ"
+    },
+    "biceps": {
+      "before": "二头肌",
+      "after": "二ᴮ头肌"
+    },
+    "diod": {
+      "before": "二极管",
+      "after": "二ᴰᴵ极管"
+    },
+    "mikoz": {
+      "before": "菌症",
+      "after": "菌ᴹ症ᴼ"
+    },
+    "konioz": {
+      "before": "尘症",
+      "after": "尘症ᴼ"
+    },
+    "pneŭmonokonioz": {
+      "before": "肺ᴾᴺ尘症",
+      "after": "肺ᴾᴺ尘症ᴼ"
+    },
+    "plural": {
+      "before": "复数",
+      "after": "复ᴾᴸ"
+    },
+    "gnidi": {
+      "before": "草ᴳᴺ",
+      "after": "木ᴳᴵ"
+    }
+  },
+  "retained": {
+    "fenik": "棕ᶠ",
+    "paŭs": "复ᴾ",
+    "dafn": "瑞香",
+    "singular": "单ˢ",
+    "dual": "双ᴰ",
+    "mezere": "木ᴹᶻ",
+    "mono": "单",
+    "ripet": "复",
+    "strig": "枭",
+    "palm": "棕",
+    "miko": "菌ᴹ",
+    "pneŭmon": "肺ᴾᴺ"
+  },
+  "rationale": {
+    "guf": "ワシミミズクはフクロウ科。木に鳥がとまる姿を連想できる枭を strig、otus、noktu、nikte と共用する。",
+    "flog": "PIV 第1義 Phloga は現在 Dypsis の異名でヤシ科。棕を palm などと共用し、fenik＝棕ᶠ を保つため ᶠᴸ を付ける。",
+    "biceps": "二頭筋の bi- は二つを表す。binokl、biplan などと同じ二ᴮを用い、頭と筋も残す。",
+    "diod": "ダイオードの di- は二つを表す。既成名の二极管に dipter 等の二ᴰᴵを引き継ぐ。",
+    "mikoz": "真菌症。miko の菌ᴹと、病名を作る -oz の症ᴼを引き継ぐ。",
+    "konioz": "粉じんに起因する病気。粉じんを表す尘を保ち、病名の -oz に症ᴼを用いる。",
+    "pneŭmonokonioz": "じん肺。肺ᴾᴺ と尘症ᴼを組み合わせる。学習者版では接続母音の o を残す。",
+    "plural": "singular＝单ˢ、dual＝双ᴰと並べ、複数を一字で示す。ripet＝复 と paŭs＝复ᴾ を保つため ᴾᴸ を付ける。",
+    "gnidi": "Daphne gnidium は低木。同属の mezere＝木ᴹᶻ と木を共用し、既存の読みを保護した ᴳᴵ を使う。"
+  },
+  "pending": [
+    "dafn"
+  ],
+  "references": {
+    "guf": "https://www.city.sendai.jp/zoo/animals/birds/fukuro/089.html",
+    "flog": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:31425-1",
+    "Dypsis": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:31225-1",
+    "gnidi": "https://www.rhs.org.uk/plants/5323/daphne-gnidium/details",
+    "biceps": "https://www.oxfordlearnersdictionaries.com/us/definition/english/biceps",
+    "diod": "https://www.oxfordlearnersdictionaries.com/us/definition/english/diode",
+    "konioz": "https://www.ahdictionary.com/word/search.html?q=pneumoconiosis"
+  }
+}
