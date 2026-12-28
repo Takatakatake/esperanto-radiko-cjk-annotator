@@ -10,7 +10,7 @@ import unittest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CURRENT = {"latir": "豆ᴸᵀ", "polikromi": "多ᴾ色ᴷᴵ", "feminism": "女ᶠᴱ主义",
+CURRENT = {"latir": "豆ᴸᵀ", "polikromi": "多ᴾ色ᴷᴵ", "feminism": "女ᶠ主义",
            "marki": "边区", "astronomi": "星ᴬ学ᴺ", "oniks": "玉ᴼ", "lukt": "斗"}
 LEGACY = {"latir": "香豌豆", "polikromi": "彩ᴾ", "feminism": "女ᶠ",
           "marki": "疆", "astronomi": "天ᴬ", "oniks": "玛瑙", "lukt": "搏"}

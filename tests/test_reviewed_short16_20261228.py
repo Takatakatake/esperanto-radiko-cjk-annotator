@@ -10,6 +10,8 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 APPROVED = {k: r["after"] for k, r in json.loads(
     (ROOT / "_analysis_20260625/reviewed_short16_20261228.json").read_bytes())["assignments"].items()}
+# The later review shortened the inherited psik mark, keeping the final i.
+APPROVED.update(psikiatr="心ᴾ医", psikiatri="心ᴾ医i")
 NORMAL = {"bibliofili": "经o爱ᶠi", "organizaci": "器ᴼ化态ᴬ",
           "iktiosaŭr": "鱼ᴵᴷ爬虫", "iĥtiosaŭr": "鱼ᴵᴴ̂爬虫"}
 TAG = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
@@ -44,7 +46,7 @@ class ShortIAndInheritedIdentifiers(unittest.TestCase):
         cases = {"telefonis": "远声ᶠᴼis", "@telefon@i": "远声ᶠᴼi", "%telefoni%": "telefoni",
                  "bibliofilo": "经o爱ᶠo", "dodekafonismo": "十二声ᶠᴼ主义o",
                  "radiotelefonia": "射ᴿo远声ᶠᴼia", "teozofio": "神ᵀ智io",
-                 "@psikiatr@io": "心ᴾˢ医io", "psikiatrie": "心ᴾˢ医ie"}
+                 "@psikiatr@io": "心ᴾ医io", "psikiatrie": "心ᴾ医ie"}
         for root, value in APPROVED.items():
             for ending in ("o", "on", "oj", "ojn", "a", "an", "aj", "ajn"):
                 cases[root + ending] = NORMAL.get(root, value) + ending

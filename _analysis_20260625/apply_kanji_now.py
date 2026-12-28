@@ -175,6 +175,7 @@ from reviewed_diil_20261228 import migrate_payload as migrate_diil_20261228_payl
 from reviewed_inherit9_20261228 import migrate_payload as migrate_inherit9_20261228_payload, migrate_csv as migrate_inherit9_20261228_csv, migrate_word_pairs as migrate_inherit9_20261228_words
 from reviewed_short16_20261228 import migrate_payload as migrate_short16_20261228_payload, migrate_csv as migrate_short16_20261228_csv, migrate_word_pairs as migrate_short16_20261228_words
 from reviewed_lens17_20261228 import migrate_payload as migrate_lens17_20261228_payload, migrate_csv as migrate_lens17_20261228_csv, migrate_word_pairs as migrate_lens17_20261228_words
+from reviewed_free114_20261229 import migrate_payload as migrate_free114_20261229_payload, migrate_csv as migrate_free114_20261229_csv, migrate_word_pairs as migrate_free114_20261229_words
 from reviewed_ligatur_20261031 import migrate_payload as migrate_ligatur_payload, migrate_csv as migrate_ligatur_csv, migrate_word_pairs as migrate_ligatur_words
 from reviewed_fuz_20261029 import migrate_payload as migrate_fuz_payload, migrate_csv as migrate_fuz_csv, migrate_word_pairs as migrate_fuz_words
 from reviewed_stal import migrate_payload as migrate_stal_payload, migrate_csv as migrate_stal_csv, migrate_word_pairs as migrate_stal_words
@@ -399,6 +400,7 @@ word_kanji = migrate_diil_20261228_words(word_kanji)
 word_kanji = migrate_inherit9_20261228_words(word_kanji)
 word_kanji = migrate_short16_20261228_words(word_kanji)
 word_kanji = migrate_lens17_20261228_words(word_kanji)
+word_kanji = migrate_free114_20261229_words(word_kanji)
 print(f"word_kanji {len(word_kanji)}語形 / FMT={FMT}")
 
 # 漢字化「偽分解」(ユーザー方針: 注釈ルビ=コーパス準拠で一体, 漢字=マスター準拠で分解)。
@@ -676,6 +678,8 @@ def process(key, write):
                      migrate_short16_20261228_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
         atomic_bytes(Path(lp(DATA+KANJI_CSV_NAME)),
                      migrate_lens17_20261228_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
+        atomic_bytes(Path(lp(DATA+KANJI_CSV_NAME)),
+                     migrate_free114_20261229_csv(Path(lp(DATA+KANJI_CSV_NAME)).read_bytes()))
     csvp = DATA+KANJI_CSV_NAME if (write and os.path.exists(lp(DATA+KANJI_CSV_NAME))) else KANJI_CSV_SRC
     kset = _kanji_settings(DATA)
     combined=generate(APPDIR,DATA,csvp,kset,DATA+USER,DATA+ESTEM,DATA+ROOTS,FMT,word_anno=word_kanji,important_stems=IMP)
@@ -840,6 +844,7 @@ def process(key, write):
     combined = migrate_inherit9_20261228_payload(combined, formatter, widths)
     combined = migrate_short16_20261228_payload(combined, formatter, widths)
     combined = migrate_lens17_20261228_payload(combined, formatter, widths)
+    combined = migrate_free114_20261229_payload(combined, formatter, widths)
     if write:
         # 大JSONはリポジトリの正規形(改行なし)で保存。
         atomic_json_dump(lp(DATA+KANJI_JSON_NAME), combined)

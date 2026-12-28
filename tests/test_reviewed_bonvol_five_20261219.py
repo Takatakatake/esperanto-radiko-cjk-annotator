@@ -17,9 +17,9 @@ class BonvolFive(unittest.TestCase):
             "bonvolu": "良愿u", "@bonvol@u": "良愿u", "@bonvolu@": "良愿u",
             "@bon@@vol@u": "良愿u", "bonvole": "良愿e", "volo": "愿o",
             "cirkuli": "环ᶜᴿi", "@sxterno@": "鸥ˢ̂o",
-            "anaerobia": "无ᴬ气生ᴮᴵa", "@anaerobi@a": "无ᴬ气生ᴮᴵa", "%anaerobia%": "anaerobia",
-            "aerobia": "气o生ᴮᴵa", "@aerobi@a": "气生ᴮᴵa", "@aerobia@": "气生ᴮᴵa",
-            "malaerobia": "反气o生ᴮᴵa", "neaerobia": "不气o生ᴮᴵa",
+            "anaerobia": "无ᴬ气生ᴮa", "@anaerobi@a": "无ᴬ气生ᴮa", "%anaerobia%": "anaerobia",
+            "aerobia": "气o生ᴮa", "@aerobi@a": "气生ᴮa", "@aerobia@": "气生ᴮa",
+            "malaerobia": "反气o生ᴮa", "neaerobia": "不气o生ᴮa",
             "manometro": "压ᴹᴺo计ᴹo", "@manometr@o": "压ᴹᴺ计ᴹo",
         }
         for root, label in (

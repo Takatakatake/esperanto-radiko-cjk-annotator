@@ -10,7 +10,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
 CURRENT = {
-    "mazam": "鹿ᴹ", "gvemul": "鹿ᴳ", "blastocer": "鹿ᴮᴸ",
+    "mazam": "鹿ᴹ", "gvemul": "鹿ᴳ", "blastocer": "鹿ᴮ",
     "barbaden": "蔓ᴮ", "dikotom": "二ᴰᴷ切ᵀᴼ", "boac": "驯鹿ᴮ",
 }
 LEGACY = {

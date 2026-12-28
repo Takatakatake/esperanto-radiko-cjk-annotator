@@ -11,10 +11,10 @@ SIMPLE = {
     "verbezen": "菊ⱽᶻ", "verbesin": "菊ⱽ", "kokcinel": "甲ᴷᴷ",
     "koleopter": "甲ᴷᴸ", "retort": "锅ᴿ",
 }
-WHOLE = {**SIMPLE, "biont": "生ᴮᴵ在ᴼ", "biontologi": "生ᴮᴵ在ᴼ学ᴸᴳ",
-         "bi": "生ᴮᴵ", "ont": "将", "izopropil": "等丙", "izo": "等ᴵ",
+WHOLE = {**SIMPLE, "biont": "生ᴮ在ᴼ", "biontologi": "生ᴮ在ᴼ学ᴸᴳ",
+         "bi": "生ᴮ", "ont": "将", "izopropil": "等丙", "izo": "等ᴵ",
          "propil": "丙", "fremd": "异"}
-BIO = [("生ᴮᴵ", "bi"), ("在ᴼ", "ont")]
+BIO = [("生ᴮ", "bi"), ("在ᴼ", "ont")]
 ISO = [("等ᴵ", "izo"), ("丙ᴾᴿ", "prop"), ("基ᴵ", "il")]
 
 
