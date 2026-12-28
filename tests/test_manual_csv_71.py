@@ -839,7 +839,7 @@ class ManualCsv71Tests(unittest.TestCase):
                     self.assertEqual(correction['word'], root+'o')
                     for word, rendered in correction['kanji']:
                         self.assertEqual(original(rendered), word)
-                        self.assertEqual(visible(rendered), values[edition] + ('O' if word.isupper() else 'o'))
+                        self.assertEqual(visible(rendered), (values[edition] + 'o').upper() if word.isupper() else values[edition] + 'o')
                     if edition == 'legacy':
                         prior[root] = correction
                     else:
