@@ -562,6 +562,7 @@ from reviewed_heir_20261227 import migrate_root_map as migrate_heir_20261227_roo
 from reviewed_diil_20261228 import migrate_word_pairs as migrate_diil_20261228_words
 from reviewed_inherit9_20261228 import migrate_root_map as migrate_inherit9_20261228_roots, migrate_word_pairs as migrate_inherit9_20261228_words
 from reviewed_short16_20261228 import migrate_root_map as migrate_short16_20261228_roots, migrate_word_pairs as migrate_short16_20261228_words
+from reviewed_lens17_20261228 import migrate_root_map as migrate_lens17_20261228_roots, migrate_word_pairs as migrate_lens17_20261228_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -640,6 +641,7 @@ authority = migrate_logi_20261227_roots(authority)
 authority = migrate_heir_20261227_roots(authority)
 authority = migrate_inherit9_20261228_roots(authority)
 authority = migrate_short16_20261228_roots(authority)
+authority = migrate_lens17_20261228_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -719,6 +721,7 @@ wk_new = migrate_heir_20261227_words(wk_new)
 wk_new = migrate_diil_20261228_words(wk_new)
 wk_new = migrate_inherit9_20261228_words(wk_new)
 wk_new = migrate_short16_20261228_words(wk_new)
+wk_new = migrate_lens17_20261228_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv

@@ -12,7 +12,7 @@ PURE = "替换后文字列のみ(仅)保留(简单替换)"
 KANJI = "HTML格式_Ruby文字_大小调整_汉字替换"
 RUBY = "HTML格式_Ruby文字_大小调整"
 EXPECTED = {
-    "endoskopi": "内ᴱᴰ镜ˢᴷᴱᴵ", "mikroskopi": "微镜ˢᴷᴹᴵ",
+    "endoskopi": "内ᴱᴰ镜ˢᴷi", "mikroskopi": "微镜ˢᴷi",
     "telefoni": "远声ᶠᴼi", "fotografi": "拍志ᴳ",
 }
 

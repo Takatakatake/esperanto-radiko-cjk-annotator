@@ -35,6 +35,10 @@ assert ADDED['dimetoksi']['current'] == '二甲氧'
 ADDED['dimetoksi'] = dict(ADDED['dimetoksi'], current='二ᴰᴵ甲ᴹᴱ氧')
 assert ADDED['dietil']['current'] == '二乙基'
 ADDED['dietil'] = dict(ADDED['dietil'], current='二ᴰᴵ乙ᴱᵀ基ᴵ')
+assert ADDED['endoskopi']['current'] == '内ᴱᴰ镜ˢᴷᴱᴵ'
+ADDED['endoskopi'] = dict(ADDED['endoskopi'], current='内ᴱᴰ镜ˢᴷi')
+assert ADDED['mikroskopi']['current'] == '微镜ˢᴷᴹᴵ'
+ADDED['mikroskopi'] = dict(ADDED['mikroskopi'], current='微镜ˢᴷi')
 REPORT = {'csv': [], 'manual': [], 'runtime': [], 'metadata': []}
 FORMATS = {'pure':'替换后文字列のみ(仅)保留(简单替换)',
            'kanji':'HTML格式_Ruby文字_大小调整_汉字替换',
@@ -66,6 +70,21 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'radiofoni': ('射ᴿ声ᶠᴼᴿᴵ', '射ᴿ声ᶠᴼi'),
+    'stereofoni': ('立体声ᶠᴼˢᴵ', '立体声ᶠᴼi'),
+    'bronkoskopi': ('支ᴮ镜ˢᴷᴮᴵ', '支ᴮ镜ˢᴷi'),
+    'ezofagoskopi': ('食管镜ˢᴷᴱᴵ', '食管镜ˢᴷi'),
+    'faringoskopi': ('咽镜ˢᴷᶠᴵ', '咽镜ˢᴷi'),
+    'gastroskopi': ('胃ᴳ镜ˢᴷᴳᴵ', '胃ᴳ镜ˢᴷi'),
+    'oftalmoskopi': ('目ᴼᶠ镜ˢᴷᴼᴵ', '目ᴼᶠ镜ˢᴷi'),
+    'otoskopi': ('耳ᴼᵀ镜ˢᴷᴼᴵ', '耳ᴼᵀ镜ˢᴷi'),
+    'rektumoskopi': ('直肠镜ˢᴷᴿᴵ', '直肠镜ˢᴷi'),
+    'spektroskopi': ('谱镜ˢᴷˢᴵ', '谱镜ˢᴷi'),
+    'stereoskopi': ('立体镜ˢᴷˢᴵ', '立体镜ˢᴷi'),
+    'stomatoskopi': ('口ˢ镜ˢᴷˢᴵ', '口ˢ镜ˢᴷi'),
+    'stroboskopi': ('闪ˢ镜ˢᴷˢᴵ', '闪ˢ镜ˢᴷi'),
+    'hiperestezi': ('超感ᴱᴴᴵ', '超感ᴱi'),
+    'ekvizet': ('问荆', '马ᴱ尾'),
     'anastigmat': ('无散光', '无ᴬ散光'),
     'psikiatr': ('心医', '心ᴾˢ医'),
     'psikiatri': ('心医ᴾᴵ', '心ᴾˢ医i'),
