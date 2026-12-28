@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "version": "short16-20261228",
+  "assignments": {
+    "anastigmat": {
+      "before": "无散光",
+      "after": "无ᴬ散光"
+    },
+    "mikoriz": {
+      "before": "菌根",
+      "after": "菌ᴹ根ᴿᶻ"
+    },
+    "psikiatr": {
+      "before": "心医",
+      "after": "心ᴾˢ医"
+    },
+    "psikiatri": {
+      "before": "心医ᴾᴵ",
+      "after": "心ᴾˢ医i"
+    },
+    "teozof": {
+      "before": "神智",
+      "after": "神ᵀ智"
+    },
+    "dakriocist": {
+      "before": "泪囊",
+      "after": "泪囊ᶜ"
+    },
+    "dakriocistit": {
+      "before": "泪囊炎ᵀ",
+      "after": "泪囊ᶜ炎ᵀ"
+    },
+    "telefoni": {
+      "before": "远声",
+      "after": "远声ᶠᴼi"
+    },
+    "dodekafoni": {
+      "before": "十二声",
+      "after": "十二声ᶠᴼi"
+    },
+    "bibliofili": {
+      "before": "经爱",
+      "after": "经爱ᶠi"
+    },
+    "organizaci": {
+      "before": "器化",
+      "after": "器ᴼ化"
+    },
+    "dikro": {
+      "before": "二色",
+      "after": "二ᴰᴵ色"
+    },
+    "polikro": {
+      "before": "多色ᴾᴼ",
+      "after": "多ᴾ色"
+    },
+    "iktiosaŭr": {
+      "before": "鱼龙",
+      "after": "鱼ᴵᴷ龙"
+    },
+    "iĥtiosaŭr": {
+      "before": "鱼龙ᴵᴴ̂",
+      "after": "鱼ᴵᴴ̂龙"
+    },
+    "dekalog": {
+      "before": "十ᴰᴬ戒ᴸ",
+      "after": "十ᴰᴬ戒"
+    }
+  }
+}
