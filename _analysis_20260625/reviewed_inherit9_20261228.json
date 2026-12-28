@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "version": "inherit9-20261228",
+  "assignments": {
+    "magneton": {
+      "before": "磁子",
+      "after": "磁子ᴼ"
+    },
+    "uratemi": {
+      "before": "尿酸盐血",
+      "after": "尿酸盐血ᴱ"
+    },
+    "fibrinogen": {
+      "before": "纤蛋白生",
+      "after": "纤蛋白生ᴳ"
+    },
+    "taoism": {
+      "before": "道主义",
+      "after": "道ᵀ主义"
+    },
+    "taoist": {
+      "before": "道家",
+      "after": "道ᵀ家"
+    },
+    "salikilat": {
+      "before": "柳基盐ᴬ",
+      "after": "柳基ᴵ盐ᴬ"
+    },
+    "butilhidroksi": {
+      "before": "丁基水ᴴ氧",
+      "after": "丁基ᴵ水ᴴ氧"
+    },
+    "dimetoksi": {
+      "before": "二甲氧",
+      "after": "二ᴰᴵ甲ᴹᴱ氧"
+    },
+    "dietil": {
+      "before": "二乙基",
+      "after": "二ᴰᴵ乙ᴱᵀ基ᴵ"
+    }
+  },
+  "manual": [
+    "salikilat",
+    "butilhidroksi",
+    "dimetoksi",
+    "dietil"
+  ],
+  "segments": [],
+  "retained": {
+    "metil": "甲ᴹ",
+    "etil": "乙",
+    "metoksi": "甲ᴹᴱ氧",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "di": "神",
+    "il": "具",
+    "but": "培",
+    "magnet": "磁",
+    "tao": "道ᵀ"
+  },
+  "rationale": {
+    "magneton": "磁と粒子の on の表記を継ぎ、通常の magnet/o/n の対格と区別する。",
+    "uratemi": "既存の血中量の emi に従う。",
+    "fibrinogen": "生成を表す gen の識別子を引き継ぐ。",
+    "taoism": "道を表す tao と ism の組合せ。通常の ta/o/ism と区別する。",
+    "taoist": "tao の識別子を引き継ぐ。通常の ta/o/ist は維持。",
+    "salikilat": "化学の il を基ᴵとし、学習者版に合わせる。",
+    "butilhidroksi": "化学の il を基ᴵとし、既存の複合語にそろえる。",
+    "dimetoksi": "二を表す di と化学用 met、oksi の識別子を引き継ぐ。",
+    "dietil": "二を表す di と化学用 et、il の識別子を引き継ぐ。"
+  }
+}

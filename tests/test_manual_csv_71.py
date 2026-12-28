@@ -27,6 +27,14 @@ assert ADDED['naftil']['current'] == '原油基'
 ADDED['naftil'] = dict(ADDED['naftil'], current='原油基ᴵ')
 assert ADDED['vulkaniz']['current'] == '硫ⱽ化'
 ADDED['vulkaniz'] = dict(ADDED['vulkaniz'], current='硫化')
+assert ADDED['salikilat']['current'] == '柳基盐ᴬ'
+ADDED['salikilat'] = dict(ADDED['salikilat'], current='柳基ᴵ盐ᴬ')
+assert ADDED['butilhidroksi']['current'] == '丁基水ᴴ氧'
+ADDED['butilhidroksi'] = dict(ADDED['butilhidroksi'], current='丁基ᴵ水ᴴ氧')
+assert ADDED['dimetoksi']['current'] == '二甲氧'
+ADDED['dimetoksi'] = dict(ADDED['dimetoksi'], current='二ᴰᴵ甲ᴹᴱ氧')
+assert ADDED['dietil']['current'] == '二乙基'
+ADDED['dietil'] = dict(ADDED['dietil'], current='二ᴰᴵ乙ᴱᵀ基ᴵ')
 REPORT = {'csv': [], 'manual': [], 'runtime': [], 'metadata': []}
 FORMATS = {'pure':'替换后文字列のみ(仅)保留(简单替换)',
            'kanji':'HTML格式_Ruby文字_大小调整_汉字替换',
@@ -58,6 +66,11 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'magneton': ('磁子', '磁子ᴼ'),
+    'uratemi': ('尿酸盐血', '尿酸盐血ᴱ'),
+    'fibrinogen': ('纤蛋白生', '纤蛋白生ᴳ'),
+    'taoism': ('道主义', '道ᵀ主义'),
+    'taoist': ('道家', '道ᵀ家'),
     'metodik': ('法ᴹᴷ', '法ᴹ学ᴵ'),
     'metoksi': ('甲氧', '甲ᴹᴱ氧'),
     'etoksi': ('乙氧', '乙ᴱᵀ氧'),
@@ -774,7 +787,7 @@ class ManualCsv71Tests(unittest.TestCase):
         self.assertEqual(maps['legacy','JA'], authority)
         for root in ('prioritat', 'spermatozo'):
             self.assertNotIn(root, authority)
-        self.assertEqual({r for r,v in ADDED.items() if v['current'] != v['legacy']}, {'endoskopi','mikroskopi','antheli','biplan','naftil','vulkaniz'})
+        self.assertEqual({r for r,v in ADDED.items() if v['current'] != v['legacy']}, {'endoskopi','mikroskopi','antheli','biplan','naftil','vulkaniz','salikilat','butilhidroksi','dimetoksi','dietil'})
 
     def test_02_every_added_root_manual_preview_variants_and_stored_decomposition(self):
         for lang in ('JA','ZH','KO'):
