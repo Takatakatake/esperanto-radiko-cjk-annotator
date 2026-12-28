@@ -67,7 +67,7 @@ EXPECTED = {
     "trop": "喻",
     "uln": "尺",
     "varan": "龙ⱽ",
-    "vulkaniz": "硫ⱽ化",
+    "vulkaniz": "硫化",
 }
 
 

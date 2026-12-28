@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-27",
+  "version": "heir-20261227",
+  "assignments": {
+    "metodik": {
+      "before": "法ᴹᴷ",
+      "after": "法ᴹ学ᴵ"
+    },
+    "metoksi": {
+      "before": "甲氧",
+      "after": "甲ᴹᴱ氧"
+    },
+    "etoksi": {
+      "before": "乙氧",
+      "after": "乙ᴱᵀ氧"
+    },
+    "eritropoezin": {
+      "before": "红生素",
+      "after": "红ᴱ生ᴾ素"
+    },
+    "hermafrodit": {
+      "before": "两ᴴ性ᴬᶠ",
+      "after": "两性"
+    },
+    "vulkaniz": {
+      "before": "硫ⱽ化",
+      "after": "硫化"
+    }
+  },
+  "manual": [
+    "vulkaniz"
+  ],
+  "segments": [
+    [
+      "herm",
+      "两ᴴ",
+      "两"
+    ],
+    [
+      "afrodit",
+      "性ᴬᶠ",
+      "性"
+    ],
+    [
+      "vulkan",
+      "硫ⱽ",
+      "硫"
+    ]
+  ],
+  "retained": {
+    "metod": "法ᴹ",
+    "ik": "学ᴵ",
+    "afrodit": "虫ᴬᴰ",
+    "vulkan": "火山",
+    "heliograf": "日光镜",
+    "magneton": "磁子",
+    "ditionat": "二硫",
+    "tetrationat": "四硫"
+  },
+  "rationale": {
+    "metodik": "既にある metod と ik の表記を識別子ごと組み合わせ、方法・手法に関する学を示す。",
+    "metoksi": "メトキシ基では化学用の met と酸素の oksi を組み合わせる。",
+    "etoksi": "エトキシ基では化学用の et と酸素の oksi を組み合わせる。",
+    "eritropoezin": "赤の eritr と生成の poez は既存の識別子を引き継ぎ、名称を補う素は無印とする。",
+    "hermafrodit": "両性という語全体の意味に対応する。herm と afrodit 自体が両・性を意味するわけではないため、両字とも無印とする。",
+    "vulkaniz": "加硫を示す硫は vulkan の固有の意味を表さない語別の例外。火山を意味する単独の vulkan を保ち、硫の識別子だけを外す。"
+  }
+}
