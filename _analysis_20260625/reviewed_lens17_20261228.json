@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "version": "lens17-20261228",
+  "assignments": {
+    "radiofoni": {
+      "before": "射ᴿ声ᶠᴼᴿᴵ",
+      "after": "射ᴿ声ᶠᴼi"
+    },
+    "stereofoni": {
+      "before": "立体声ᶠᴼˢᴵ",
+      "after": "立体声ᶠᴼi"
+    },
+    "endoskopi": {
+      "before": "内ᴱᴰ镜ˢᴷᴱᴵ",
+      "after": "内ᴱᴰ镜ˢᴷi"
+    },
+    "mikroskopi": {
+      "before": "微镜ˢᴷᴹᴵ",
+      "after": "微镜ˢᴷi"
+    },
+    "bronkoskopi": {
+      "before": "支ᴮ镜ˢᴷᴮᴵ",
+      "after": "支ᴮ镜ˢᴷi"
+    },
+    "ezofagoskopi": {
+      "before": "食管镜ˢᴷᴱᴵ",
+      "after": "食管镜ˢᴷi"
+    },
+    "faringoskopi": {
+      "before": "咽镜ˢᴷᶠᴵ",
+      "after": "咽镜ˢᴷi"
+    },
+    "gastroskopi": {
+      "before": "胃ᴳ镜ˢᴷᴳᴵ",
+      "after": "胃ᴳ镜ˢᴷi"
+    },
+    "oftalmoskopi": {
+      "before": "目ᴼᶠ镜ˢᴷᴼᴵ",
+      "after": "目ᴼᶠ镜ˢᴷi"
+    },
+    "otoskopi": {
+      "before": "耳ᴼᵀ镜ˢᴷᴼᴵ",
+      "after": "耳ᴼᵀ镜ˢᴷi"
+    },
+    "rektumoskopi": {
+      "before": "直肠镜ˢᴷᴿᴵ",
+      "after": "直肠镜ˢᴷi"
+    },
+    "spektroskopi": {
+      "before": "谱镜ˢᴷˢᴵ",
+      "after": "谱镜ˢᴷi"
+    },
+    "stereoskopi": {
+      "before": "立体镜ˢᴷˢᴵ",
+      "after": "立体镜ˢᴷi"
+    },
+    "stomatoskopi": {
+      "before": "口ˢ镜ˢᴷˢᴵ",
+      "after": "口ˢ镜ˢᴷi"
+    },
+    "stroboskopi": {
+      "before": "闪ˢ镜ˢᴷˢᴵ",
+      "after": "闪ˢ镜ˢᴷi"
+    },
+    "hiperestezi": {
+      "before": "超感ᴱᴴᴵ",
+      "after": "超感ᴱi"
+    },
+    "ekvizet": {
+      "before": "问荆",
+      "after": "马ᴱ尾"
+    }
+  }
+}
