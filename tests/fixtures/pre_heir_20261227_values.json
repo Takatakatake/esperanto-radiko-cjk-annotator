@@ -1,0 +1,53 @@
+{
+  "whole": [
+    [" metoksiojn ", " <ruby>甲ᴹᴱ<rt class=\"XXL_L\">met</rt></ruby><ruby>氧<rt class=\"M_M\">oksi</rt></ruby>ojn ", " $H85M00000$ "],
+    [" metoksion ", " <ruby>甲ᴹᴱ<rt class=\"XXL_L\">met</rt></ruby><ruby>氧<rt class=\"M_M\">oksi</rt></ruby>on ", " $H85M00001$ "],
+    [" metoksioj ", " <ruby>甲ᴹᴱ<rt class=\"XXL_L\">met</rt></ruby><ruby>氧<rt class=\"M_M\">oksi</rt></ruby>oj ", " $H85M00002$ "],
+    [" METOKSIOJN ", " <ruby>甲ᴹᴱ<rt class=\"XXL_L\">MET</rt></ruby><ruby>氧<rt class=\"XS_S\">OKSI</rt></ruby>OJN ", " $H85M00003$ "],
+    [" METOKSION ", " <ruby>甲ᴹᴱ<rt class=\"XXL_L\">MET</rt></ruby><ruby>氧<rt class=\"XS_S\">OKSI</rt></ruby>ON ", " $H85M00004$ "],
+    [" METOKSIOJ ", " <ruby>甲ᴹᴱ<rt class=\"XXL_L\">MET</rt></ruby><ruby>氧<rt class=\"XS_S\">OKSI</rt></ruby>OJ ", " $H85M00005$ "],
+    [" Metoksiojn ", " <ruby>甲ᴹᴱ<rt class=\"XXL_L\">Met</rt></ruby><ruby>氧<rt class=\"M_M\">oksi</rt></ruby>ojn ", " $H85M00006$ "],
+    [" Metoksion ", " <ruby>甲ᴹᴱ<rt class=\"XXL_L\">Met</rt></ruby><ruby>氧<rt class=\"M_M\">oksi</rt></ruby>on ", " $H85M00007$ "],
+    [" Metoksioj ", " <ruby>甲ᴹᴱ<rt class=\"XXL_L\">Met</rt></ruby><ruby>氧<rt class=\"M_M\">oksi</rt></ruby>oj ", " $H85M00008$ "]
+  ],
+  "local": [
+    [17885, ["vulkaniz", "<ruby>硫化<rt class=\"S_S\">vulkaniz</rt></ruby>", "@85000000@"]],
+    [17886, ["VULKANIZ", "<ruby>硫化<rt class=\"XS_S\">VULKANIZ</rt></ruby>", "@85000001@"]],
+    [17887, ["Vulkaniz", "<ruby>硫化<rt class=\"S_S\">Vulkaniz</rt></ruby>", "@85000002@"]]
+  ],
+  "changed": [
+    ["G", 4281, "pseŭdohermafroditec", "<ruby>伪ᴾ<rt class=\"XS_S\">pseŭdo</rt></ruby><ruby>两ᴴ<rt class=\"M_M\">herm</rt></ruby><ruby>性ᴬᶠ<rt class=\"M_M\">afrodit</rt></ruby><ruby>性<rt class=\"XXL_L\">ec</rt></ruby>", "<ruby>伪ᴾ<rt class=\"XS_S\">pseŭdo</rt></ruby><ruby>两<rt class=\"XS_S\">herm</rt></ruby><ruby>性<rt class=\"XS_S\">afrodit</rt></ruby><ruby>性<rt class=\"XXL_L\">ec</rt></ruby>"],
+    ["G", 4282, "PSEŬDOHERMAFRODITEC", "<ruby>伪ᴾ<rt class=\"XS_S\">PSEŬDO</rt></ruby><ruby>两ᴴ<rt class=\"S_S\">HERM</rt></ruby><ruby>性ᴬᶠ<rt class=\"XS_S\">AFRODIT</rt></ruby><ruby>性<rt class=\"L_L\">EC</rt></ruby>", "<ruby>伪ᴾ<rt class=\"XS_S\">PSEŬDO</rt></ruby><ruby>两<rt class=\"XS_S\">HERM</rt></ruby><ruby>性<rt class=\"XXS_S\">AFRO<br>DIT</rt></ruby><ruby>性<rt class=\"L_L\">EC</rt></ruby>"],
+    ["G", 4283, "Pseŭdohermafroditec", "<ruby>伪ᴾ<rt class=\"XS_S\">Pseŭdo</rt></ruby><ruby>两ᴴ<rt class=\"M_M\">herm</rt></ruby><ruby>性ᴬᶠ<rt class=\"M_M\">afrodit</rt></ruby><ruby>性<rt class=\"XXL_L\">ec</rt></ruby>", "<ruby>伪ᴾ<rt class=\"XS_S\">Pseŭdo</rt></ruby><ruby>两<rt class=\"XS_S\">herm</rt></ruby><ruby>性<rt class=\"XS_S\">afrodit</rt></ruby><ruby>性<rt class=\"XXL_L\">ec</rt></ruby>"],
+    ["G", 6489, "hermafroditflor", "<ruby>两ᴴ<rt class=\"M_M\">herm</rt></ruby><ruby>性ᴬᶠ<rt class=\"M_M\">afrodit</rt></ruby><ruby>花<rt class=\"L_L\">flor</rt></ruby>", "<ruby>两<rt class=\"XS_S\">herm</rt></ruby><ruby>性<rt class=\"XS_S\">afrodit</rt></ruby><ruby>花<rt class=\"L_L\">flor</rt></ruby>"],
+    ["G", 6490, "HERMAFRODITFLOR", "<ruby>两ᴴ<rt class=\"S_S\">HERM</rt></ruby><ruby>性ᴬᶠ<rt class=\"XS_S\">AFRODIT</rt></ruby><ruby>花<rt class=\"XS_S\">FLOR</rt></ruby>", "<ruby>两<rt class=\"XS_S\">HERM</rt></ruby><ruby>性<rt class=\"XXS_S\">AFRO<br>DIT</rt></ruby><ruby>花<rt class=\"XS_S\">FLOR</rt></ruby>"],
+    ["G", 6491, "Hermafroditflor", "<ruby>两ᴴ<rt class=\"M_M\">Herm</rt></ruby><ruby>性ᴬᶠ<rt class=\"M_M\">afrodit</rt></ruby><ruby>花<rt class=\"L_L\">flor</rt></ruby>", "<ruby>两<rt class=\"XS_S\">Herm</rt></ruby><ruby>性<rt class=\"XS_S\">afrodit</rt></ruby><ruby>花<rt class=\"L_L\">flor</rt></ruby>"],
+    ["G", 12197, "hermafroditec", "<ruby>两ᴴ<rt class=\"M_M\">herm</rt></ruby><ruby>性ᴬᶠ<rt class=\"M_M\">afrodit</rt></ruby><ruby>性<rt class=\"XXL_L\">ec</rt></ruby>", "<ruby>两<rt class=\"XS_S\">herm</rt></ruby><ruby>性<rt class=\"XS_S\">afrodit</rt></ruby><ruby>性<rt class=\"XXL_L\">ec</rt></ruby>"],
+    ["G", 12198, "HERMAFRODITEC", "<ruby>两ᴴ<rt class=\"S_S\">HERM</rt></ruby><ruby>性ᴬᶠ<rt class=\"XS_S\">AFRODIT</rt></ruby><ruby>性<rt class=\"L_L\">EC</rt></ruby>", "<ruby>两<rt class=\"XS_S\">HERM</rt></ruby><ruby>性<rt class=\"XXS_S\">AFRO<br>DIT</rt></ruby><ruby>性<rt class=\"L_L\">EC</rt></ruby>"],
+    ["G", 12199, "Hermafroditec", "<ruby>两ᴴ<rt class=\"M_M\">Herm</rt></ruby><ruby>性ᴬᶠ<rt class=\"M_M\">afrodit</rt></ruby><ruby>性<rt class=\"XXL_L\">ec</rt></ruby>", "<ruby>两<rt class=\"XS_S\">Herm</rt></ruby><ruby>性<rt class=\"XS_S\">afrodit</rt></ruby><ruby>性<rt class=\"XXL_L\">ec</rt></ruby>"],
+    ["G", 28604, "hermafrodit", "<ruby>两ᴴ<rt class=\"M_M\">herm</rt></ruby><ruby>性ᴬᶠ<rt class=\"M_M\">afrodit</rt></ruby>", "<ruby>两<rt class=\"XS_S\">herm</rt></ruby><ruby>性<rt class=\"XS_S\">afrodit</rt></ruby>"],
+    ["G", 28605, "HERMAFRODIT", "<ruby>两ᴴ<rt class=\"S_S\">HERM</rt></ruby><ruby>性ᴬᶠ<rt class=\"XS_S\">AFRODIT</rt></ruby>", "<ruby>两<rt class=\"XS_S\">HERM</rt></ruby><ruby>性<rt class=\"XXS_S\">AFRO<br>DIT</rt></ruby>"],
+    ["G", 28606, "Hermafrodit", "<ruby>两ᴴ<rt class=\"M_M\">Herm</rt></ruby><ruby>性ᴬᶠ<rt class=\"M_M\">afrodit</rt></ruby>", "<ruby>两<rt class=\"XS_S\">Herm</rt></ruby><ruby>性<rt class=\"XS_S\">afrodit</rt></ruby>"],
+    ["G", 37513, "vulkanizil", "<ruby>硫ⱽ<rt class=\"S_S\">vulkan</rt></ruby><ruby>化<rt class=\"XXL_L\">iz</rt></ruby><ruby>具<rt class=\"XXL_L\">il</rt></ruby>", "<ruby>硫<rt class=\"XS_S\">vulkan</rt></ruby><ruby>化<rt class=\"XXL_L\">iz</rt></ruby><ruby>具<rt class=\"XXL_L\">il</rt></ruby>"],
+    ["G", 37514, "VULKANIZIL", "<ruby>硫ⱽ<rt class=\"XS_S\">VULKAN</rt></ruby><ruby>化<rt class=\"XXL_L\">IZ</rt></ruby><ruby>具<rt class=\"XXL_L\">IL</rt></ruby>", "<ruby>硫<rt class=\"XXS_S\">VULK<br>AN</rt></ruby><ruby>化<rt class=\"XXL_L\">IZ</rt></ruby><ruby>具<rt class=\"XXL_L\">IL</rt></ruby>"],
+    ["G", 37515, "Vulkanizil", "<ruby>硫ⱽ<rt class=\"S_S\">Vulkan</rt></ruby><ruby>化<rt class=\"XXL_L\">iz</rt></ruby><ruby>具<rt class=\"XXL_L\">il</rt></ruby>", "<ruby>硫<rt class=\"XXS_S\">Vulk<br>an</rt></ruby><ruby>化<rt class=\"XXL_L\">iz</rt></ruby><ruby>具<rt class=\"XXL_L\">il</rt></ruby>"],
+    ["G", 113394, "vulkaniz", "<ruby>硫ⱽ<rt class=\"S_S\">vulkan</rt></ruby><ruby>化<rt class=\"XXL_L\">iz</rt></ruby>", "<ruby>硫<rt class=\"XS_S\">vulkan</rt></ruby><ruby>化<rt class=\"XXL_L\">iz</rt></ruby>"],
+    ["G", 113395, "VULKANIZ", "<ruby>硫ⱽ<rt class=\"XS_S\">VULKAN</rt></ruby><ruby>化<rt class=\"XXL_L\">IZ</rt></ruby>", "<ruby>硫<rt class=\"XXS_S\">VULK<br>AN</rt></ruby><ruby>化<rt class=\"XXL_L\">IZ</rt></ruby>"],
+    ["G", 113396, "Vulkaniz", "<ruby>硫ⱽ<rt class=\"S_S\">Vulkan</rt></ruby><ruby>化<rt class=\"XXL_L\">iz</rt></ruby>", "<ruby>硫<rt class=\"XXS_S\">Vulk<br>an</rt></ruby><ruby>化<rt class=\"XXL_L\">iz</rt></ruby>"],
+    ["L", 297, "eritropoezin", "<ruby>红生素<rt class=\"M_M\">eritropoezin</rt></ruby>", "<ruby>红ᴱ生ᴾ素<rt class=\"L_L\">eritropoezin</rt></ruby>"],
+    ["L", 298, "ERITROPOEZIN", "<ruby>红生素<rt class=\"XS_S\">ERITROPOEZIN</rt></ruby>", "<ruby>红ᴱ生ᴾ素<rt class=\"S_S\">ERITROPOEZIN</rt></ruby>"],
+    ["L", 299, "Eritropoezin", "<ruby>红生素<rt class=\"M_M\">Eritropoezin</rt></ruby>", "<ruby>红ᴱ生ᴾ素<rt class=\"L_L\">Eritropoezin</rt></ruby>"],
+    ["L", 774, "hermafrodit", "<ruby>两ᴴ性ᴬᶠ<rt class=\"M_M\">hermafrodit</rt></ruby>", "<ruby>两性<rt class=\"XS_S\">hermafrodit</rt></ruby>"],
+    ["L", 775, "HERMAFRODIT", "<ruby>两ᴴ性ᴬᶠ<rt class=\"XS_S\">HERMAFRODIT</rt></ruby>", "<ruby>两性<rt class=\"XXS_S\">HERMAF<br>RODIT</rt></ruby>"],
+    ["L", 776, "Hermafrodit", "<ruby>两ᴴ性ᴬᶠ<rt class=\"M_M\">Hermafrodit</rt></ruby>", "<ruby>两性<rt class=\"XS_S\">Hermafrodit</rt></ruby>"],
+    ["L", 10803, "metodik", "<ruby>法ᴹᴷ<rt class=\"S_S\">metodik</rt></ruby>", "<ruby>法ᴹ学ᴵ<rt class=\"L_L\">metodik</rt></ruby>"],
+    ["L", 10804, "METODIK", "<ruby>法ᴹᴷ<rt class=\"XS_S\">METODIK</rt></ruby>", "<ruby>法ᴹ学ᴵ<rt class=\"M_M\">METODIK</rt></ruby>"],
+    ["L", 10805, "Metodik", "<ruby>法ᴹᴷ<rt class=\"S_S\">Metodik</rt></ruby>", "<ruby>法ᴹ学ᴵ<rt class=\"L_L\">Metodik</rt></ruby>"],
+    ["L", 10806, "metoksi", "<ruby>甲氧<rt class=\"M_M\">metoksi</rt></ruby>", "<ruby>甲ᴹᴱ氧<rt class=\"XL_L\">metoksi</rt></ruby>"],
+    ["L", 10807, "METOKSI", "<ruby>甲氧<rt class=\"XS_S\">METOKSI</rt></ruby>", "<ruby>甲ᴹᴱ氧<rt class=\"M_M\">METOKSI</rt></ruby>"],
+    ["L", 10808, "Metoksi", "<ruby>甲氧<rt class=\"M_M\">Metoksi</rt></ruby>", "<ruby>甲ᴹᴱ氧<rt class=\"XL_L\">Metoksi</rt></ruby>"],
+    ["L", 13837, "etoksi", "<ruby>乙氧<rt class=\"L_L\">etoksi</rt></ruby>", "<ruby>乙ᴱᵀ氧<rt class=\"XXL_L\">etoksi</rt></ruby>"],
+    ["L", 13838, "ETOKSI", "<ruby>乙氧<rt class=\"S_S\">ETOKSI</rt></ruby>", "<ruby>乙ᴱᵀ氧<rt class=\"L_L\">ETOKSI</rt></ruby>"],
+    ["L", 13839, "Etoksi", "<ruby>乙氧<rt class=\"L_L\">Etoksi</rt></ruby>", "<ruby>乙ᴱᵀ氧<rt class=\"XXL_L\">Etoksi</rt></ruby>"]
+  ]
+}

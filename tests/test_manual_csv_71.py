@@ -25,6 +25,8 @@ assert ADDED['biplan']['current'] == '二ᴮ划'
 ADDED['biplan'] = dict(ADDED['biplan'], current='二ᴮ翼')
 assert ADDED['naftil']['current'] == '原油基'
 ADDED['naftil'] = dict(ADDED['naftil'], current='原油基ᴵ')
+assert ADDED['vulkaniz']['current'] == '硫ⱽ化'
+ADDED['vulkaniz'] = dict(ADDED['vulkaniz'], current='硫化')
 REPORT = {'csv': [], 'manual': [], 'runtime': [], 'metadata': []}
 FORMATS = {'pure':'替换后文字列のみ(仅)保留(简单替换)',
            'kanji':'HTML格式_Ruby文字_大小调整_汉字替换',
@@ -56,6 +58,11 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'metodik': ('法ᴹᴷ', '法ᴹ学ᴵ'),
+    'metoksi': ('甲氧', '甲ᴹᴱ氧'),
+    'etoksi': ('乙氧', '乙ᴱᵀ氧'),
+    'eritropoezin': ('红生素', '红ᴱ生ᴾ素'),
+    'hermafrodit': ('两ᴴ性ᴬᶠ', '两性'),
     'metodologi': ('方法学', '法ᴹ学ᴸᴳ'),
     'ontologi': ('存在学', '在ᴼ学ᴸᴳ'),
     'leŭkemi': ('白血病', '白ᴸᴱ血ᴱ病'),
@@ -767,7 +774,7 @@ class ManualCsv71Tests(unittest.TestCase):
         self.assertEqual(maps['legacy','JA'], authority)
         for root in ('prioritat', 'spermatozo'):
             self.assertNotIn(root, authority)
-        self.assertEqual({r for r,v in ADDED.items() if v['current'] != v['legacy']}, {'endoskopi','mikroskopi','antheli','biplan','naftil'})
+        self.assertEqual({r for r,v in ADDED.items() if v['current'] != v['legacy']}, {'endoskopi','mikroskopi','antheli','biplan','naftil','vulkaniz'})
 
     def test_02_every_added_root_manual_preview_variants_and_stored_decomposition(self):
         for lang in ('JA','ZH','KO'):
