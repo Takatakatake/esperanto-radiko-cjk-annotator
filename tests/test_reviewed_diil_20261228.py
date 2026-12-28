@@ -13,6 +13,16 @@ TAG = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
 PURE = "替换后文字列のみ(仅)保留(简单替换)"
 
 
+# A later approval changes just three of the formerly retained roots.
+RETAINED = dict(SCOPE["retained"])
+for key, old, new in (("dietil", "二乙基", "二ᴰᴵ乙ᴱᵀ基ᴵ"),
+                      ("dimetoksi", "二甲氧", "二ᴰᴵ甲ᴹᴱ氧"),
+                      ("salikilat", "柳基盐ᴬ", "柳基ᴵ盐ᴬ")):
+    if RETAINED[key] != old:
+        raise ValueError(f"Unexpected pre-review label for {key}")
+    RETAINED[key] = new
+
+
 def run(app, inputs):
     spec = importlib.util.spec_from_file_location(
         "reviewed_diil_runtime", app / "esp_text_replacement_module.py")
@@ -43,7 +53,7 @@ class DiilAssignment(unittest.TestCase):
         cases = {r["stem"] + "o": r["after"] for r in words.values()}
         cases.update({"@met@ilo": "甲ᴹᴱ基ᴵo", "%metilo%": "metilo",
                       "@di@etilo": "二ᴰᴵ乙ᴱᵀ基ᴵo", "@di@@metoksi@o": "二ᴰᴵ甲ᴹᴱ氧o"})
-        for root, value in SCOPE["retained"].items():
+        for root, value in RETAINED.items():
             cases["@" + root + "@o"] = value + "o"
             if root in ("metil", "etil", "dietil", "dimetoksi"):
                 cases["@" + root + "o@"] = value + "o"
@@ -52,7 +62,7 @@ class DiilAssignment(unittest.TestCase):
             path = app / "app_data" / "世界语词根-汉字对应列表_参照2新割当_7791.csv"
             with path.open(encoding="utf-8-sig") as source:
                 table = {r[0]: r[1] for r in csv.reader(source) if len(r) == 2}
-            for root, value in SCOPE["retained"].items():
+            for root, value in RETAINED.items():
                 self.assertEqual(table[root], value, (lang, root))
             result = run(app, cases)
             for spelling, display in cases.items():

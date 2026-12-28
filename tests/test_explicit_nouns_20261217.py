@@ -58,7 +58,7 @@ EXPECTED = {
     "reformator": "再形员ᴬᵀ",
     "ren": "肾",
     "rutozid": "草ᴿ糖ᴼ子",
-    "salikilat": "柳基盐ᴬ",
+    "salikilat": "柳基ᴵ盐ᴬ",
     "salikozid": "柳糖ᴼ子",
     "sapozid": "皂糖ᴼ子",
     "sinartr": "共ˢ节ᴬᴿ",
