@@ -55,8 +55,8 @@ def cases():
             ("but", "培"), ("butil", "培具"), ("butan", "丁an"), ("butanol", "丁anol"),
             ("butanon", "丁anon"), ("butadien", "丁adien"), ("buten", "丁en"),
             ("butin", "丁in"), ("izobutanol", "等ᴵ丁anol"),
-            ("butilhidroksianizol", "丁基水ᴴ氧果ᴬol"),
-            ("butilhidroksitoluen", "丁基水ᴴ氧toluen"),
+            ("butilhidroksianizol", "丁基ᴵ水ᴴ氧果ᴬol"),
+            ("butilhidroksitoluen", "丁基ᴵ水ᴴ氧toluen"),
         ):
             word = stem + end
             if word != "buton":  # button root or accusative but/o/n
