@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "version": "diil-20261228",
+  "description": "学習者版で既に二や基として扱う成分に、数の di と化学用の il の識別子を継承する。通常の metilo は既存の met/il の分解を使用する。独立語根と @ の語根選択・語釈・固定旧版は保つ。",
+  "words": {
+    "et/il": {
+      "stem": "etil",
+      "segments": [
+        "il"
+      ],
+      "before": "乙ᴱᵀ基o",
+      "after": "乙ᴱᵀ基ᴵo"
+    },
+    "met/il/alkohol": {
+      "stem": "metilalkohol",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ基醇o",
+      "after": "甲ᴹᴱ基ᴵ醇o"
+    },
+    "met/il/hidrarg": {
+      "stem": "metilhidrarg",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ基汞o",
+      "after": "甲ᴹᴱ基ᴵ汞o"
+    },
+    "met/il/klor/id": {
+      "stem": "metilklorid",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ基氯化ᴵᴰo",
+      "after": "甲ᴹᴱ基ᴵ氯化ᴵᴰo"
+    },
+    "met/il": {
+      "stem": "metil",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ基o",
+      "after": "甲ᴹᴱ基ᴵo"
+    },
+    "met/il/viol": {
+      "stem": "metilviol",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ基紫花o",
+      "after": "甲ᴹᴱ基ᴵ紫花o"
+    },
+    "alk/il": {
+      "stem": "alkil",
+      "segments": [
+        "il"
+      ],
+      "before": "alk基o",
+      "after": "alk基ᴵo"
+    },
+    "bi/fen/il": {
+      "stem": "bifenil",
+      "segments": [
+        "il"
+      ],
+      "before": "二ᴮfen基o",
+      "after": "二ᴮfen基ᴵo"
+    },
+    "1,2et/an/di/ol": {
+      "stem": "1,2-etandiol",
+      "segments": [
+        "di"
+      ],
+      "before": "1,2-乙ᴱᵀan二olo",
+      "after": "1,2-乙ᴱᵀan二ᴰᴵolo"
+    },
+    "et/il/ism": {
+      "stem": "etilism",
+      "segments": [
+        "il"
+      ],
+      "before": "乙ᴱᵀ基主义o",
+      "after": "乙ᴱᵀ基ᴵ主义o"
+    },
+    "fen/il": {
+      "stem": "fenil",
+      "segments": [
+        "il"
+      ],
+      "before": "fen基o",
+      "after": "fen基ᴵo"
+    },
+    "nitrozo/il": {
+      "stem": "nitrozoil",
+      "segments": [
+        "il"
+      ],
+      "before": "nitrozo基o",
+      "after": "nitrozo基ᴵo"
+    },
+    "okzal/il": {
+      "stem": "okzalil",
+      "segments": [
+        "il"
+      ],
+      "before": "酸模基o",
+      "after": "酸模基ᴵo"
+    },
+    "pirid/il": {
+      "stem": "piridil",
+      "segments": [
+        "il"
+      ],
+      "before": "pirid基o",
+      "after": "pirid基ᴵo"
+    },
+    "prop/il": {
+      "stem": "propil",
+      "segments": [
+        "il"
+      ],
+      "before": "丙ᴾᴿ基o",
+      "after": "丙ᴾᴿ基ᴵo"
+    },
+    "2prop/en/il": {
+      "stem": "2-propenil",
+      "segments": [
+        "il"
+      ],
+      "before": "2-丙ᴾᴿen基o",
+      "after": "2-丙ᴾᴿen基ᴵo"
+    },
+    "1,2prop/an/di/ol": {
+      "stem": "1,2-propandiol",
+      "segments": [
+        "di"
+      ],
+      "before": "1,2-丙ᴾᴿan二olo",
+      "after": "1,2-丙ᴾᴿan二ᴰᴵolo"
+    },
+    "salik/il/at": {
+      "stem": "salikilat",
+      "segments": [
+        "il"
+      ],
+      "before": "柳基盐ᴬo",
+      "after": "柳基ᴵ盐ᴬo"
+    },
+    "sulfon/il": {
+      "stem": "sulfonil",
+      "segments": [
+        "il"
+      ],
+      "before": "sulfon基o",
+      "after": "sulfon基ᴵo"
+    },
+    "sulfur/il": {
+      "stem": "sulfuril",
+      "segments": [
+        "il"
+      ],
+      "before": "硫ˢᴿ基o",
+      "after": "硫ˢᴿ基ᴵo"
+    },
+    "fen/il/alanin": {
+      "stem": "fenilalanin",
+      "segments": [
+        "il"
+      ],
+      "before": "fen基alanino",
+      "after": "fen基ᴵalanino"
+    },
+    "met/il/amin": {
+      "stem": "metilamin",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ基amino",
+      "after": "甲ᴹᴱ基ᴵamino"
+    },
+    "but/il/hidr/oksi/aniz/ol": {
+      "stem": "butilhidroksianizol",
+      "segments": [
+        "il"
+      ],
+      "before": "丁基水ᴴ氧果ᴬolo",
+      "after": "丁基ᴵ水ᴴ氧果ᴬolo"
+    },
+    "fen/il/benzen": {
+      "stem": "fenilbenzen",
+      "segments": [
+        "il"
+      ],
+      "before": "fen基benzeno",
+      "after": "fen基ᴵbenzeno"
+    },
+    "izo/prop/il/benzen": {
+      "stem": "izopropilbenzen",
+      "segments": [
+        "il"
+      ],
+      "before": "等ᴵ丙ᴾᴿ基benzeno",
+      "after": "等ᴵ丙ᴾᴿ基ᴵbenzeno"
+    },
+    "di/met/oksi/fen/ol": {
+      "stem": "dimetoksifenol",
+      "segments": [
+        "di"
+      ],
+      "before": "二甲ᴹᴱ氧fenolo",
+      "after": "二ᴰᴵ甲ᴹᴱ氧fenolo"
+    },
+    "poli/klor/bi/fen/il": {
+      "stem": "poliklorbifenil",
+      "segments": [
+        "il"
+      ],
+      "before": "多ᴾ氯二ᴮfen基o",
+      "after": "多ᴾ氯二ᴮfen基ᴵo"
+    },
+    "met/il/glik/ol": {
+      "stem": "metilglikol",
+      "segments": [
+        "il"
+      ],
+      "before": "甲ᴹᴱ基糖ᴳᴵolo",
+      "after": "甲ᴹᴱ基ᴵ糖ᴳᴵolo"
+    },
+    "di/et/il/morfin": {
+      "stem": "dietilmorfin",
+      "segments": [
+        "di",
+        "il"
+      ],
+      "before": "二乙ᴱᵀ基morfino",
+      "after": "二ᴰᴵ乙ᴱᵀ基ᴵmorfino"
+    },
+    "2,2,4tri/met/il/pent/an": {
+      "stem": "2,2,4-trimetilpentan",
+      "segments": [
+        "il"
+      ],
+      "before": "2,2,4-三甲ᴹᴱ基戊ano",
+      "after": "2,2,4-三甲ᴹᴱ基ᴵ戊ano"
+    },
+    "izo/prop/il": {
+      "stem": "izopropil",
+      "segments": [
+        "il"
+      ],
+      "before": "等ᴵ丙ᴾᴿ基o",
+      "after": "等ᴵ丙ᴾᴿ基ᴵo"
+    },
+    "but/il/hidr/oksi/toluen": {
+      "stem": "butilhidroksitoluen",
+      "segments": [
+        "il"
+      ],
+      "before": "丁基水ᴴ氧tolueno",
+      "after": "丁基ᴵ水ᴴ氧tolueno"
+    }
+  },
+  "retained": {
+    "metil": "甲ᴹ",
+    "etil": "乙",
+    "propil": "丙",
+    "izopropil": "等丙",
+    "dimetoksi": "二甲氧",
+    "dietil": "二乙基",
+    "di": "神",
+    "il": "具",
+    "salikilat": "柳基盐ᴬ"
+  }
+}

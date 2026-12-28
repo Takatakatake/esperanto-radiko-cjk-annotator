@@ -29,7 +29,7 @@ class ReviewedReadings(unittest.TestCase):
                         reviewed_local_decompositions=enabled, assignment_edition=edition).strip()
 
                 sample = "metilo, hipokastano"
-                self.assertEqual(render(sample), "甲ᴹo, 木ᴴˢo")
+                self.assertEqual(render(sample), "甲基o, 木ᴴˢo")
                 self.assertEqual(render(sample, enabled=False), "甲基o, 马栗o")
                 self.assertEqual(render(sample, edition="legacy"), "甲基o, 马栗o")
                 self.assertEqual(render(sample, fmt="HTML格式_Ruby文字_大小调整"), "甲基o, 马栗o")
@@ -52,7 +52,7 @@ class ReviewedReadings(unittest.TestCase):
             "@naŭt@o": "航ᴺᴬo", "@naŭt@@ik@o": "航ᴺᴬ学ᴵo",
             "@NAUXTIK@O": "航ᴺᴬ学ᴵO", "@NAUXTIKON@": "航ᴺᴬ学ᴵON",
             "nauxtiko": "航ᴺᴬ学ᴵo", "@nau^tik@o": "航ᴺᴬ学ᴵo",
-            "hipokaŝtano": "马栗o", "metilo, hipokastano.": "甲ᴹo, 木ᴴˢo.",
+            "hipokaŝtano": "马栗o", "metilo, hipokastano.": "甲ᴹᴱ基ᴵo, 木ᴴˢo.",
             "%metilo%": "metilo", "%hipokastano%": "hipokastano",
         }
         for root, label in (
@@ -71,7 +71,8 @@ class ReviewedReadings(unittest.TestCase):
                 for stem in (root, root.capitalize(), root.upper()):
                     suffix = ending.upper() if stem.isupper() else ending
                     for word in (stem + suffix, f"@{stem}@{suffix}", f"@{stem}{suffix}@"):
-                        cases[word] = label + suffix
+                        normal = root == "metil" and not word.startswith("@")
+                        cases[word] = ("甲ᴹᴱ基ᴵ" if normal else label) + suffix
         for lang in ("JA", "ZH", "KO"):
             with self.subTest(language=lang):
                 app = ROOT / ("Esperanto-Kanji-Ruby-" + lang)
