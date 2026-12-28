@@ -12,7 +12,7 @@ LOCAL = '局部文字替换用のリスト(列表)型配列(replacements_list_fo
 RUBY_PAIR = re.compile(r'<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>')
 DISPLAYS = {
     'teleskop': ('镜ᵀ', '远镜ˢᴷ'),
-    'kilometr': ('千ᴷ', '千ᴷᴵ米'),
+    'kilometr': ('千ᴷ', '千ᴷ米'),
     'milimetr': ('毫ᴹᴹ', '毫米'),
     'kiang': ('兽ᴷ', '驴ᴷ'),
     'stratus': ('层ˢ', '层ˢ'),
@@ -31,7 +31,7 @@ DISPLAYS = {
 }
 COMPONENTS = {
     'teleskop': [('远', 'tele'), ('镜ˢᴷ', 'skop')],
-    'kilometr': [('千ᴷᴵ', 'kilo'), ('米', 'metr')],
+    'kilometr': [('千ᴷ', 'kilo'), ('米', 'metr')],
     'milimetr': [('毫', 'mili'), ('米', 'metr')],
 }
 
@@ -60,7 +60,11 @@ class TeleskopElevenTests(unittest.TestCase):
 
                     normal = dict(explicit)
                     normal.update(COMPONENTS)
-                    normal['kilometril'] = [('千ᴷᴵ', 'kilo'), ('计ᴹ', 'metr'), ('具', 'il')]
+                    normal['kilometril'] = [('千ᴷ', 'kilo'), ('计ᴹ', 'metr'), ('具', 'il')]
+                    if edition == 'legacy':
+                        # Retain the ordinary kilo stem of the frozen edition
+                        normal['kilometr'] = [('千ᴷᴵ', 'kilo'), ('米', 'metr')]
+                        normal['kilometril'][0] = ('千ᴷᴵ', 'kilo')
                     normal['stratuskumulus'] = [(labels['stratus'], 'stratus'), ('积ᴷ', 'kumulus')]
                     normal['cirusostratus'] = [('卷ᶜ', 'cirus'), (labels['stratus'], 'stratus')]
                     normal['veterprognoz'] = [(labels['veter'], 'veter'), ('预测', 'prognoz')]

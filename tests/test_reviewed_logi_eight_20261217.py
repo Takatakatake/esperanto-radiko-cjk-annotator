@@ -16,24 +16,24 @@ class ReviewedReadings(unittest.TestCase):
         cases = {
             "@anti@": "反ᴬᴺ", "@fon@": "底ᶠᴼ", "@anti@@fon@o": "反ᴬᴺ底ᶠᴼo",
             "antikorpo": "反ᴬᴺ体o", "antipatio": "反ᴬᴺ情o", "antistrofo": "反ᴬᴺ节ˢᵀo",
-            "lagrio": "甲ᴸo", "@lagri@o": "甲ᴸo", "@bi@": "生ᴮᴵ", "@bio@": "生ᴮᴼ",
-            "@psik@": "心ᴾˢ", "@dialog@o": "话ᴰo", "dialogo": "通ᴰ话ᴸo",
+            "lagrio": "甲ᴸo", "@lagri@o": "甲ᴸo", "@bi@": "生ᴮ", "@bio@": "生ᴮᴼ",
+            "@psik@": "心ᴾ", "@dialog@o": "话ᴰo", "dialogo": "通ᴰ话ᴸo",
             "makropo": "袋鼠o", "kanguruo": "袋鼠ᴷo", "valabio": "袋鼠ⱽo",
-            "psikologia": "心ᴾˢo学ᴸᴳa", "zoologia": "兽ᶻo学ᴸᴳa",
+            "psikologia": "心ᴾo学ᴸᴳa", "zoologia": "兽ᶻo学ᴸᴳa",
             "zoologiisto": "兽ᶻo学ᴸᴳ家o", "ekologiisto": "境ᴱ学ᴸᴳ家o",
             "biogeografio": "生ᴮᴼ地ᴳ志ᴳo", "mikrobiologio": "微生ᴮᴼ学ᴸᴳo",
-            "infanpsikologio": "童心ᴾˢo学ᴸᴳo", "tifonojn": "风ᵀᶠojn",
+            "infanpsikologio": "童心ᴾo学ᴸᴳo", "tifonojn": "风ᵀᶠojn",
             "%antifonojn%": "antifonojn", "%antifono%": "antifono",
             "%@geografi@o%": "@geografi@o",
         }
-        plain = {"psikologi": "心ᴾˢo学ᴸᴳ", "zoologi": "兽ᶻo学ᴸᴳ"}
+        plain = {"psikologi": "心ᴾo学ᴸᴳ", "zoologi": "兽ᶻo学ᴸᴳ"}
         for root, label in (
                 ("antifon", "反ᴬᴺ声ᶠᴼ"),
                 ("leptinotars", "甲ᴸᴾ"),
                 ("dendrolag", "袋鼠ᴰ"),
                 ("biologi", "生ᴮᴼ学ᴸᴳ"),
                 ("geografi", "地ᴳ志ᴳ"),
-                ("psikologi", "心ᴾˢ学ᴸᴳ"),
+                ("psikologi", "心ᴾ学ᴸᴳ"),
                 ("zoologi", "兽ᶻ学ᴸᴳ"),
                 ("ekologi", "境ᴱ学ᴸᴳ")):
             for ending in ("o", "oj", "on", "ojn"):

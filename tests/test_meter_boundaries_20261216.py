@@ -35,7 +35,8 @@ class BoundaryTests(unittest.TestCase):
             "@Bar@o@metr@ojn": "压ᴮo计ᴹojn", "@BAR@O@METR@O": "压ᴮO计ᴹO",
             "@bar@o@metr@ajn": "压ᴮo计ᴹajn", "@bar@o@metr@e": "压ᴮo计ᴹe",
             "%@bar@o@metr@o%": "@bar@o@metr@o", "@term@o@metr@o": "热ᵀo计ᴹo",
-            "@metr@o@logi@o": "计ᴹo学ᴸᴳo", "@kilo@@metr@o": "千ᴷᴵ米o",
+            "@metr@o@logi@o": "计ᴹo学ᴸᴳo", "@kilo@@metr@o": "千ᴷ米o",
+            "@kilo@@gram@@metr@o": "千ᴷ图ᴳᴹ米o", "@kilo@@metr@ilo": "千ᴷ计ᴹ具o",
         })
         for lang in ("JA", "ZH", "KO"):
             with self.subTest(language=lang):

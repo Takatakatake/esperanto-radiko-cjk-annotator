@@ -9,7 +9,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
-CURRENT = {"fonetism": "音ᶠᴼ主义", "fonetist": "音ᶠᴼ家", "termometr": "热ᵀ计ᴹ", "safran": "西红花", "fonetik": "音ᶠᴼ学ᴵ"}
+CURRENT = {"fonet": "音ᶠ", "fonetism": "音ᶠ主义", "fonetist": "音ᶠ家", "termometr": "热ᵀ计ᴹ", "safran": "西红花", "fonetik": "音ᶠ学ᴵ"}
 LEGACY = {"fonetism": "音主义", "fonetist": "音家", "termometr": "计ᵀ", "safran": "藏红花", "fonetik": "音ᶠ"}
 PRESERVED = {"term": "热ᵀ", "metr": "米", "fonet": "音ᶠᴼ", "ik": "学ᴵ",
              "kambi": "汇ᴷ", "trat": "汇"}
@@ -41,8 +41,8 @@ class TermometrTests(unittest.TestCase):
                     ordinary = {
                         "termometr": [("热ᵀ", "term"), ("计ᴹ", "metr")],
                         "fonetikist": [(values["fonetik"], "fonetik"), ("家", "ist")],
-                        "fonetist": [("音ᶠᴼ", "fonet"), ("家", "ist")],
-                        "fonetism": [("音ᶠᴼ", "fonet"), ("主义", "ism")],
+                        "fonetist": [(values["fonet"], "fonet"), ("家", "ist")],
+                        "fonetism": [(values["fonet"], "fonet"), ("主义", "ism")],
                         "promeskambi": [("诺", "promes"), ("汇ᴷ", "kambi")],
                     }
                     for key in ("safran", "fonetik", "kambi"):

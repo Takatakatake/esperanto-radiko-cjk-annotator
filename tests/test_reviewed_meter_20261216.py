@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RUBY = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
 PURE = "替换后文字列のみ(仅)保留(简单替换)"
 CANON = {
-    "metr": "米", "kilometr": "千ᴷᴵ米", "centimetr": "厘米", "mikrometr": "微米",
+    "metr": "米", "kilometr": "千ᴷ米", "centimetr": "厘米", "mikrometr": "微米",
     "statistik": "计", "mezur": "测", "simetri": "称ˢ", "termometr": "热ᵀ计ᴹ",
     "metri": "计ᴹᵀ", "termometri": "热ᵀ计ᴹᵀ", "trigonometri": "三角ᵀᴿ计ᴹᵀ",
     "izometr": "等ᴵ计ᴹ", "izometri": "等ᴵ计ᴹᵀ", "geometr": "地ᴳ计ᴹ",
@@ -25,7 +25,7 @@ FORMS = {
     "@term@o@metr@ojn": "热ᵀo计ᴹojn", "@metr@o@logi@o": "计ᴹo学ᴸᴳo",
     "@geo@@metr@o": "地ᴳ计ᴹo", "@izo@@metr@a": "等ᴵ计ᴹa",
     "@dia@@metr@o": "通ᴰ计ᴹo", "@peri@@metr@o": "围ᴾ计ᴹo",
-    "@kilo@@metr@o": "千ᴷᴵ米o", "@centi@@metr@o": "厘米o",
+    "@kilo@@metr@o": "千ᴷ米o", "@centi@@metr@o": "厘米o",
     "@metr@o @term@o@metr@o @metr@o": "米o 热ᵀo计ᴹo 米o",
     "metriajn Metriajn METRIAJN": "计ᴹᵀajn 计ᴹᵀajn 计ᴹᵀAJN",
     "%metriajn%": "metriajn",

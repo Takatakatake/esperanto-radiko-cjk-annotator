@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 APPROVED = {"dafn": "木ᴰᶠ"}
 RETAINED = {"gnidi": "木ᴳᴵ", "mezere": "木ᴹᶻ", "dafni": "虾ᴰ", "dalbergi": "木ᴰᴮ",
             "damar": "木ᴰᴹ", "dileni": "木ᴰᴸ", "dipterik": "木ᴰᴾ",
-            "drimis": "木ᴰᴿ", "duri": "木ᴰᵁ"}
+            "drimis": "木ᴰᴿ", "duri": "木ᴰ"}
 TAG = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
 PURE = "替换后文字列のみ(仅)保留(简单替换)"
 

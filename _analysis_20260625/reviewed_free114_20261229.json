@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "version": "free114-20261229",
+  "assignments": {
+    "anter": {
+      "before": "药ᴬᴺ",
+      "after": "药ᴬ"
+    },
+    "prokur": {
+      "before": "代ᴾᴷ",
+      "after": "代ᴾ"
+    },
+    "telegram": {
+      "before": "报ᵀᴹ",
+      "after": "报ᵀ"
+    },
+    "tragik": {
+      "before": "悲ᵀᴷ",
+      "after": "悲ᵀ"
+    },
+    "bi": {
+      "before": "生ᴮᴵ",
+      "after": "生ᴮ"
+    },
+    "psik": {
+      "before": "心ᴾˢ",
+      "after": "心ᴾ"
+    },
+    "kilo": {
+      "before": "千ᴷᴵ",
+      "after": "千ᴷ"
+    },
+    "femin": {
+      "before": "女ᶠᴱ",
+      "after": "女ᶠ"
+    },
+    "fonet": {
+      "before": "音ᶠᴼ",
+      "after": "音ᶠ"
+    },
+    "foni": {
+      "before": "声ᶠᴵ",
+      "after": "声ᶠ"
+    },
+    "blastocer": {
+      "before": "鹿ᴮᴸ",
+      "after": "鹿ᴮ"
+    },
+    "cerkari": {
+      "before": "虫ᶜᴿ",
+      "after": "虫ᶜ"
+    },
+    "dazipod": {
+      "before": "兽ᴰᶻ",
+      "after": "兽ᴰ"
+    },
+    "demodeks": {
+      "before": "虫ᴰᴹ",
+      "after": "虫ᴰ"
+    },
+    "duri": {
+      "before": "木ᴰᵁ",
+      "after": "木ᴰ"
+    },
+    "eki": {
+      "before": "草ᴱᴷᴵ",
+      "after": "草ᴱᴵ"
+    },
+    "ekidn": {
+      "before": "兽ᴱᴰ",
+      "after": "兽ᴱ"
+    },
+    "emu": {
+      "before": "鸟ᴱᴹ",
+      "after": "鸟ᴱ"
+    },
+    "floks": {
+      "before": "草ᶠᴷ",
+      "after": "草ᶠ"
+    },
+    "foradendr": {
+      "before": "木ᶠᴰ",
+      "after": "木ᶠ"
+    },
+    "galag": {
+      "before": "猴ᴳᴸ",
+      "after": "猴ᴳ"
+    },
+    "genot": {
+      "before": "兽ᴳᴺ",
+      "after": "兽ᴳ"
+    },
+    "gordi": {
+      "before": "虫ᴳᴿ",
+      "after": "虫ᴳ"
+    },
+    "hikori": {
+      "before": "木ᴴᴷ",
+      "after": "木ᴴ"
+    },
+    "kampanul": {
+      "before": "草ᴷᴬᴹᴾ",
+      "after": "草ᴷᴬᴹ"
+    },
+    "kandid": {
+      "before": "菌ᴷᴺ",
+      "after": "菌ᴷ"
+    },
+    "karpen": {
+      "before": "木ᴷᴬᴿᴾ",
+      "after": "木ᴷᴬᴿ"
+    },
+    "kaskaril": {
+      "before": "木ᴷᴬˢᴷ",
+      "after": "木ᴷᴬˢ"
+    },
+    "katalp": {
+      "before": "木ᴷᴬᵀ",
+      "after": "木ᴷᴾ"
+    },
+    "kenomel": {
+      "before": "木ᴷᴱᴺ",
+      "after": "木ᴷᴱ"
+    },
+    "klerodendr": {
+      "before": "木ᴷᴸᴱᴿ",
+      "after": "木ᴷᴸᴱ"
+    },
+    "koendu": {
+      "before": "兽ᴷᴰ",
+      "after": "兽ᴷ"
+    },
+    "lecide": {
+      "before": "菌ᴸᶜ",
+      "after": "菌ᴸ"
+    },
+    "lobeli": {
+      "before": "草ᴸᴼᴮ",
+      "after": "草ᴸᴸ"
+    },
+    "mant": {
+      "before": "虫ᴹᴺ",
+      "after": "虫ᴹ"
+    },
+    "marmoz": {
+      "before": "兽ᴹᴿ",
+      "after": "兽ᴹ"
+    },
+    "meli": {
+      "before": "木ᴹᴱᴸ",
+      "after": "木ᴹᴱ"
+    },
+    "okapi": {
+      "before": "兽ᴼᴷ",
+      "after": "兽ᴼ"
+    },
+    "oksiur": {
+      "before": "虫ᴼᴷ",
+      "after": "虫ᴼ"
+    },
+    "parmeli": {
+      "before": "菌ᴾᴿ",
+      "after": "菌ᴾ"
+    },
+    "procion": {
+      "before": "兽ᴾᴿ",
+      "after": "兽ᴾ"
+    },
+    "rokcel": {
+      "before": "菌ᴿᴷ",
+      "after": "菌ᴿ"
+    },
+    "sansevier": {
+      "before": "草ˢᴬᴺ",
+      "after": "草ˢˢ"
+    },
+    "simarub": {
+      "before": "木ˢᴹ",
+      "after": "木ˢ"
+    },
+    "tam": {
+      "before": "草ᵀᴹ",
+      "after": "草ᵀ"
+    },
+    "tipul": {
+      "before": "虫ᵀᴾ",
+      "after": "虫ᵀ"
+    },
+    "zigofil": {
+      "before": "草ᶻᴳ",
+      "after": "草ᶻ"
+    },
+    "kalam": {
+      "before": "木ᴷᴬᴸᴬ",
+      "after": "木ᴷᴬ"
+    },
+    "aleŭrit": {
+      "before": "木ᴬᴸᴱ",
+      "after": "木ᴬᴱ"
+    },
+    "arenari": {
+      "before": "草ᴬᴿᴱ",
+      "after": "草ᴬᴱ"
+    },
+    "filant": {
+      "before": "草ᶠᴵᴸ",
+      "after": "草ᶠᴵ"
+    },
+    "heliantem": {
+      "before": "草ᴴᴱᴸ",
+      "after": "草ᴴᴬ"
+    },
+    "helode": {
+      "before": "草ᴴᴱᴸᴼ",
+      "after": "草ᴴᴱᴸ"
+    },
+    "hiperik": {
+      "before": "草ᴴᴵᴾ",
+      "after": "草ᴴᴱ"
+    },
+    "kurl": {
+      "before": "鸟ᴷᵁᴿ",
+      "after": "鸟ᴷᵁ"
+    },
+    "miozot": {
+      "before": "草ᴹᴵᴼ",
+      "after": "草ᴹᴵ"
+    },
+    "miroksil": {
+      "before": "木ᴹᴵᴿ",
+      "after": "木ᴹᴵ"
+    },
+    "palisandr": {
+      "before": "木ᴾᴬᴸ",
+      "after": "木ᴾᴬ"
+    },
+    "ptilonorink": {
+      "before": "鸟ᴾᵀᴵ",
+      "after": "鸟ᴾᴺ"
+    },
+    "pulsatil": {
+      "before": "草ᴾᵁᴸ",
+      "after": "草ᴾᴵ"
+    },
+    "seriol": {
+      "before": "鱼ˢᴱᴿ",
+      "after": "鱼ˢᴱ"
+    },
+    "kvasi": {
+      "before": "木ᴷᴬ",
+      "after": "木ᴷˢ"
+    },
+    "alatern": {
+      "before": "木ᴬᴱ",
+      "after": "木ᴬᵀ"
+    },
+    "antiar": {
+      "before": "木ᴬᵀ",
+      "after": "木ᴬᴺ"
+    },
+    "armeri": {
+      "before": "草ᴬᴱ",
+      "after": "草ᴬᴹ"
+    },
+    "arum": {
+      "before": "草ᴬᴹ",
+      "after": "草ᴬᴿ"
+    },
+    "fikari": {
+      "before": "草ᶠᴵ",
+      "after": "草ᶠᴷ"
+    },
+    "hidrokarit": {
+      "before": "草ᴴᴬ",
+      "after": "草ᴴᴼ"
+    },
+    "helikoni": {
+      "before": "草ᴴᴱ",
+      "after": "草ᴴᴷ"
+    },
+    "kuruk": {
+      "before": "鸟ᴷᵁ",
+      "after": "鸟ᴷᴿ"
+    },
+    "mirabil": {
+      "before": "草ᴹᴵ",
+      "after": "草ᴹᴸ"
+    },
+    "miristik": {
+      "before": "木ᴹᴵ",
+      "after": "木ᴹᵀ"
+    },
+    "mangostan": {
+      "before": "木ᴹᵀ",
+      "after": "木ᴹᴬᴺ"
+    },
+    "pirakant": {
+      "before": "木ᴾᴬ",
+      "after": "木ᴾᴷ"
+    },
+    "pilokarp": {
+      "before": "木ᴾᴷ",
+      "after": "木ᴾᴿ"
+    },
+    "pronel": {
+      "before": "鸟ᴾᴺ",
+      "after": "鸟ᴾᴿ"
+    },
+    "paroniki": {
+      "before": "草ᴾᴵ",
+      "after": "草ᴾᴬ"
+    },
+    "patienc": {
+      "before": "草ᴾᴬ",
+      "after": "草ᴾᶜ"
+    },
+    "sterled": {
+      "before": "鱼ˢᴱ",
+      "after": "鱼ˢᴸ"
+    },
+    "salvelen": {
+      "before": "鱼ˢᴸ",
+      "after": "鱼ˢⱽ"
+    },
+    "anaerobi": {
+      "before": "无ᴬ气生ᴮᴵ",
+      "after": "无ᴬ气生ᴮ"
+    },
+    "biont": {
+      "before": "生ᴮᴵ在ᴼ",
+      "after": "生ᴮ在ᴼ"
+    },
+    "biontologi": {
+      "before": "生ᴮᴵ在ᴼ学ᴸᴳ",
+      "after": "生ᴮ在ᴼ学ᴸᴳ"
+    },
+    "aerobi": {
+      "before": "气生ᴮᴵ",
+      "after": "气生ᴮ"
+    },
+    "psikologi": {
+      "before": "心ᴾˢ学ᴸᴳ",
+      "after": "心ᴾ学ᴸᴳ"
+    },
+    "psikiatr": {
+      "before": "心ᴾˢ医",
+      "after": "心ᴾ医"
+    },
+    "psikiatri": {
+      "before": "心ᴾˢ医i",
+      "after": "心ᴾ医i"
+    },
+    "psikolog": {
+      "before": "心ᴾˢ学家",
+      "after": "心ᴾ学家"
+    },
+    "psikopat": {
+      "before": "心ᴾˢ病ᴾᴬ",
+      "after": "心ᴾ病ᴾᴬ"
+    },
+    "psikopati": {
+      "before": "心ᴾˢ病ᴾ",
+      "after": "心ᴾ病ᴾ"
+    },
+    "metapsiki": {
+      "before": "超ᴹ心ᴾˢ",
+      "after": "超ᴹ心ᴾ"
+    },
+    "psikoz": {
+      "before": "心ᴾˢ症ᴼ",
+      "after": "心ᴾ症ᴼ"
+    },
+    "kilometr": {
+      "before": "千ᴷᴵ米",
+      "after": "千ᴷ米"
+    },
+    "kilobajt": {
+      "before": "千ᴷᴵ字节",
+      "after": "千ᴷ字节"
+    },
+    "kilobit": {
+      "before": "千ᴷᴵ位ᴮ",
+      "after": "千ᴷ位ᴮ"
+    },
+    "kilocikl": {
+      "before": "千ᴷᴵ环ᶜ",
+      "after": "千ᴷ环ᶜ"
+    },
+    "kilolitr": {
+      "before": "千ᴷᴵ升",
+      "after": "千ᴷ升"
+    },
+    "kilopod": {
+      "before": "千ᴷᴵ足ᴾᴼ",
+      "after": "千ᴷ足ᴾᴼ"
+    },
+    "kilogram": {
+      "before": "千ᴷᴵ克",
+      "after": "千ᴷ克"
+    },
+    "kilovat": {
+      "before": "千ᴷᴵ瓦ⱽ",
+      "after": "千ᴷ瓦ⱽ"
+    },
+    "feminism": {
+      "before": "女ᶠᴱ主义",
+      "after": "女ᶠ主义"
+    },
+    "feminist": {
+      "before": "女ᶠᴱ家",
+      "after": "女ᶠ家"
+    },
+    "fonetik": {
+      "before": "音ᶠᴼ学ᴵ",
+      "after": "音ᶠ学ᴵ"
+    },
+    "fonetism": {
+      "before": "音ᶠᴼ主义",
+      "after": "音ᶠ主义"
+    },
+    "fonetist": {
+      "before": "音ᶠᴼ家",
+      "after": "音ᶠ家"
+    },
+    "oksiuricid": {
+      "before": "虫ᴼᴷ杀",
+      "after": "虫ᴼ杀"
+    },
+    "fenikopter": {
+      "before": "火烈鸟ᶠᴱ",
+      "after": "火烈鸟ᶠᴺ"
+    },
+    "endokrin": {
+      "before": "内分泌",
+      "after": "内ᴱᴰ分泌"
+    },
+    "endokrinolog": {
+      "before": "内分泌学家",
+      "after": "内ᴱᴰ分泌学家"
+    },
+    "endokrinologi": {
+      "before": "内分泌学ᴸᴳ",
+      "after": "内ᴱᴰ分泌学ᴸᴳ"
+    },
+    "pakiderm": {
+      "before": "厚皮",
+      "after": "厚皮ᴰ"
+    },
+    "celenter": {
+      "before": "腔肠",
+      "after": "腔肠ᴱ"
+    },
+    "piore": {
+      "before": "脓漏",
+      "after": "脓ᴾᴵ漏"
+    }
+  },
+  "explicit_senses": {
+    "nefrit.mineral": {
+      "before": "软玉ᴺ",
+      "after": "软玉"
+    }
+  }
+}
