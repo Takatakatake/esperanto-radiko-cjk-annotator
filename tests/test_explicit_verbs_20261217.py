@@ -13,7 +13,7 @@ KANJI = "HTML格式_Ruby文字_大小调整_汉字替换"
 RUBY = "HTML格式_Ruby文字_大小调整"
 EXPECTED = {
     "endoskopi": "内ᴱᴰ镜ˢᴷᴱᴵ", "mikroskopi": "微镜ˢᴷᴹᴵ",
-    "telefoni": "远声", "fotografi": "拍志ᴳ",
+    "telefoni": "远声ᶠᴼi", "fotografi": "拍志ᴳ",
 }
 
 
