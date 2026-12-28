@@ -559,6 +559,7 @@ from reviewed_nine_20261226 import migrate_root_map as migrate_nine_20261226_roo
 from reviewed_dafn_20261227 import migrate_root_map as migrate_dafn_20261227_roots, migrate_word_pairs as migrate_dafn_20261227_words
 from reviewed_logi_20261227 import migrate_root_map as migrate_logi_20261227_roots, migrate_word_pairs as migrate_logi_20261227_words
 from reviewed_heir_20261227 import migrate_root_map as migrate_heir_20261227_roots, migrate_word_pairs as migrate_heir_20261227_words
+from reviewed_diil_20261228 import migrate_word_pairs as migrate_diil_20261228_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -711,6 +712,7 @@ wk_new = migrate_nine_20261226_words(wk_new)
 wk_new = migrate_dafn_20261227_words(wk_new)
 wk_new = migrate_logi_20261227_words(wk_new)
 wk_new = migrate_heir_20261227_words(wk_new)
+wk_new = migrate_diil_20261228_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv
