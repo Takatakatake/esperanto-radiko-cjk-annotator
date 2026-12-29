@@ -39,6 +39,8 @@ assert ADDED['endoskopi']['current'] == '内ᴱᴰ镜ˢᴷᴱᴵ'
 ADDED['endoskopi'] = dict(ADDED['endoskopi'], current='内ᴱᴰ镜ˢᴷi')
 assert ADDED['mikroskopi']['current'] == '微镜ˢᴷᴹᴵ'
 ADDED['mikroskopi'] = dict(ADDED['mikroskopi'], current='微镜ˢᴷi')
+assert ADDED['neornit']['current'] == '新鸟ᴼ'
+ADDED['neornit'] = dict(ADDED['neornit'], current='新ᴺᴱ鸟ᴼ')
 REPORT = {'csv': [], 'manual': [], 'runtime': [], 'metadata': []}
 FORMATS = {'pure':'替换后文字列のみ(仅)保留(简单替换)',
            'kanji':'HTML格式_Ruby文字_大小调整_汉字替换',
@@ -70,6 +72,8 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'fotograf': ('照', '拍记ᴳ'),
+    'ilumin': ('照ᴵ', '照'),
     'ditionat': ('二硫', '二ᴰᴵ硫ᵀ'),
     'tetrationat': ('四硫', '四ᵀᴬ硫ᵀ'),
     'aneroid': ('无液', '无ᴬ液'),
@@ -937,7 +941,7 @@ class ManualCsv71Tests(unittest.TestCase):
         self.assertEqual(maps['legacy','JA'], authority)
         for root in ('prioritat', 'spermatozo'):
             self.assertNotIn(root, authority)
-        self.assertEqual({r for r,v in ADDED.items() if v['current'] != v['legacy']}, {'endoskopi','mikroskopi','antheli','biplan','naftil','vulkaniz','salikilat','butilhidroksi','dimetoksi','dietil'})
+        self.assertEqual({r for r,v in ADDED.items() if v['current'] != v['legacy']}, {'endoskopi','mikroskopi','antheli','biplan','naftil','vulkaniz','salikilat','butilhidroksi','dimetoksi','dietil','neornit'})
 
     def test_02_every_added_root_manual_preview_variants_and_stored_decomposition(self):
         for lang in ('JA','ZH','KO'):

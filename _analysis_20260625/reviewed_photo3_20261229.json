@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "version": "photo3-20261229",
+  "assignments": {
+    "fotograf": {
+      "before": "照",
+      "after": "拍记ᴳ"
+    },
+    "ilumin": {
+      "before": "照ᴵ",
+      "after": "照"
+    },
+    "neornit": {
+      "before": "新鸟ᴼ",
+      "after": "新ᴺᴱ鸟ᴼ"
+    }
+  },
+  "preserve_ordinary": [
+    "fot/o/graf",
+    "ne/ornit",
+    "iluminaci",
+    "fot/o/grafi"
+  ]
+}

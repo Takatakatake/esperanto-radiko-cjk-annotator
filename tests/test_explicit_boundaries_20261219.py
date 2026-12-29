@@ -37,7 +37,7 @@ class BoundaryTests(unittest.TestCase):
                 self.assertEqual(run("@igx@i"), prior["iĝ"]+"i")
                 self.assertEqual(run("@but@as ◆ @but@an ◆ @butis@"), "培as ◆ "+prior["but"]+"an ◆ 培is")
                 self.assertEqual(run("@metan@ojn ◆ @Metano@ ◆ @METANO@"), "沼气ojn ◆ 沼气o ◆ 沼气O")
-                self.assertEqual(run("@tujon@o ◆ @dron@i ◆ @neornit@oj"), "侧柏ᵀᴼo ◆ 溺i ◆ 新鸟ᴼoj")
+                self.assertEqual(run("@tujon@o ◆ @dron@i ◆ @neornit@oj"), "侧柏ᵀᴼo ◆ 溺i ◆ 新ᴺᴱ鸟ᴼoj")
                 self.assertEqual(run("%@metan@o% ◆ metano ◆ droni ◆ droneo"), "@metan@o ◆ metano ◆ droni ◆ droneo")
                 for word, gloss in mod._MARKED_GLOSSES.items():
                     self.assertIn(gloss, run(f"@{word}@o", fmt="HTML格式_Ruby文字_大小调整"))
