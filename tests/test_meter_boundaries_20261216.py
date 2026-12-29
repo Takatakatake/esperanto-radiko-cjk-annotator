@@ -29,6 +29,12 @@ class BoundaryTests(unittest.TestCase):
                 self.assertIn("米", before)
                 self.assertIn("计ᴹ", now)
         examples = {key: now for key, (_, now) in CASES.items()}
+        # Keep the 2026-12-16 exclusions intact. Only the preceding trigon
+        # changed on 2026-12-29. The connecting o and metri stay unchanged.
+        for ending in ("o", "a"):
+            key = "@trigon@o@metri@" + ending
+            self.assertEqual(examples[key], "三角ᵀᴿo计ᴹᵀ" + ending)
+            examples[key] = "三角o计ᴹᵀ" + ending
         examples.update({
             "omometro": "omo计ᴹo", "omo@metr@o": "omo米o", "@metr@o": "米o",
             "@metri@o": "计ᴹᵀo", "@barometr@o": "压ᴮ计ᴹo", "barometro": "压ᴮo计ᴹo",
