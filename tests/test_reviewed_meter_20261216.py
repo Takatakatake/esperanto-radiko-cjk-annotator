@@ -13,7 +13,7 @@ PURE = "替换后文字列のみ(仅)保留(简单替换)"
 CANON = {
     "metr": "米", "kilometr": "千ᴷ米", "centimetr": "厘米", "mikrometr": "微米",
     "statistik": "计", "mezur": "测", "simetri": "称ˢ", "termometr": "热ᵀ计ᴹ",
-    "metri": "计ᴹᵀ", "termometri": "热ᵀ计ᴹᵀ", "trigonometri": "三角ᵀᴿ计ᴹᵀ",
+    "metri": "计ᴹᵀ", "termometri": "热ᵀ计ᴹᵀ", "trigonometri": "三角计ᴹᵀ",
     "izometr": "等ᴵ计ᴹ", "izometri": "等ᴵ计ᴹᵀ", "geometr": "地ᴳ计ᴹ",
     "geometri": "地ᴳ计ᴹᵀ", "diametr": "通ᴰ计ᴹ", "perimetr": "围ᴾ计ᴹ",
     "metrologi": "计ᴹ学ᴸᴳ", "tensimetr": "压ᵀ计ᴹ", "tensimetri": "压ᵀ计ᴹᵀ",
@@ -21,7 +21,7 @@ CANON = {
 }
 FORMS = {
     "termometro": "热ᵀo计ᴹo", "termometrio": "热ᵀo计ᴹᵀo",
-    "trigonometrio": "三角ᵀᴿo计ᴹᵀo", "metrologio": "计ᴹo学ᴸᴳo",
+    "trigonometrio": "三角o计ᴹᵀo", "metrologio": "计ᴹo学ᴸᴳo",
     "@term@o@metr@ojn": "热ᵀo计ᴹojn", "@metr@o@logi@o": "计ᴹo学ᴸᴳo",
     "@geo@@metr@o": "地ᴳ计ᴹo", "@izo@@metr@a": "等ᴵ计ᴹa",
     "@dia@@metr@o": "通ᴰ计ᴹo", "@peri@@metr@o": "围ᴾ计ᴹo",

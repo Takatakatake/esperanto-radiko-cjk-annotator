@@ -52,7 +52,7 @@ class ReviewedReadings(unittest.TestCase):
             "@naŭt@o": "航ᴺᴬo", "@naŭt@@ik@o": "航ᴺᴬ学ᴵo",
             "@NAUXTIK@O": "航ᴺᴬ学ᴵO", "@NAUXTIKON@": "航ᴺᴬ学ᴵON",
             "nauxtiko": "航ᴺᴬ学ᴵo", "@nau^tik@o": "航ᴺᴬ学ᴵo",
-            "hipokaŝtano": "马栗o", "metilo, hipokastano.": "甲ᴹᴱ基ᴵo, 木ᴴˢo.",
+            "hipokaŝtano": "马ᴴ栗o", "metilo, hipokastano.": "甲ᴹᴱ基ᴵo, 木ᴴˢo.",
             "%metilo%": "metilo", "%hipokastano%": "hipokastano",
         }
         for root, label in (

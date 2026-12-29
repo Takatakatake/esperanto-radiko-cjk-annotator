@@ -70,6 +70,14 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'ditionat': ('二硫', '二ᴰᴵ硫ᵀ'),
+    'tetrationat': ('四硫', '四ᵀᴬ硫ᵀ'),
+    'aneroid': ('无液', '无ᴬ液'),
+    'hipodrom': ('马道ᴰ', '马ᴴ道ᴰ'),
+    'hipogrif': ('马狮鹰', '马ᴴ狮鹰'),
+    'hipokaŝtan': ('马栗', '马ᴴ栗'),
+    'hipopotam': ('马河ᴾ', '马ᴴ河ᴾ'),
+    'trigon': ('三角ᵀᴿ', '三角'),
     'heliograf': ('日光镜', '日ᴴ记ᴳ'),
     'heliografi': ('日光信', '日ᴴ志ᴳ'),
     'mizantrop': ('厌人', '厌人ᴬ'),
@@ -472,7 +480,7 @@ LATER_CURRENT_ASSIGNMENTS = {
     'telemetri': ('远测ᴹᵀ', '远计ᴹᵀ'),
     'tensimetri': ('压ᵀ测ᴹᵀ', '压ᵀ计ᴹᵀ'),
     'termometri': ('热ᵀ测ᴹᵀ', '热ᵀ计ᴹᵀ'),
-    'trigonometri': ('三角', '三角ᵀᴿ计ᴹᵀ'),
+    'trigonometri': ('三角', '三角计ᴹᵀ'),
     'petrol': ('油ᴾ', '岩ᴾ油'),
     'ideologi': ('观ᴵ', '意学ᴸᴳ'),
     'fortunel': ('木ᶠᴿ', '柑ᶠ'),

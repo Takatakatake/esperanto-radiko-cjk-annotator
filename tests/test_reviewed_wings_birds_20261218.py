@@ -35,7 +35,7 @@ class WingsAndBirds(unittest.TestCase):
             "ĉefplaneo": "首翼o",
             "delto": "三角洲o",
             "deltoj": "三角洲oj",
-            "trigonoj": "三角ᵀᴿoj",
+            "trigonoj": "三角oj",
             "@tetraon@o": "松鸡o",
             "@perdrik@o": "野鸡ᴾᴿo",
             "@frankolin@o": "野鸡ᶠᴿo",
