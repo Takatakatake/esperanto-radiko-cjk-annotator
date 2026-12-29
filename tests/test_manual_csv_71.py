@@ -72,6 +72,13 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'hematoksil': ('木ᴴᵀ', '血ᴴᵀ木ᴷ'),
+    'eritroksil': ('木ᴱᴷ', '红ᴱ木ᴷ'),
+    'podokarp': ('木ᴾᴰ', '足ᴾᴼ果'),
+    'latimeri': ('鱼ᴸᵀ', '矛尾鱼ᴸ'),
+    'artokarp': ('木ᴬᴾ', '面包果'),
+    'hortensi': ('木ᴴᴼ', '木ᴴᵀ'),
+    'eŭkalipt': ('木ᴱᵀ', '木ᴱᴷ'),
     'bakteriofag': ('菌ᴮ吞', '菌ᴮ吞ᶠᴳ'),
     'fagocit': ('吞胞ᶜᴵ', '吞ᶠᴳ胞ᶜᴵ'),
     'antropofag': ('人ᴬ吞', '人ᴬ吞ᶠᴳ'),
@@ -166,7 +173,7 @@ LATER_CURRENT_ASSIGNMENTS = {
     'kurl': ('鸟ᴷᵁᴿ', '鸟ᴷᵁ'),
     'miozot': ('草ᴹᴵᴼ', '草ᴹᴵ'),
     'miroksil': ('木ᴹᴵᴿ', '木ᴹᴵ'),
-    'palisandr': ('木ᴾᴬᴸ', '木ᴾᴬ'),
+    'palisandr': ('木ᴾᴬᴸ', '木ᴾᴰ'),
     'ptilonorink': ('鸟ᴾᵀᴵ', '鸟ᴾᴺ'),
     'pulsatil': ('草ᴾᵁᴸ', '草ᴾᴵ'),
     'seriol': ('鱼ˢᴱᴿ', '鱼ˢᴱ'),

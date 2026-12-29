@@ -10,6 +10,8 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 APPROVED = {k: r["after"] for k, r in json.loads(
     (ROOT / "_analysis_20260625/reviewed_free114_20261229.json").read_bytes())["assignments"].items()}
+# The 2026-12-30 review reassigns the former podokarp code to palisandr.
+APPROVED["palisandr"] = "木ᴾᴰ"
 TAG = re.compile(r"<ruby>(.*?)<rt[^>]*>(.*?)</rt></ruby>")
 PURE = "替换后文字列のみ(仅)保留(简单替换)"
 

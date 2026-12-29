@@ -568,6 +568,7 @@ from reviewed_arke8_20261229 import migrate_root_map as migrate_arke8_20261229_r
 from reviewed_hipo9_20261229 import migrate_root_map as migrate_hipo9_20261229_roots, migrate_word_pairs as migrate_hipo9_20261229_words
 from reviewed_photo3_20261229 import migrate_root_map as migrate_photo3_20261229_roots, migrate_word_pairs as migrate_photo3_20261229_words
 from reviewed_fag29_20261229 import migrate_root_map as migrate_fag29_20261229_roots, migrate_word_pairs as migrate_fag29_20261229_words
+from reviewed_naut30_20261230 import migrate_root_map as migrate_naut30_20261230_roots, migrate_word_pairs as migrate_naut30_20261230_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -652,6 +653,7 @@ authority = migrate_arke8_20261229_roots(authority)
 authority = migrate_hipo9_20261229_roots(authority)
 authority = migrate_photo3_20261229_roots(authority)
 authority = migrate_fag29_20261229_roots(authority)
+authority = migrate_naut30_20261230_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -737,6 +739,7 @@ wk_new = migrate_arke8_20261229_words(wk_new)
 wk_new = migrate_hipo9_20261229_words(wk_new)
 wk_new = migrate_photo3_20261229_words(wk_new)
 wk_new = migrate_fag29_20261229_words(wk_new)
+wk_new = migrate_naut30_20261230_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv

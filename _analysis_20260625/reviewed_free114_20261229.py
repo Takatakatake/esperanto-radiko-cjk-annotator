@@ -32,7 +32,10 @@ def migrate_csv(raw, *, assignments=VALUES):
         content = line.rstrip("\r\n")
         stem, _, value = content.partition(",")
         key = migration.normalize_root(stem)
-        if key in assignments:
+        # The next review gives palisandr the identifier vacated by podokarp.
+        if (key, value) == ("palisandr", "木ᴾᴰ") and key in assignments and key not in seen:
+            seen.add(key)
+        elif key in assignments:
             if key in seen or value not in assignments[key].values():
                 raise ValueError(f"Unexpected CSV row: {content}")
             seen.add(key)
@@ -45,7 +48,7 @@ def migrate_csv(raw, *, assignments=VALUES):
 
 def by_sense(root, value, assignments):
     key = migration.normalize_root(root)
-    if (key, value) in {("bi", "二ᴮ"), ("gordi", "Gordi"), ("psik", "Psik")}:
+    if (key, value) in {("bi", "二ᴮ"), ("gordi", "Gordi"), ("psik", "Psik"), ("palisandr", "木ᴾᴰ")}:
         return value
     if key == "kalamakor":
         # App-only combined label. Only retain a hyphen when the input has one.

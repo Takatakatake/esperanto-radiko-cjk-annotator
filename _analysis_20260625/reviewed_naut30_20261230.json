@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "version": "naut30-20261230",
+  "assignments": {
+    "hematoksil": {
+      "before": "木ᴴᵀ",
+      "after": "血ᴴᵀ木ᴷ"
+    },
+    "eritroksil": {
+      "before": "木ᴱᴷ",
+      "after": "红ᴱ木ᴷ"
+    },
+    "podokarp": {
+      "before": "木ᴾᴰ",
+      "after": "足ᴾᴼ果"
+    },
+    "latimeri": {
+      "before": "鱼ᴸᵀ",
+      "after": "矛尾鱼ᴸ"
+    },
+    "artokarp": {
+      "before": "木ᴬᴾ",
+      "after": "面包果"
+    },
+    "hortensi": {
+      "before": "木ᴴᴼ",
+      "after": "木ᴴᵀ"
+    },
+    "eŭkalipt": {
+      "before": "木ᴱᵀ",
+      "after": "木ᴱᴷ"
+    },
+    "palisandr": {
+      "before": "木ᴾᴬ",
+      "after": "木ᴾᴰ"
+    }
+  }
+}
