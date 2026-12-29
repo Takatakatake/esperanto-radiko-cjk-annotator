@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "version": "arke8-20261229",
+  "assignments": {
+    "heliograf": {
+      "before": "日光镜",
+      "after": "日ᴴ记ᴳ"
+    },
+    "heliografi": {
+      "before": "日光信",
+      "after": "日ᴴ志ᴳ"
+    },
+    "mizantrop": {
+      "before": "厌人",
+      "after": "厌人ᴬ"
+    },
+    "dinornit": {
+      "before": "恐鸟",
+      "after": "恐鸟ᴼ"
+    },
+    "epiornit": {
+      "before": "隆鸟",
+      "after": "隆鸟ᴼ"
+    },
+    "hesperornit": {
+      "before": "黄昏鸟",
+      "after": "黄昏鸟ᴼ"
+    },
+    "alotrop": {
+      "before": "异形",
+      "after": "异ᴬᴸ形"
+    }
+  },
+  "explicit_senses": {
+    "arkeoj": {
+      "root": "arke",
+      "before": "菌ᴬᴷ",
+      "after": "菌ᴬ"
+    }
+  }
+}

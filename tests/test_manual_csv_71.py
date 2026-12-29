@@ -70,6 +70,13 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'heliograf': ('日光镜', '日ᴴ记ᴳ'),
+    'heliografi': ('日光信', '日ᴴ志ᴳ'),
+    'mizantrop': ('厌人', '厌人ᴬ'),
+    'dinornit': ('恐鸟', '恐鸟ᴼ'),
+    'epiornit': ('隆鸟', '隆鸟ᴼ'),
+    'hesperornit': ('黄昏鸟', '黄昏鸟ᴼ'),
+    'alotrop': ('异形', '异ᴬᴸ形'),
     'anter': ('药ᴬᴺ', '药ᴬ'),
     'prokur': ('代ᴾᴷ', '代ᴾ'),
     'telegram': ('报ᵀᴹ', '报ᵀ'),
