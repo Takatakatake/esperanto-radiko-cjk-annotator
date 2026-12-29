@@ -826,6 +826,7 @@ STEPS = [
     ([sys.executable, os.path.join(HERE, 'reviewed_short16_glosses_20261228.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_lens17_glosses_20261228.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_free114_glosses_20261229.py'), '--write'], {}),
+    ([sys.executable, os.path.join(HERE, 'reviewed_arke8_glosses_20261229.py'), '--write'], {}),
     ([sys.executable, os.path.join(HERE, 'reviewed_naft_glosses.py'), '--write'], {}),
     # 全工程合格後に .bak_* を掃除(放置すると3GB超に膨張。現行成果物はgit+SSDで三重保全済み)
     ([sys.executable, os.path.join(HERE, 'prune_baks.py')], {}),
