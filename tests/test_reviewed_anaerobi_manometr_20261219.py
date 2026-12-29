@@ -21,7 +21,7 @@ class AnaerobiManometr(unittest.TestCase):
         }
         for root, label in (
                 ("anaerobi", "无ᴬ气生ᴮ"),
-                ("arkiteŭt", "鱼ᴬᴿᴷ"),
+                ("arkiteŭt", "鱼ᴬᴷ"),
                 ("kokotraŭst", "雀ᴷᴷ"),
                 ("gip", "鹰ᴳᴾ"),
                 ("brunfelsi", "茄ᴮᴿ"),

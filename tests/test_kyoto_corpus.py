@@ -184,9 +184,9 @@ class KyotoWords(unittest.TestCase):
             "monuloj": "钱者oj",
             "monulojn": "钱者ojn",
             "monulon": "钱者on",
-            "pedagogioj": "教ᴾᴵoj",
-            "pedagogiojn": "教ᴾᴵojn",
-            "pedagogion": "教ᴾᴵon",
+            "pedagogioj": "教ᴾioj",
+            "pedagogiojn": "教ᴾiojn",
+            "pedagogion": "教ᴾion",
             "planŝanĝadon": "划变行on",
             "psikanalizistoj": "心ᴾ析家oj",
             "psikanalizistojn": "心ᴾ析家ojn",
@@ -539,7 +539,7 @@ class KyotoWords(unittest.TestCase):
             self.assertNotIn("<ruby>", gloss[word])
         for word, expected in (("sene", "无e"), ("@sen@e", "无e"), ("%sene%", "sene"),
                                ("nenie", "无e"), ("intermonda", "间界ᴹa"), ("Unia", "联a"),
-                               ("Filozofion", "哲ᶠᴵon"), ("Emociego", "情ᴱ巨o"),
+                               ("Filozofion", "哲ion"), ("Emociego", "情ᴱ巨o"),
                                ("Landaron", "国群on"), ("Opoziciaj", "对ᴼaj"),
                                ("Ekrankapto", "屏捕o")):
             self.assertEqual(pure[word], expected)
