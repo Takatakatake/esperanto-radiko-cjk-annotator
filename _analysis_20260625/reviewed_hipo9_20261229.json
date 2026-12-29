@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "version": "hipo9-20261229",
+  "assignments": {
+    "ditionat": {
+      "before": "二硫",
+      "after": "二ᴰᴵ硫ᵀ"
+    },
+    "tetrationat": {
+      "before": "四硫",
+      "after": "四ᵀᴬ硫ᵀ"
+    },
+    "aneroid": {
+      "before": "无液",
+      "after": "无ᴬ液"
+    },
+    "hipodrom": {
+      "before": "马道ᴰ",
+      "after": "马ᴴ道ᴰ"
+    },
+    "hipogrif": {
+      "before": "马狮鹰",
+      "after": "马ᴴ狮鹰"
+    },
+    "hipokaŝtan": {
+      "before": "马栗",
+      "after": "马ᴴ栗"
+    },
+    "hipopotam": {
+      "before": "马河ᴾ",
+      "after": "马ᴴ河ᴾ"
+    },
+    "trigon": {
+      "before": "三角ᵀᴿ",
+      "after": "三角"
+    },
+    "trigonometri": {
+      "before": "三角ᵀᴿ计ᴹᵀ",
+      "after": "三角计ᴹᵀ"
+    }
+  },
+  "horse_words": [
+    "hipodrom",
+    "hipogrif",
+    "hipopotam",
+    "hipokaŝtan",
+    "hipokastan",
+    "hipokastanac"
+  ],
+  "preserve_ordinary": [
+    "ditionato",
+    "tetrationato",
+    "hipokastano",
+    "trigonometrio"
+  ]
+}

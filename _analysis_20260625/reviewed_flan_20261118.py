@@ -40,6 +40,10 @@ def approved_value(root,value,allow_preserved_sense=False,*,assignments=VALUES):
     # Replaying the cyclone review must keep the later contextual anti reading.
     if normalized == 'anticiklon' and decision['after'] == '抗ᴬ气旋' and value == '反ᴬ气旋':
         return value
+    # A later approval removes only the identifier on trigon.
+    if (normalized == 'trigonometri' and value == '三角计ᴹᵀ'
+            and decision['after'] in ('三角ᵀᴿ测ᴹᵀ', '三角ᵀᴿ计ᴹᵀ')):
+        return value
     # The previous grouse review may be replayed after the measurement review.
     if normalized == 'trigonometri' and decision['after'] == '三角ᵀᴿ测ᴹᵀ' and value == '三角ᵀᴿ计ᴹᵀ':
         return value
