@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "version": "fag29-20261229",
+  "assignments": {
+    "arkiteŭt": {
+      "before": "鱼ᴬᴿᴷ",
+      "after": "鱼ᴬᴷ"
+    },
+    "micen": {
+      "before": "茸ᴹᴺ",
+      "after": "茸ᴹ"
+    },
+    "foliot": {
+      "before": "茸ᶠᴸ",
+      "after": "茸ᶠ"
+    },
+    "entolom": {
+      "before": "茸ᴱᴺ",
+      "after": "茸ᴱ"
+    },
+    "strofari": {
+      "before": "茸ˢᵀ",
+      "after": "茸ˢ"
+    },
+    "volvariel": {
+      "before": "茸ⱽᴸ",
+      "after": "茸ⱽ"
+    },
+    "bakteriofag": {
+      "before": "菌ᴮ吞",
+      "after": "菌ᴮ吞ᶠᴳ"
+    },
+    "fagocit": {
+      "before": "吞胞ᶜᴵ",
+      "after": "吞ᶠᴳ胞ᶜᴵ"
+    },
+    "antropofag": {
+      "before": "人ᴬ吞",
+      "after": "人ᴬ吞ᶠᴳ"
+    },
+    "makrofag": {
+      "before": "宏ᴹ吞",
+      "after": "宏ᴹ吞ᶠᴳ"
+    },
+    "fototipi": {
+      "before": "拍型ᶠᴵ",
+      "after": "拍型i"
+    },
+    "elektrotipi": {
+      "before": "电型ᴱᴵ",
+      "after": "电型i"
+    },
+    "hektar": {
+      "before": "百亩",
+      "after": "百ᴴ亩"
+    },
+    "anuri": {
+      "before": "无ᴬ尿",
+      "after": "无ᴬ尿ᵁᴿ"
+    },
+    "albuminuri": {
+      "before": "白蛋白尿",
+      "after": "白蛋白尿ᵁᴿ"
+    },
+    "azoturi": {
+      "before": "氮ᴬ尿",
+      "after": "氮ᴬ尿ᵁᴿ"
+    },
+    "fosfaturi": {
+      "before": "磷盐ᴬ尿",
+      "after": "磷盐ᴬ尿ᵁᴿ"
+    },
+    "glukuri": {
+      "before": "糖ᴳᴸ尿",
+      "after": "糖ᴳᴸ尿ᵁᴿ"
+    },
+    "glukozuri": {
+      "before": "糖ᴳ尿",
+      "after": "糖ᴳ尿ᵁᴿ"
+    },
+    "mirmekofag": {
+      "before": "蚁吞",
+      "after": "蚁吞ᶠᴳ"
+    },
+    "anatomi": {
+      "before": "剖ᴬᴵ",
+      "after": "剖i"
+    },
+    "demagogi": {
+      "before": "煽动ᴰᴵ",
+      "after": "煽动i"
+    },
+    "difeomorfi": {
+      "before": "微分同胚ᴰᴵ",
+      "after": "微分同胚i"
+    },
+    "filozofi": {
+      "before": "哲ᶠᴵ",
+      "after": "哲i"
+    },
+    "homoteti": {
+      "before": "位似ᴴᴵ",
+      "after": "位似i"
+    },
+    "homotopi": {
+      "before": "同伦ᴴᴵ",
+      "after": "同伦i"
+    },
+    "kirurgi": {
+      "before": "外科ᴷᴵ",
+      "after": "外科i"
+    },
+    "pedagogi": {
+      "before": "教ᴾᴵ",
+      "after": "教ᴾi"
+    },
+    "neŭrokirurgi": {
+      "before": "神经ᴺᵁ̆外科",
+      "after": "神经ᴺᵁ̆外科i"
+    }
+  },
+  "preserve_ordinary": [
+    "fag",
+    "sang/o/fag",
+    "faĝ",
+    "uri",
+    "urin",
+    "uro",
+    "glut",
+    "bakteriofaĝ"
+  ]
+}
