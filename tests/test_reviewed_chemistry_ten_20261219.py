@@ -15,10 +15,10 @@ class ChemistryTen(unittest.TestCase):
     def test_current_stems(self):
         cases = {
             "ikneŭmono": "蜂ᴵo", "@ikneuxmon@o": "蜂ᴵo", "@ikneŭmono@": "蜂ᴵo",
-            "angiomo": "脉ᴬᴺ瘤o", "@angiom@o": "脉ᴬᴺ瘤o", "@angiomo@": "脉ᴬᴺ瘤o",
-            "granulomo": "粒ᴳᴺ瘤o", "@granulom@o": "粒ᴳᴺ瘤o", "@granulomo@": "粒ᴳᴺ瘤o",
-            "@ikneŭmonon@": "蜂ᴵon", "@angiomon@": "脉ᴬᴺ瘤on", "@granulomon@": "粒ᴳᴺ瘤on",
-            "limfangiomo": "淋ᴸ脉ᴬᴺomo", "granulomozo": "粒ᴳᴺom症ᴼo",
+            "angiomo": "脉ᴬᴺ瘤ᴼᴹo", "@angiom@o": "脉ᴬᴺ瘤ᴼᴹo", "@angiomo@": "脉ᴬᴺ瘤ᴼᴹo",
+            "granulomo": "粒ᴳᴺ瘤ᴼᴹo", "@granulom@o": "粒ᴳᴺ瘤ᴼᴹo", "@granulomo@": "粒ᴳᴺ瘤ᴼᴹo",
+            "@ikneŭmonon@": "蜂ᴵon", "@angiomon@": "脉ᴬᴺ瘤ᴼᴹon", "@granulomon@": "粒ᴳᴺ瘤ᴼᴹon",
+            "limfangiomo": "淋ᴸ脉ᴬᴺ瘤ᴼᴹo", "granulomozo": "粒ᴳᴺ瘤ᴼᴹ症ᴼo",
             "@metan@o": "沼气o", "@metano@": "沼气o", "metilo": "甲ᴹᴱ基ᴵo",
             "@metil@o": "甲ᴹo", "@etil@o": "乙o", "@propil@o": "丙o",
             "@izopropil@o": "等丙o", "@met@ilo": "甲ᴹᴱ基ᴵo",

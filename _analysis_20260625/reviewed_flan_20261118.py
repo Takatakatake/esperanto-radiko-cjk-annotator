@@ -40,6 +40,13 @@ def approved_value(root,value,allow_preserved_sense=False,*,assignments=VALUES):
     # Replaying the cyclone review must keep the later contextual anti reading.
     if normalized == 'anticiklon' and decision['after'] == '抗ᴬ气旋' and value == '反ᴬ气旋':
         return value
+    # Preserve precisely the three subsequent medical om spellings
+    # when replaying the 19 and 30 December reviews.
+    if (normalized, decision['after'], value) in (
+            ('angiom', '脉ᴬᴺ瘤', '脉ᴬᴺ瘤ᴼᴹ'),
+            ('granulom', '粒ᴳᴺ瘤', '粒ᴳᴺ瘤ᴼᴹ'),
+            ('lipom', '脂ᴸᴵ瘤', '脂ᴸᴵ瘤ᴼᴹ')):
+        return value
     # A later approval removes only the identifier on trigon.
     if (normalized == 'trigonometri' and value == '三角计ᴹᵀ'
             and decision['after'] in ('三角ᵀᴿ测ᴹᵀ', '三角ᵀᴿ计ᴹᵀ')):
