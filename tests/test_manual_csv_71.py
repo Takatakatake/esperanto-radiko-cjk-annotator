@@ -72,6 +72,13 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'hipurid': ('草ᴴᴾ', '马ᴴ尾'),
+    'lipoliz': ('脂解ᴸ', '脂ᴸᴵ解ᴸ'),
+    'lipoprotein': ('脂蛋白', '脂ᴸᴵ蛋白'),
+    'lipom': ('脂瘤', '脂ᴸᴵ瘤'),
+    'kardiografi': ('心记', '心ᴷᴰ记ᴳi'),
+    'lingvistik': ('学ᴸᴺ', '语学ᴵ'),
+    'interlingvistik': ('间学ᴸᴺ', '间语学ᴵ'),
     'hematoksil': ('木ᴴᵀ', '血ᴴᵀ木ᴷ'),
     'eritroksil': ('木ᴱᴷ', '红ᴱ木ᴷ'),
     'podokarp': ('木ᴾᴰ', '足ᴾᴼ果'),
@@ -189,7 +196,7 @@ LATER_CURRENT_ASSIGNMENTS = {
     'mirabil': ('草ᴹᴵ', '草ᴹᴸ'),
     'miristik': ('木ᴹᴵ', '木ᴹᵀ'),
     'mangostan': ('木ᴹᵀ', '木ᴹᴬᴺ'),
-    'pirakant': ('木ᴾᴬ', '木ᴾᴷ'),
+    'pirakant': ('木ᴾᴬ', '火ᴾ刺ᴬ'),
     'pilokarp': ('木ᴾᴷ', '木ᴾᴿ'),
     'pronel': ('鸟ᴾᴺ', '鸟ᴾᴿ'),
     'paroniki': ('草ᴾᴵ', '草ᴾᴬ'),
