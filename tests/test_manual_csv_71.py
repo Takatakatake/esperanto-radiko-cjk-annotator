@@ -72,6 +72,7 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'fenikur': ('鸟ᶠᴺ', '红尾'),
     'permeabl': ('穿ᴾᴿ', '透ᴾ'),
     'perfor': ('穿ᴾᶠ', '穿ᴾᴿ'),
     'centaŭri': ('草ᶜᵁ̆', '草ᶜᴺ'),

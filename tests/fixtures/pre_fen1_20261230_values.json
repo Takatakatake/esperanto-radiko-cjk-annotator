@@ -1,0 +1,12 @@
+{
+  "whole": [],
+  "local": [],
+  "changed": [
+    ["G", 260331, "fenikur", "<ruby>鸟ᶠᴺ<rt class=\"S_S\">fenikur</rt></ruby>", "<ruby>红尾<rt class=\"M_M\">fenikur</rt></ruby>"],
+    ["G", 260332, "FENIKUR", "<ruby>鸟ᶠᴺ<rt class=\"XS_S\">FENIKUR</rt></ruby>", "<ruby>红尾<rt class=\"S_S\">FENIKUR</rt></ruby>"],
+    ["G", 260333, "Fenikur", "<ruby>鸟ᶠᴺ<rt class=\"S_S\">Fenikur</rt></ruby>", "<ruby>红尾<rt class=\"M_M\">Fenikur</rt></ruby>"],
+    ["L", 9351, "fenikur", "<ruby>鸟ᶠᴺ<rt class=\"S_S\">fenikur</rt></ruby>", "<ruby>红尾<rt class=\"M_M\">fenikur</rt></ruby>"],
+    ["L", 9352, "FENIKUR", "<ruby>鸟ᶠᴺ<rt class=\"XS_S\">FENIKUR</rt></ruby>", "<ruby>红尾<rt class=\"S_S\">FENIKUR</rt></ruby>"],
+    ["L", 9353, "Fenikur", "<ruby>鸟ᶠᴺ<rt class=\"S_S\">Fenikur</rt></ruby>", "<ruby>红尾<rt class=\"M_M\">Fenikur</rt></ruby>"]
+  ]
+}
