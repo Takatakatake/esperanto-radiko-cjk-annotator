@@ -1,0 +1,27 @@
+{
+  "ordinary": [
+    [["biontologi", "<ruby>bi<rt class=\"XL_L\">二</rt></ruby><ruby>ont<rt class=\"L_L\">将然</rt></ruby>o<ruby>logi<rt class=\"XXL_L\">学</rt></ruby>", "$36309$"], ["biontologi", "<ruby>bi<rt class=\"XS_S\">生命</rt></ruby><ruby>ont<rt class=\"L_L\">存在</rt></ruby>o<ruby>logi<rt class=\"XXL_L\">学</rt></ruby>", "$36309$"]],
+    [["BIONTOLOGI", "<ruby>BI<rt class=\"XXL_L\">二</rt></ruby><ruby>ONT<rt class=\"XXL_L\">将然</rt></ruby>O<ruby>LOGI<rt class=\"XXL_L\">学</rt></ruby>", "$36309up$"], ["BIONTOLOGI", "<ruby>BI<rt class=\"S_S\">生命</rt></ruby><ruby>ONT<rt class=\"XXL_L\">存在</rt></ruby>O<ruby>LOGI<rt class=\"XXL_L\">学</rt></ruby>", "$36309up$"]],
+    [["Biontologi", "<ruby>Bi<rt class=\"XXL_L\">二</rt></ruby><ruby>ont<rt class=\"L_L\">将然</rt></ruby>o<ruby>logi<rt class=\"XXL_L\">学</rt></ruby>", "$36309cap$"], ["Biontologi", "<ruby>Bi<rt class=\"S_S\">生命</rt></ruby><ruby>ont<rt class=\"L_L\">存在</rt></ruby>o<ruby>logi<rt class=\"XXL_L\">学</rt></ruby>", "$36309cap$"]]
+  ],
+  "explicit": [
+    ["heteronomi", "<ruby>hetero<rt class=\"XXL_L\">異</rt></ruby><ruby>nomi<rt class=\"XXL_L\">法</rt></ruby>", "@84000000@"],
+    ["HETERONOMI", "<ruby>HETERO<rt class=\"XXL_L\">異</rt></ruby><ruby>NOMI<rt class=\"XXL_L\">法</rt></ruby>", "@84000001@"],
+    ["Heteronomi", "<ruby>Hetero<rt class=\"XXL_L\">異</rt></ruby><ruby>nomi<rt class=\"XXL_L\">法</rt></ruby>", "@84000002@"],
+    ["anemiiĝ", "<ruby>anemi<rt class=\"XXL_L\">貧血</rt></ruby><ruby>iĝ<rt class=\"XS_S\">なる</rt></ruby>", "@84000009@"],
+    ["ANEMIIĜ", "<ruby>ANEMI<rt class=\"XXL_L\">貧血</rt></ruby><ruby>IĜ<rt class=\"S_S\">なる</rt></ruby>", "@84000010@"],
+    ["Anemiiĝ", "<ruby>Anemi<rt class=\"XXL_L\">貧血</rt></ruby><ruby>iĝ<rt class=\"XS_S\">なる</rt></ruby>", "@84000011@"],
+    ["ontogenez", "<ruby>ont<rt class=\"L_L\">存在</rt></ruby>o<ruby>genez<rt class=\"XXL_L\">発生</rt></ruby>", "@84000015@"],
+    ["ONTOGENEZ", "<ruby>ONT<rt class=\"XXL_L\">存在</rt></ruby>O<ruby>GENEZ<rt class=\"XXL_L\">発生</rt></ruby>", "@84000016@"],
+    ["Ontogenez", "<ruby>Ont<rt class=\"XL_L\">存在</rt></ruby>o<ruby>genez<rt class=\"XXL_L\">発生</rt></ruby>", "@84000017@"],
+    ["biontologi", "<ruby>bi<rt class=\"XS_S\">生命</rt></ruby><ruby>ont<rt class=\"L_L\">存在</rt></ruby>o<ruby>logi<rt class=\"XXL_L\">学</rt></ruby>", "@84000012@"],
+    ["BIONTOLOGI", "<ruby>BI<rt class=\"S_S\">生命</rt></ruby><ruby>ONT<rt class=\"XXL_L\">存在</rt></ruby>O<ruby>LOGI<rt class=\"XXL_L\">学</rt></ruby>", "@84000013@"],
+    ["Biontologi", "<ruby>Bi<rt class=\"S_S\">生命</rt></ruby><ruby>ont<rt class=\"L_L\">存在</rt></ruby>o<ruby>logi<rt class=\"XXL_L\">学</rt></ruby>", "@84000014@"],
+    ["ontologi", "<ruby>ont<rt class=\"L_L\">存在</rt></ruby>o<ruby>logi<rt class=\"XXL_L\">学</rt></ruby>", "@84000003@"],
+    ["ONTOLOGI", "<ruby>ONT<rt class=\"XXL_L\">存在</rt></ruby>O<ruby>LOGI<rt class=\"XXL_L\">学</rt></ruby>", "@84000004@"],
+    ["Ontologi", "<ruby>Ont<rt class=\"XL_L\">存在</rt></ruby>o<ruby>logi<rt class=\"XXL_L\">学</rt></ruby>", "@84000005@"],
+    ["leŭkemi", "<ruby>leŭkemi<rt class=\"XXL_L\">白血病</rt></ruby>", "@84000006@"],
+    ["LEŬKEMI", "<ruby>LEŬKEMI<rt class=\"XXL_L\">白血病</rt></ruby>", "@84000007@"],
+    ["Leŭkemi", "<ruby>Leŭkemi<rt class=\"XXL_L\">白血病</rt></ruby>", "@84000008@"]
+  ]
+}

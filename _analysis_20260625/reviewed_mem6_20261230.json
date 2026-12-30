@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "version": "mem6-20261230",
+  "assignments": {
+    "permeabl": {
+      "before": "穿ᴾᴿ",
+      "after": "透ᴾ"
+    },
+    "perfor": {
+      "before": "穿ᴾᶠ",
+      "after": "穿ᴾᴿ"
+    },
+    "centaŭri": {
+      "before": "草ᶜᵁ̆",
+      "after": "草ᶜᴺ"
+    },
+    "litosperm": {
+      "before": "草ᴸᴿ",
+      "after": "石ᴸᵀ种ˢᴿ"
+    },
+    "menisperm": {
+      "before": "草ᴹᴾ",
+      "after": "月种ˢᴿ"
+    },
+    "melampir": {
+      "before": "草ᴹᴹ",
+      "after": "草ᴹᴾ"
+    }
+  }
+}

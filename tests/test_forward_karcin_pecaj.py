@@ -79,6 +79,7 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         formi_changes = json.loads((ROOT / "tests/fixtures/formi_ja_gloss_delta.json").read_bytes())
         for root, meaning in formi_changes["headwords"].items():
             csv_bytes = replace_checked(csv_bytes, f"{root},{meaning}\n", "", 1)
+        csv_bytes = replace_checked(csv_bytes, "diferenci,微分する\n", "diferenci,異なる\n", 1)
         naft = "原油・ナフタレンの略"
         csv_bytes = replace_checked(csv_bytes, f"naft,{naft}\n", "naft,[化]ナフサ\n", 1)
         self.assertEqual(csv_bytes, (legacy / "ruby.csv").read_bytes())
@@ -86,6 +87,7 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         words = (data / "word_anno.json").read_bytes()
         def pair(root, meaning):
             return json.dumps([root, meaning], ensure_ascii=False)
+        words = replace_checked(words, pair("diferenci", "微分する"), pair("diferenci", "異なる"), 1)
         words = replace_checked(words, pair("karcin", new), pair("karcin", old), 1)
         for root, previous, rendered, *_ in headword_edits:
             words = replace_checked(words, pair(root, rendered.replace("<br>", "")), pair(root, previous), 1)
@@ -113,12 +115,43 @@ class ForwardKarcinPecajTests(unittest.TestCase):
         for key, before, after in formi_changes["segments"]:
             words = replace_checked(words, fragment(key, after), fragment(key, before), 1)
         words = replace_checked(words, pair("naft", naft), pair("naft", "ナフサ"), 4)
+        # The frozen file predates the life/existence senses of biontologi.
+        words = replace_checked(
+            words,
+            fragment("bi/ont/o/logi", [["bi", "生命"], ["ont", "存在"], ["o", "o"], ["logi", "学"]]),
+            fragment("bi/ont/o/logi", [["bi", "二"], ["ont", "将然"], ["o", "o"], ["logi", "学"]]),
+            1,
+        )
+        # The magnetic unit and the two vulcanization entries share their
+        # original segment keys with the frozen download.
+        heir = json.loads((ROOT / "tests/fixtures/heir_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(heir["segments"]), 3)
+        for key, before, after in heir["segments"]:
+            words = replace_checked(words, fragment(key, after), fragment(key, before), 1)
+        # Revert only the five word-specific glosses before comparison with
+        # the frozen Japanese download. No change to independent roots.
+        entries = json.loads(words)
+        for key, part, new_note, old_note in (
+            ("bibli/o/fil", "bibli", "書物", "聖書"),
+            ("bibli/o/fil/i", "bibli", "書物", "聖書"),
+            ("dodeka/fon/i", "fon", "音", "背景"),
+            ("dodeka/fon/ism", "fon", "音", "背景"),
+            ("deka/log", "log", "戒め", "言"),
+        ):
+            revised = fragment(key, entries[key])
+            before = revised.replace(pair(part, new_note), pair(part, old_note))
+            self.assertNotEqual(revised, before)
+            words = replace_checked(words, revised, before, 1)
         self.assertEqual(words, gzip.decompress((legacy / "word_anno.json.gz").read_bytes()))
 
         payload = (data / "置換リスト_ルビ.json").read_bytes()
         def atom(root, size, meaning):
             html = f'<ruby>{root}<rt class="{size}">{meaning}</rt></ruby>'
             return json.dumps(html, ensure_ascii=False)[1:-1]
+        # The mathematical root and diferenc + i are different readings.
+        for spelling, count in (("diferenci", 2), ("Diferenci", 1), ("DIFERENCI", 1)):
+            payload = replace_checked(payload, atom(spelling, "XXL_L", "微分する"),
+                                     atom(spelling, "XXL_L", "異なる"), count)
         # Five ordinary forms and one marked root for each spelling.
         for root, new_size, old_size in (("karcin", "XS_S", "S_S"),
                                           ("Karcin", "XS_S", "M_M"),
@@ -198,4 +231,59 @@ class ForwardKarcinPecajTests(unittest.TestCase):
             self.assertEqual(payload.count(current), 9)
             payload = payload.replace(current, ordinary.encode("utf-8"), 8)
             payload = replace_checked(payload, current.decode("utf-8"), localized, 1)
+        # Only the six new localized stems and the three case variants
+        # of ordinary biontologi differ in this release. Match exact rows.
+        logi_changes = json.loads((ROOT / "tests/fixtures/logi_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(logi_changes["explicit"]), 18)
+        self.assertEqual(len(logi_changes["ordinary"]), 3)
+        for row in logi_changes["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        for before, after in logi_changes["ordinary"]:
+            payload = replace_checked(payload, serialized(after), serialized(before), 1)
+        # Restore just the six marked entries and the two corrected vulkan/iz
+        # stems in lowercase, uppercase and title case. No legacy data changes.
+        self.assertEqual(len(heir["explicit"]), 18)
+        self.assertEqual(len(heir["ordinary"]), 6)
+        self.assertEqual(len(heir["global_rows"]), 9)
+        for row in heir["global_rows"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        for row in heir["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        for before, after in heir["ordinary"]:
+            payload = replace_checked(payload, serialized(after), serialized(before), 1)
+        # Restore just the newly protected inflections and the three
+        # marked spellings of dimetoksi. The frozen payload remains intact.
+        inherit = json.loads((ROOT / "tests/fixtures/inherit9_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(inherit["global_rows"]), 75)
+        self.assertEqual(len(inherit["explicit"]), 3)
+        for row in inherit["global_rows"] + inherit["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        # Restore just the new ordinary forms and marked
+        # short-i and medical spellings. The frozen payload remains intact.
+        inherit = json.loads((ROOT / "tests/fixtures/short16_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(inherit["global_rows"]), 30)
+        self.assertEqual(len(inherit["explicit"]), 21)
+        for row in inherit["global_rows"] + inherit["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        self.assertEqual(len(inherit["changed_rows"]), 18)
+        for before, after in inherit["changed_rows"]:
+            payload = replace_checked(payload, serialized(after), serialized(before), 1)
+        # Revert only the 27 explicit entries added for the lens review.
+        lens = json.loads((ROOT / "tests/fixtures/lens17_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(lens["explicit"]), 27)
+        for row in lens["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        # Restore the previous bi gloss at the three explicit spellings.
+        free = json.loads((ROOT / "tests/fixtures/free114_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(free["changed_rows"]), 3)
+        self.assertEqual(len(free["explicit"]), 3)
+        for row in free["explicit"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
+        for original, changed in free["changed_rows"]:
+            payload = replace_checked(payload, serialized(changed), serialized(original), 1)
+        # Restore only the three newly bounded arkeoj readings.
+        archaea = json.loads((ROOT / "tests/fixtures/arke8_ja_gloss_delta.json").read_bytes())
+        self.assertEqual(len(archaea["global_rows"]), 3)
+        for row in archaea["global_rows"]:
+            payload = replace_checked(payload, serialized(row) + ", ", "", 1)
         self.assertEqual(payload, gzip.decompress((legacy / "ruby.json.gz").read_bytes()))

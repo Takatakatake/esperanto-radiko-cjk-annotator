@@ -1,0 +1,46 @@
+{
+  "global_rows": [
+    [" metoksiojn ", " <ruby>metoksi<rt class=\"XL_L\">メトキシ</rt></ruby>ojn ", " $H85M00000$ "],
+    [" metoksion ", " <ruby>metoksi<rt class=\"XL_L\">メトキシ</rt></ruby>on ", " $H85M00001$ "],
+    [" metoksioj ", " <ruby>metoksi<rt class=\"XL_L\">メトキシ</rt></ruby>oj ", " $H85M00002$ "],
+    [" METOKSIOJN ", " <ruby>METOKSI<rt class=\"XXL_L\">メトキシ</rt></ruby>OJN ", " $H85M00003$ "],
+    [" METOKSION ", " <ruby>METOKSI<rt class=\"XXL_L\">メトキシ</rt></ruby>ON ", " $H85M00004$ "],
+    [" METOKSIOJ ", " <ruby>METOKSI<rt class=\"XXL_L\">メトキシ</rt></ruby>OJ ", " $H85M00005$ "],
+    [" Metoksiojn ", " <ruby>Metoksi<rt class=\"XL_L\">メトキシ</rt></ruby>ojn ", " $H85M00006$ "],
+    [" Metoksion ", " <ruby>Metoksi<rt class=\"XL_L\">メトキシ</rt></ruby>on ", " $H85M00007$ "],
+    [" Metoksioj ", " <ruby>Metoksi<rt class=\"XL_L\">メトキシ</rt></ruby>oj ", " $H85M00008$ "]
+  ],
+  "ordinary": [
+    [["vulkanizil", "<ruby>vulkan<rt class=\"XXL_L\">火山</rt></ruby><ruby>iz<rt class=\"L_L\">化</rt></ruby><ruby>il<rt class=\"XXS_S\">道<br>具</rt></ruby>", "$32870$"], ["vulkanizil", "<ruby>vulkan<rt class=\"XXL_L\">加硫</rt></ruby><ruby>iz<rt class=\"XS_S\">する</rt></ruby><ruby>il<rt class=\"XXS_S\">道<br>具</rt></ruby>", "$32870$"]],
+    [["VULKANIZIL", "<ruby>VULKAN<rt class=\"XXL_L\">火山</rt></ruby><ruby>IZ<rt class=\"XXL_L\">化</rt></ruby><ruby>IL<rt class=\"XS_S\">道具</rt></ruby>", "$32870up$"], ["VULKANIZIL", "<ruby>VULKAN<rt class=\"XXL_L\">加硫</rt></ruby><ruby>IZ<rt class=\"S_S\">する</rt></ruby><ruby>IL<rt class=\"XS_S\">道具</rt></ruby>", "$32870up$"]],
+    [["Vulkanizil", "<ruby>Vulkan<rt class=\"XXL_L\">火山</rt></ruby><ruby>iz<rt class=\"L_L\">化</rt></ruby><ruby>il<rt class=\"XXS_S\">道<br>具</rt></ruby>", "$32870cap$"], ["Vulkanizil", "<ruby>Vulkan<rt class=\"XXL_L\">加硫</rt></ruby><ruby>iz<rt class=\"XS_S\">する</rt></ruby><ruby>il<rt class=\"XXS_S\">道<br>具</rt></ruby>", "$32870cap$"]],
+    [["vulkaniz", "<ruby>vulkan<rt class=\"XXL_L\">火山</rt></ruby><ruby>iz<rt class=\"L_L\">化</rt></ruby>", "$60575$"], ["vulkaniz", "<ruby>vulkan<rt class=\"XXL_L\">加硫</rt></ruby><ruby>iz<rt class=\"XS_S\">する</rt></ruby>", "$60575$"]],
+    [["VULKANIZ", "<ruby>VULKAN<rt class=\"XXL_L\">火山</rt></ruby><ruby>IZ<rt class=\"XXL_L\">化</rt></ruby>", "$60575up$"], ["VULKANIZ", "<ruby>VULKAN<rt class=\"XXL_L\">加硫</rt></ruby><ruby>IZ<rt class=\"S_S\">する</rt></ruby>", "$60575up$"]],
+    [["Vulkaniz", "<ruby>Vulkan<rt class=\"XXL_L\">火山</rt></ruby><ruby>iz<rt class=\"L_L\">化</rt></ruby>", "$60575cap$"], ["Vulkaniz", "<ruby>Vulkan<rt class=\"XXL_L\">加硫</rt></ruby><ruby>iz<rt class=\"XS_S\">する</rt></ruby>", "$60575cap$"]]
+  ],
+  "explicit": [
+    ["vulkaniz", "<ruby>vulkaniz<rt class=\"XXL_L\">加硫する</rt></ruby>", "@86000015@"],
+    ["VULKANIZ", "<ruby>VULKANIZ<rt class=\"XXL_L\">加硫する</rt></ruby>", "@86000016@"],
+    ["Vulkaniz", "<ruby>Vulkaniz<rt class=\"XXL_L\">加硫する</rt></ruby>", "@86000017@"],
+    ["magneton", "<ruby>magneton<rt class=\"XXL_L\">磁子</rt></ruby>", "@86000006@"],
+    ["MAGNETON", "<ruby>MAGNETON<rt class=\"XXL_L\">磁子</rt></ruby>", "@86000007@"],
+    ["Magneton", "<ruby>Magneton<rt class=\"XXL_L\">磁子</rt></ruby>", "@86000008@"],
+    ["ditionat", "<ruby>ditionat<rt class=\"S_S\">ジチオン酸塩</rt></ruby>", "@86000009@"],
+    ["DITIONAT", "<ruby>DITIONAT<rt class=\"XL_L\">ジチオン酸塩</rt></ruby>", "@86000010@"],
+    ["Ditionat", "<ruby>Ditionat<rt class=\"M_M\">ジチオン酸塩</rt></ruby>", "@86000011@"],
+    ["tetrationat", "<ruby>tetrationat<rt class=\"M_M\">テトラチオン酸塩</rt></ruby>", "@86000012@"],
+    ["TETRATIONAT", "<ruby>TETRATIONAT<rt class=\"XL_L\">テトラチオン酸塩</rt></ruby>", "@86000013@"],
+    ["Tetrationat", "<ruby>Tetrationat<rt class=\"M_M\">テトラチオン酸塩</rt></ruby>", "@86000014@"],
+    ["heliografi", "<ruby>helio<rt class=\"XXL_L\">太陽</rt></ruby><ruby>grafi<rt class=\"XXL_L\">記述</rt></ruby>", "@86000003@"],
+    ["HELIOGRAFI", "<ruby>HELIO<rt class=\"XXL_L\">太陽</rt></ruby><ruby>GRAFI<rt class=\"XXL_L\">記述</rt></ruby>", "@86000004@"],
+    ["Heliografi", "<ruby>Helio<rt class=\"XXL_L\">太陽</rt></ruby><ruby>grafi<rt class=\"XXL_L\">記述</rt></ruby>", "@86000005@"],
+    ["heliograf", "<ruby>helio<rt class=\"XXL_L\">太陽</rt></ruby><ruby>graf<rt class=\"XL_L\">記す</rt></ruby>", "@86000000@"],
+    ["HELIOGRAF", "<ruby>HELIO<rt class=\"XXL_L\">太陽</rt></ruby><ruby>GRAF<rt class=\"XXL_L\">記す</rt></ruby>", "@86000001@"],
+    ["Heliograf", "<ruby>Helio<rt class=\"XXL_L\">太陽</rt></ruby><ruby>graf<rt class=\"XL_L\">記す</rt></ruby>", "@86000002@"]
+  ],
+  "segments": [
+    ["magnet/on", [["magnet", "磁石"], ["on", "分数"]], [["magnet", "磁"], ["on", "子"]]],
+    ["vulkan/iz", [["vulkan", "火山"], ["iz", "化"]], [["vulkan", "加硫"], ["iz", "する"]]],
+    ["vulkan/iz/il", [["vulkan", "火山"], ["iz", "化"], ["il", "道具"]], [["vulkan", "加硫"], ["iz", "する"], ["il", "道具"]]]
+  ]
+}

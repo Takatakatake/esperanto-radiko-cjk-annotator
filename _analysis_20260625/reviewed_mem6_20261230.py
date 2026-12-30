@@ -1,0 +1,32 @@
+"""Apply only the six approved permeability and plant labels."""
+import json
+from pathlib import Path
+
+import reviewed_flan_20261118 as migration
+
+SCOPE_PATH = Path(__file__).with_suffix(".json")
+SCOPE = json.loads(SCOPE_PATH.read_bytes())
+VALUES = SCOPE["assignments"]
+if (SCOPE["schema_version"] != 1 or SCOPE["version"] != "mem6-20261230"
+        or set(VALUES) != {'permeabl', 'litosperm', 'centaŭri', 'menisperm', 'perfor', 'melampir'}):
+    raise ValueError("Unexpected component review scope")
+
+
+def migrate_root_map(authority):
+    return migration.migrate_root_map(authority, assignments=VALUES)
+
+
+def migrate_csv(raw):
+    return migration.migrate_csv(raw, assignments=VALUES)
+
+
+def migrate_payload(payload, formatter, widths, *, assignments=VALUES):
+    return migration.migrate_payload(payload, formatter, widths, assignments=assignments)
+
+
+def migrate_word_pairs(words, *, assignments=VALUES):
+    return migration.migrate_word_pairs(words, assignments=assignments)
+
+
+if __name__ == "__main__":
+    migration.main(assignments=VALUES, scope_path=SCOPE_PATH)
