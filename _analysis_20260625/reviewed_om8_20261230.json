@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "version": "om8-20261230",
+  "assignments": {
+    "sarkom": {
+      "before": "肉瘤",
+      "after": "肉瘤ᴼᴹ"
+    },
+    "ksantom": {
+      "before": "黄瘤",
+      "after": "黄瘤ᴼᴹ"
+    },
+    "hesperid": {
+      "before": "草ᴴᴰ",
+      "after": "草ᴴᴾ"
+    },
+    "hidrastid": {
+      "before": "草ᴴᴵ",
+      "after": "草ᴴᴰ"
+    },
+    "hidrokarit": {
+      "before": "草ᴴᴼ",
+      "after": "草ᴴᴵ"
+    },
+    "hormin": {
+      "before": "草ᴴᴼᴿ",
+      "after": "草ᴴᴼ"
+    },
+    "cinar": {
+      "before": "草ᶜᴺ",
+      "after": "菊ᶜᴵ"
+    },
+    "saponari": {
+      "before": "草ˢᴼ",
+      "after": "皂草"
+    }
+  }
+}

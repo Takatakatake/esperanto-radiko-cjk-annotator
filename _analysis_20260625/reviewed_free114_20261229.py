@@ -32,8 +32,9 @@ def migrate_csv(raw, *, assignments=VALUES):
         content = line.rstrip("\r\n")
         stem, _, value = content.partition(",")
         key = migration.normalize_root(stem)
-        # The next review gives palisandr the identifier vacated by podokarp.
-        if (key, value) == ("palisandr", "木ᴾᴰ") and key in assignments and key not in seen:
+        # Keep subsequent reassignments to palisandr and hidrokarit on replay.
+        if ((key, value) in {("palisandr", "木ᴾᴰ"), ("hidrokarit", "草ᴴᴵ")}
+                and key in assignments and key not in seen):
             seen.add(key)
         elif key in assignments:
             if key in seen or value not in assignments[key].values():
@@ -48,7 +49,8 @@ def migrate_csv(raw, *, assignments=VALUES):
 
 def by_sense(root, value, assignments):
     key = migration.normalize_root(root)
-    if (key, value) in {("bi", "二ᴮ"), ("gordi", "Gordi"), ("psik", "Psik"), ("palisandr", "木ᴾᴰ")}:
+    if (key, value) in {("bi", "二ᴮ"), ("gordi", "Gordi"), ("psik", "Psik"),
+                        ("palisandr", "木ᴾᴰ"), ("hidrokarit", "草ᴴᴵ")}:
         return value
     if key == "kalamakor":
         # App-only combined label. Only retain a hyphen when the input has one.

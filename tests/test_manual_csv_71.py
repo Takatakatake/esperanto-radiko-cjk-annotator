@@ -72,6 +72,13 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'sarkom': ('肉瘤', '肉瘤ᴼᴹ'),
+    'ksantom': ('黄瘤', '黄瘤ᴼᴹ'),
+    'hesperid': ('草ᴴᴰ', '草ᴴᴾ'),
+    'hidrastid': ('草ᴴᴵ', '草ᴴᴰ'),
+    'hormin': ('草ᴴᴼᴿ', '草ᴴᴼ'),
+    'cinar': ('草ᶜᴺ', '菊ᶜᴵ'),
+    'saponari': ('草ˢᴼ', '皂草'),
     'ornitorink': ('鸟ᴼ嘴', '鸟ᴼ嘴ᴿ'),
     'sialogen': ('唾生ᴳ', '唾ˢᴵ生ᴳ'),
     'endosmoz': ('内渗', '内ᴱᴰ渗'),
@@ -206,7 +213,7 @@ LATER_CURRENT_ASSIGNMENTS = {
     'armeri': ('草ᴬᴱ', '草ᴬᴹ'),
     'arum': ('草ᴬᴹ', '草ᴬᴿ'),
     'fikari': ('草ᶠᴵ', '草ᶠᴷ'),
-    'hidrokarit': ('草ᴴᴬ', '草ᴴᴼ'),
+    'hidrokarit': ('草ᴴᴬ', '草ᴴᴵ'),
     'helikoni': ('草ᴴᴱ', '草ᴴᴷ'),
     'kuruk': ('鸟ᴷᵁ', '鸟ᴷᴿ'),
     'mirabil': ('草ᴹᴵ', '草ᴹᴸ'),

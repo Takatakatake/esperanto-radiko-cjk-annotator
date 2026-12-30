@@ -59,7 +59,8 @@ class ComponentTests(unittest.TestCase):
             "granulomozo": "粒ᴳᴺ瘤ᴼᴹ症ᴼo", "papilomozo": "papil瘤ᴼᴹ症ᴼo",
             "@papilomozo@": "乳头瘤ᴼᴹ症ᴼo", "vaginismo": "阴道主义o",
             "@ortognat@a": "直ognata", "@hemolizin@o": "血ᴴ解ᴸino", "@om@o": "omo",
-            "@fibr@@om@o": "纤omo", "@ksantom@o": "黄瘤o", "@sarkom@o": "肉瘤o",
+            # Later approval extends medical om to these two independent roots.
+            "@fibr@@om@o": "纤omo", "@ksantom@o": "黄瘤ᴼᴹo", "@sarkom@o": "肉瘤ᴼᴹo",
         }
         for stem, label in APPROVED.items():
             expected["@" + stem + "@"] = label
