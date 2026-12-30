@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "version": "mei2-20261230",
+  "assignments": {
+    "superstiĉ": {
+      "before": "迷",
+      "after": "迷信"
+    },
+    "zelot": {
+      "before": "迷ᶻ",
+      "after": "迷"
+    }
+  }
+}
