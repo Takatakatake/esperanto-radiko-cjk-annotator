@@ -1,0 +1,30 @@
+{
+  "whole": [],
+  "local": [],
+  "changed": [
+    ["G", 57139, "superstiĉ", "<ruby>迷<rt class=\"XXS_S\">supe<br>rstiĉ</rt></ruby>", "<ruby>迷信<rt class=\"S_S\">superstiĉ</rt></ruby>"],
+    ["G", 57140, "SUPERSTIĈ", "<ruby>迷<rt class=\"XXS_S\">SUPER<br>STIĈ</rt></ruby>", "<ruby>迷信<rt class=\"XS_S\">SUPERSTIĈ</rt></ruby>"],
+    ["G", 57141, "Superstiĉ", "<ruby>迷<rt class=\"XXS_S\">Supe<br>rstiĉ</rt></ruby>", "<ruby>迷信<rt class=\"S_S\">Superstiĉ</rt></ruby>"],
+    ["G", 148089, "zelotojn", "<ruby>迷ᶻ<rt class=\"M_M\">zelot</rt></ruby>ojn", "<ruby>迷<rt class=\"S_S\">zelot</rt></ruby>ojn"],
+    ["G", 148090, "ZELOTOJN", "<ruby>迷ᶻ<rt class=\"XS_S\">ZELOT</rt></ruby>OJN", "<ruby>迷<rt class=\"XXS_S\">ZEL<br>OT</rt></ruby>OJN"],
+    ["G", 148091, "Zelotojn", "<ruby>迷ᶻ<rt class=\"M_M\">Zelot</rt></ruby>ojn", "<ruby>迷<rt class=\"S_S\">Zelot</rt></ruby>ojn"],
+    ["G", 286336, "zeloton", "<ruby>迷ᶻ<rt class=\"M_M\">zelot</rt></ruby>on", "<ruby>迷<rt class=\"S_S\">zelot</rt></ruby>on"],
+    ["G", 286337, "ZELOTON", "<ruby>迷ᶻ<rt class=\"XS_S\">ZELOT</rt></ruby>ON", "<ruby>迷<rt class=\"XXS_S\">ZEL<br>OT</rt></ruby>ON"],
+    ["G", 286338, "Zeloton", "<ruby>迷ᶻ<rt class=\"M_M\">Zelot</rt></ruby>on", "<ruby>迷<rt class=\"S_S\">Zelot</rt></ruby>on"],
+    ["G", 286339, "zelotoj", "<ruby>迷ᶻ<rt class=\"M_M\">zelot</rt></ruby>oj", "<ruby>迷<rt class=\"S_S\">zelot</rt></ruby>oj"],
+    ["G", 286340, "ZELOTOJ", "<ruby>迷ᶻ<rt class=\"XS_S\">ZELOT</rt></ruby>OJ", "<ruby>迷<rt class=\"XXS_S\">ZEL<br>OT</rt></ruby>OJ"],
+    ["G", 286341, "Zelotoj", "<ruby>迷ᶻ<rt class=\"M_M\">Zelot</rt></ruby>oj", "<ruby>迷<rt class=\"S_S\">Zelot</rt></ruby>oj"],
+    ["G", 413935, "zeloto", "<ruby>迷ᶻ<rt class=\"M_M\">zelot</rt></ruby>o", "<ruby>迷<rt class=\"S_S\">zelot</rt></ruby>o"],
+    ["G", 413936, "ZELOTO", "<ruby>迷ᶻ<rt class=\"XS_S\">ZELOT</rt></ruby>O", "<ruby>迷<rt class=\"XXS_S\">ZEL<br>OT</rt></ruby>O"],
+    ["G", 413937, "Zeloto", "<ruby>迷ᶻ<rt class=\"M_M\">Zelot</rt></ruby>o", "<ruby>迷<rt class=\"S_S\">Zelot</rt></ruby>o"],
+    ["G", 461854, "zelot", "<ruby>迷ᶻ<rt class=\"M_M\">zelot</rt></ruby>", "<ruby>迷<rt class=\"S_S\">zelot</rt></ruby>"],
+    ["G", 461855, "ZELOT", "<ruby>迷ᶻ<rt class=\"XS_S\">ZELOT</rt></ruby>", "<ruby>迷<rt class=\"XXS_S\">ZEL<br>OT</rt></ruby>"],
+    ["G", 461856, "Zelot", "<ruby>迷ᶻ<rt class=\"M_M\">Zelot</rt></ruby>", "<ruby>迷<rt class=\"S_S\">Zelot</rt></ruby>"],
+    ["L", 4539, "superstiĉ", "<ruby>迷<rt class=\"XXS_S\">supe<br>rstiĉ</rt></ruby>", "<ruby>迷信<rt class=\"S_S\">superstiĉ</rt></ruby>"],
+    ["L", 4540, "SUPERSTIĈ", "<ruby>迷<rt class=\"XXS_S\">SUPER<br>STIĈ</rt></ruby>", "<ruby>迷信<rt class=\"XS_S\">SUPERSTIĈ</rt></ruby>"],
+    ["L", 4541, "Superstiĉ", "<ruby>迷<rt class=\"XXS_S\">Supe<br>rstiĉ</rt></ruby>", "<ruby>迷信<rt class=\"S_S\">Superstiĉ</rt></ruby>"],
+    ["L", 23279, "zelot", "<ruby>迷ᶻ<rt class=\"M_M\">zelot</rt></ruby>", "<ruby>迷<rt class=\"S_S\">zelot</rt></ruby>"],
+    ["L", 23280, "ZELOT", "<ruby>迷ᶻ<rt class=\"XS_S\">ZELOT</rt></ruby>", "<ruby>迷<rt class=\"XXS_S\">ZEL<br>OT</rt></ruby>"],
+    ["L", 23281, "Zelot", "<ruby>迷ᶻ<rt class=\"M_M\">Zelot</rt></ruby>", "<ruby>迷<rt class=\"S_S\">Zelot</rt></ruby>"]
+  ]
+}
