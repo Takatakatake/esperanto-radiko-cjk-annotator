@@ -2398,6 +2398,63 @@ def _reading_spans(text, format_type):
     return results
 
 
+# Ordinary, unmarked glosses only. Keep the educational kanji splits,
+# explicit boundaries, other inflections and the fixed edition unchanged.
+_KYOTO_NOTE_WORD = re.compile(
+    # Also allow the attested hyphenated adjective post-sendependiĝan.
+    r"(?:(?<![\w@%'’‐‑-])|(?<=(?<![\w@%'’‐‑-])post-)(?=sendependiĝan))"
+    r"(sendepend(?:a[jn]?|e|ec(?:an?|on?)|iĝ(?:an|is|o))|"
+    r"direktivoj|kolektivo|objektivaj?|organiziĝi|kunorganizis|organizanto|recitu)"
+    r"(?![\w@%'’‐‑-])", re.I)
+_KYOTO_NOTE_PARTS = {
+    'direktivoj': (('direktiv', '指令'),),
+    'kolektivo': (('kolektiv', '集体'),),
+    'kunorganizis': (('kun', '一起'), ('organiz', '主办'), ('is', '过去式')),
+    'objektiva': (('objektiv', '客观'),),
+    'objektivaj': (('objektiv', '客观'),),
+    'organizanto': (('organiz', '主办'), ('ant', '现分词')),
+    'organiziĝi': (('organiz', '组织'), ('iĝ', '变成')),
+    'recitu': (('recit', '背诵'),),
+    'sendependa': (('sen', '没有'), ('depend', '依赖')),
+    'sendependaj': (('sen', '没有'), ('depend', '依赖')),
+    'sendependan': (('sen', '没有'), ('depend', '依赖')),
+    'sendepende': (('sen', '没有'), ('depend', '依赖')),
+    'sendependeca': (('sen', '没有'), ('depend', '依赖'), ('ec', '性质')),
+    'sendependecan': (('sen', '没有'), ('depend', '依赖'), ('ec', '性质')),
+    'sendependeco': (('sen', '没有'), ('depend', '依赖'), ('ec', '性质')),
+    'sendependecon': (('sen', '没有'), ('depend', '依赖'), ('ec', '性质')),
+    'sendependiĝan': (('sen', '没有'), ('depend', '依赖'), ('iĝ', '变成')),
+    'sendependiĝis': (('sen', '没有'), ('depend', '依赖'), ('iĝ', '变成'), ('is', '过去式')),
+    'sendependiĝo': (('sen', '没有'), ('depend', '依赖'), ('iĝ', '变成')),
+}
+
+
+def _kyoto_note_spans(text, format_type):
+    results = {}
+    if format_type != 'HTML格式_Ruby文字_大小调整':
+        return results
+    for mark in _KYOTO_NOTE_WORD.finditer(text):
+        word = mark[1]
+        if not (word.islower() or word.istitle() or word.isupper()):
+            continue
+        key = word.lower()
+        if key == 'recitu':
+            # A sentence from memory, not a general instruction to cite again.
+            left = text[max(0, mark.start() - 64):mark.start()]
+            right = text[mark.end():mark.end() + 48]
+            if not (re.search(r'\bokulojn[ \t]+kaj[ \t]+$', left, re.I)
+                    and re.match(r'[ \t]+unu[ \t]+frazon\b', right, re.I)):
+                continue
+        fmt, widths = _brief_ruby_formatter()
+        pos, chunks = 0, []
+        for part, note in _KYOTO_NOTE_PARTS[key]:
+            end = pos + len(part)
+            chunks.append(fmt(word[pos:end], note, format_type, widths))
+            pos = end
+        results[mark] = ''.join(chunks) + word[pos:]
+    return results
+
+
 # Spellings stay separate from the reading of these unmarked occurrences.
 # A marked re+cit or kred+it remains under the caller's control.
 _KYOTO_CARD_OR_READING = re.compile(
@@ -3268,6 +3325,7 @@ def _protect_input_regions(text, skip_tokens, local_tokens, local_rules,
     if reviewed_local_decompositions and assignment_edition == 'current':
         readings = _kyoto_sense_spans(text, format_type)
         readings.update(_card_and_reading_spans(text, format_type))
+        readings.update(_kyoto_note_spans(text, format_type))
         readings.update(_reading_spans(text, format_type))
         if readings:
             occupied = {m.start() for m in normal_matches}

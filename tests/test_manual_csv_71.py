@@ -72,6 +72,11 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'tetragoni': ('草ᵀᴳ', '四ᵀᴬ角ᴳ'),
+    'zantoksil': ('木ᶻᴺ', '黄木ᴷ'),
+    'santal': ('木ˢᴬᴺ', '木ˢᵀ'),
+    'kalitrik': ('草ᴷᴬᴸᴵ', '草ᴷᴷ'),
+    'krokiz': ('草ᴷᴷ', '草ᴷᶻ'),
     'superstiĉ': ('迷', '迷信'),
     'zelot': ('迷ᶻ', '迷'),
     'fenikur': ('鸟ᶠᴺ', '红尾'),
@@ -231,7 +236,7 @@ LATER_CURRENT_ASSIGNMENTS = {
     'kuruk': ('鸟ᴷᵁ', '鸟ᴷᴿ'),
     'mirabil': ('草ᴹᴵ', '草ᴹᴸ'),
     'miristik': ('木ᴹᴵ', '木ᴹᵀ'),
-    'mangostan': ('木ᴹᵀ', '木ᴹᴬᴺ'),
+    'mangostan': ('木ᴹᵀ', '木ᴹˢ'),
     'pirakant': ('木ᴾᴬ', '火ᴾ刺ᴬ'),
     'pilokarp': ('木ᴾᴷ', '木ᴾᴿ'),
     'pronel': ('鸟ᴾᴺ', '鸟ᴾᴿ'),

@@ -52,6 +52,26 @@ class VenGenerationTests(unittest.TestCase):
         for relative, expected in BEFORE.items():
             path = ROOT / relative; raw = path.read_bytes()
             payload = json.loads(gzip.decompress(raw) if relative.endswith('.gz') else raw)
+            # Reverse the six plant labels of 2026-12-30 in the current files
+            # only. All three languages share the same 118 changed ruby rows.
+            if not relative.endswith('.gz'):
+                updates = json.loads((ROOT / 'tests/fixtures/pre_tet6_20261230_values.json').read_bytes())
+                self.assertEqual(len(updates["whole"]), 0)
+                self.assertEqual(len(updates["local"]), 0)
+                for group, added in ((GLOBAL, list(enumerate(updates["whole"]))), (LOCAL, updates["local"])):
+                    for i, row in reversed(added):
+                        if '純粋置換' in relative:
+                            row[1] = strip(row[1])
+                        self.assertEqual(payload[group].pop(i), row, relative)
+                updates = updates["changed"]
+                self.assertEqual(len(updates), 118)
+                for group, pos, spelling, prior, current in updates:
+                    row = payload[{'G': GLOBAL, 'L': LOCAL}[group]][pos]
+                    self.assertNotIn(spelling, FORMS)
+                    if '純粋置換' in relative:
+                        prior, current = strip(prior), strip(current)
+                    self.assertEqual(row[:2], [spelling, current], (relative, group, pos))
+                    row[1] = prior
             # Reverse the two labels of 2026-12-30 in the current files
             # only. All three languages share the same 24 changed ruby rows.
             if not relative.endswith('.gz'):

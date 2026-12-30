@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "version": "tet6-20261230",
+  "assignments": {
+    "tetragoni": {
+      "before": "草ᵀᴳ",
+      "after": "四ᵀᴬ角ᴳ"
+    },
+    "zantoksil": {
+      "before": "木ᶻᴺ",
+      "after": "黄木ᴷ"
+    },
+    "mangostan": {
+      "before": "木ᴹᴬᴺ",
+      "after": "木ᴹˢ"
+    },
+    "santal": {
+      "before": "木ˢᴬᴺ",
+      "after": "木ˢᵀ"
+    },
+    "kalitrik": {
+      "before": "草ᴷᴬᴸᴵ",
+      "after": "草ᴷᴷ"
+    },
+    "krokiz": {
+      "before": "草ᴷᴷ",
+      "after": "草ᴷᶻ"
+    }
+  }
+}
