@@ -836,6 +836,13 @@ _COMPONENT_SYMBOLS = {
     "papilomoz": ((7, "乳头瘤ᴼᴹ"), (2, "症ᴼ")),
 }
 _COMPONENT_GLOSSES = {
+    "ferocian": [[8, "亚铁氰酸盐"]],
+    "ganglion": [[8, "淋巴结"]],
+    "induktanc": [[9, "电感"]],
+    "kapacitanc": [[10, "电容"]],
+    "rezistanc": [[9, "电阻"]],
+    "signifikanc": [[11, "显著性"]],
+    "varianc": [[7, "方差"]],
     "abiogenez": [[1, ""], [3, "生命"], [5, "发生"]],
     "sialogen": [[4, "唾液"], [1, ""], [3, "生成"]],
     "kardiograf": [[5, "心脏"], [1, ""], [4, "书写"]],
@@ -1804,6 +1811,8 @@ _NOUN_HAN_PARTS = {
 _NOUN_PARADIGMS.update({
     'birg': (('birg',), 'ajn', 'ajn'),
     'kamemor': (('kamemor',), 'ojn', 'ojn'),
+    # Prevent me + lampir (firefly) for the plural accusative of melampiro.
+    'melampir': (('melampir',), 'ojn', 'ojn'),
     'gibon': (('gibon',), 'an aj ajn en', 'an aj ajn en'),
 })
 _NOUN_ORDINARY = {

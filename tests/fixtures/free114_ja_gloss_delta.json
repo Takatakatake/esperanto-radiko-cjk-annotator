@@ -1,0 +1,58 @@
+{
+  "global_rows": [],
+  "explicit": [
+    [
+      "biont",
+      "<ruby>biont<rt class=\"L_L\">生物体</rt></ruby>",
+      "@94000000@"
+    ],
+    [
+      "BIONT",
+      "<ruby>BIONT<rt class=\"XXL_L\">生物体</rt></ruby>",
+      "@94000001@"
+    ],
+    [
+      "Biont",
+      "<ruby>Biont<rt class=\"L_L\">生物体</rt></ruby>",
+      "@94000002@"
+    ]
+  ],
+  "changed_rows": [
+    [
+      [
+        "bi",
+        "<ruby>bi<rt class=\"XL_L\">二</rt></ruby>",
+        "@70741@"
+      ],
+      [
+        "bi",
+        "<ruby>bi<rt class=\"XXS_S\">生・<br>二</rt></ruby>",
+        "@70741@"
+      ]
+    ],
+    [
+      [
+        "BI",
+        "<ruby>BI<rt class=\"XXL_L\">二</rt></ruby>",
+        "@70742@"
+      ],
+      [
+        "BI",
+        "<ruby>BI<rt class=\"XXS_S\">生・<br>二</rt></ruby>",
+        "@70742@"
+      ]
+    ],
+    [
+      [
+        "Bi",
+        "<ruby>Bi<rt class=\"XXL_L\">二</rt></ruby>",
+        "@70743@"
+      ],
+      [
+        "Bi",
+        "<ruby>Bi<rt class=\"XXS_S\">生・<br>二</rt></ruby>",
+        "@70743@"
+      ]
+    ]
+  ]
+}

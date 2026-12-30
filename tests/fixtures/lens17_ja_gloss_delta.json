@@ -1,0 +1,141 @@
+{
+  "global_rows": [],
+  "explicit": [
+    [
+      "mikroskopi",
+      "<ruby>mikroskopi<rt class=\"XXL_L\">顕微鏡検査</rt></ruby>",
+      "@92000015@"
+    ],
+    [
+      "MIKROSKOPI",
+      "<ruby>MIKROSKOPI<rt class=\"XXL_L\">顕微鏡検査</rt></ruby>",
+      "@92000016@"
+    ],
+    [
+      "Mikroskopi",
+      "<ruby>Mikroskopi<rt class=\"XXL_L\">顕微鏡検査</rt></ruby>",
+      "@92000017@"
+    ],
+    [
+      "stereofoni",
+      "<ruby>stereofoni<rt class=\"XXL_L\">立体音響</rt></ruby>",
+      "@92000000@"
+    ],
+    [
+      "STEREOFONI",
+      "<ruby>STEREOFONI<rt class=\"XXL_L\">立体音響</rt></ruby>",
+      "@92000001@"
+    ],
+    [
+      "Stereofoni",
+      "<ruby>Stereofoni<rt class=\"XXL_L\">立体音響</rt></ruby>",
+      "@92000002@"
+    ],
+    [
+      "stereofon",
+      "<ruby>stereofon<rt class=\"XXL_L\">立体音</rt></ruby>",
+      "@92000003@"
+    ],
+    [
+      "STEREOFON",
+      "<ruby>STEREOFON<rt class=\"XXL_L\">立体音</rt></ruby>",
+      "@92000004@"
+    ],
+    [
+      "Stereofon",
+      "<ruby>Stereofon<rt class=\"XXL_L\">立体音</rt></ruby>",
+      "@92000005@"
+    ],
+    [
+      "endoskopi",
+      "<ruby>endoskopi<rt class=\"XXL_L\">内視鏡検査</rt></ruby>",
+      "@92000012@"
+    ],
+    [
+      "ENDOSKOPI",
+      "<ruby>ENDOSKOPI<rt class=\"XXL_L\">内視鏡検査</rt></ruby>",
+      "@92000013@"
+    ],
+    [
+      "Endoskopi",
+      "<ruby>Endoskopi<rt class=\"XXL_L\">内視鏡検査</rt></ruby>",
+      "@92000014@"
+    ],
+    [
+      "endoskop",
+      "<ruby>endoskop<rt class=\"XXL_L\">内視鏡</rt></ruby>",
+      "@92000018@"
+    ],
+    [
+      "ENDOSKOP",
+      "<ruby>ENDOSKOP<rt class=\"XXL_L\">内視鏡</rt></ruby>",
+      "@92000019@"
+    ],
+    [
+      "Endoskop",
+      "<ruby>Endoskop<rt class=\"XXL_L\">内視鏡</rt></ruby>",
+      "@92000020@"
+    ],
+    [
+      "radiofoni",
+      "<ruby>radiofoni<rt class=\"L_L\">ラジオ放送</rt></ruby>",
+      "@92000006@"
+    ],
+    [
+      "RADIOFONI",
+      "<ruby>RADIOFONI<rt class=\"XXL_L\">ラジオ放送</rt></ruby>",
+      "@92000007@"
+    ],
+    [
+      "Radiofoni",
+      "<ruby>Radiofoni<rt class=\"XL_L\">ラジオ放送</rt></ruby>",
+      "@92000008@"
+    ],
+    [
+      "radiofon",
+      "<ruby>radiofon<rt class=\"XXL_L\">無線音声</rt></ruby>",
+      "@92000009@"
+    ],
+    [
+      "RADIOFON",
+      "<ruby>RADIOFON<rt class=\"XXL_L\">無線音声</rt></ruby>",
+      "@92000010@"
+    ],
+    [
+      "Radiofon",
+      "<ruby>Radiofon<rt class=\"XXL_L\">無線音声</rt></ruby>",
+      "@92000011@"
+    ],
+    [
+      "otoskopi",
+      "<ruby>otoskopi<rt class=\"XXL_L\">耳鏡検査</rt></ruby>",
+      "@92000021@"
+    ],
+    [
+      "OTOSKOPI",
+      "<ruby>OTOSKOPI<rt class=\"XXL_L\">耳鏡検査</rt></ruby>",
+      "@92000022@"
+    ],
+    [
+      "Otoskopi",
+      "<ruby>Otoskopi<rt class=\"XXL_L\">耳鏡検査</rt></ruby>",
+      "@92000023@"
+    ],
+    [
+      "otoskop",
+      "<ruby>otoskop<rt class=\"XXL_L\">耳鏡</rt></ruby>",
+      "@92000024@"
+    ],
+    [
+      "OTOSKOP",
+      "<ruby>OTOSKOP<rt class=\"XXL_L\">耳鏡</rt></ruby>",
+      "@92000025@"
+    ],
+    [
+      "Otoskop",
+      "<ruby>Otoskop<rt class=\"XXL_L\">耳鏡</rt></ruby>",
+      "@92000026@"
+    ]
+  ],
+  "changed_rows": []
+}
