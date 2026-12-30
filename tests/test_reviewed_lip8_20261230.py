@@ -59,16 +59,18 @@ class ComponentTests(unittest.TestCase):
 
     def test_component_identifiers_and_current_readings(self):
         self.assertEqual(APPROVED, {'hipurid': '马ᴴ尾', 'pirakant': '火ᴾ刺ᴬ', 'lipoliz': '脂ᴸᴵ解ᴸ', 'lipoprotein': '脂ᴸᴵ蛋白', 'lipom': '脂ᴸᴵ瘤', 'kardiografi': '心ᴷᴰ记ᴳi', 'lingvistik': '语学ᴵ', 'interlingvistik': '间语学ᴵ'})
+        # Later medical om approval supersedes just the final component.
+        latest = dict(APPROVED, lipom="脂ᴸᴵ瘤ᴼᴹ")
         expected = {
             "mikrostrukturo": "微构o", "reeniri": "再内往i", "deeksteraj": "从外ᴱaj",
             "iuspeca": "某u种ˢᴾa", "taoismo": "道ᵀ主义o", "reeniris": "再内往is",
             "%reeniri%": "reeniri", "elektrokardiografio": "电o心ᴷᴰo记ᴳio",
             "lipo": "唇o", "@lip@o": "唇o", "graso": "脂o",
             "lipazo": "脂ᴸᴵazo", "@lipaz@o": "脂ᴸᴵazo", "@lipazo@": "脂ᴸᴵazo",
-            "fosfolipazo": "磷ᶠᴼ脂ᴸᴵazo", "@rinkocefaloj@": "嘴o头ᶜoj",
-            "@sialore@o": "唾oreo", "@sial@o": "硅铝o", "@Mi amas vin.@": "我 堆 酒.",
+            "fosfolipazo": "磷ᶠᴼ脂ᴸᴵazo", "@rinkocefaloj@": "嘴ᴿo头ᶜoj",
+            "@sialore@o": "唾ˢᴵoreo", "@sial@o": "硅铝o", "@Mi amas vin.@": "我 堆 酒.",
         }
-        for stem, label in APPROVED.items():
+        for stem, label in latest.items():
             word = stem + "o"
             expected["@" + stem + "@"] = label
             expected["@" + stem + "@o"] = label + "o"
@@ -81,7 +83,7 @@ class ComponentTests(unittest.TestCase):
             path = app / "app_data" / "世界语词根-汉字对应列表_参照2新割当_7791.csv"
             with path.open(encoding="utf-8-sig") as source:
                 table = dict(csv.reader(source))
-            self.assertEqual({r: table[r] for r in APPROVED}, APPROVED)
+            self.assertEqual({r: table[r] for r in latest}, latest)
             result = convert(app, load_runtime(app), expected, PURE)
             for word, reading in expected.items():
                 self.assertEqual(result[word], reading, (lang, word))

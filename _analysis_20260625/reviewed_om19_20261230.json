@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "version": "om19-20261230",
+  "assignments": {
+    "ornitorink": {
+      "before": "鸟ᴼ嘴",
+      "after": "鸟ᴼ嘴ᴿ"
+    },
+    "sialogen": {
+      "before": "唾生ᴳ",
+      "after": "唾ˢᴵ生ᴳ"
+    },
+    "endosmoz": {
+      "before": "内渗",
+      "after": "内ᴱᴰ渗"
+    },
+    "citrat": {
+      "before": "柑盐ᴬ",
+      "after": "柑ᶜᴵ盐ᴬ"
+    },
+    "eŭroparlament": {
+      "before": "欧议",
+      "after": "欧议会"
+    },
+    "adenom": {
+      "before": "腺ᴬ瘤",
+      "after": "腺ᴬ瘤ᴼᴹ"
+    },
+    "angiom": {
+      "before": "脉ᴬᴺ瘤",
+      "after": "脉ᴬᴺ瘤ᴼᴹ"
+    },
+    "epiteliom": {
+      "before": "上皮瘤",
+      "after": "上皮瘤ᴼᴹ"
+    },
+    "fibrom": {
+      "before": "纤瘤",
+      "after": "纤瘤ᴼᴹ"
+    },
+    "granulom": {
+      "before": "粒ᴳᴺ瘤",
+      "after": "粒ᴳᴺ瘤ᴼᴹ"
+    },
+    "kondrom": {
+      "before": "软骨ᴷᴺ瘤",
+      "after": "软骨ᴷᴺ瘤ᴼᴹ"
+    },
+    "lipom": {
+      "before": "脂ᴸᴵ瘤",
+      "after": "脂ᴸᴵ瘤ᴼᴹ"
+    },
+    "melanom": {
+      "before": "黑ᴹ瘤",
+      "after": "黑ᴹ瘤ᴼᴹ"
+    },
+    "miom": {
+      "before": "肌瘤",
+      "after": "肌瘤ᴼᴹ"
+    },
+    "neŭrom": {
+      "before": "神经ᴺᵁ̆瘤",
+      "after": "神经ᴺᵁ̆瘤ᴼᴹ"
+    },
+    "ostom": {
+      "before": "骨瘤",
+      "after": "骨瘤ᴼᴹ"
+    },
+    "papilom": {
+      "before": "乳头瘤",
+      "after": "乳头瘤ᴼᴹ"
+    },
+    "teratom": {
+      "before": "畸瘤",
+      "after": "畸瘤ᴼᴹ"
+    },
+    "provincialism": {
+      "before": "省主义",
+      "after": "省ᴾ主义"
+    }
+  }
+}

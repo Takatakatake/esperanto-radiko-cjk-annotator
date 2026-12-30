@@ -830,15 +830,30 @@ def _marked_numeric_glosses(text, matches, global_rules):
 
 # Match a complete marked stem, optionally with its ending. Do not
 # reinterpret phrases or adjacent, separately marked constituents.
-_COMPONENT_MARK = re.compile(
-    r"(fosfolipaz|lipaz|rinkocefal|sialore|sialogen|kardiograf|vaginism)([ao]j?n?|en?)?", re.I)
+# Whole marked roots only. Adjacent @citr@@at@ and @fibr@@om@
+# still request two independent roots, with their own senses.
 _COMPONENT_SYMBOLS = {
     "lipaz": ((3, "脂ᴸᴵ"), (2, "")),
     "fosfolipaz": ((5, "磷ᶠᴼ"), (3, "脂ᴸᴵ"), (2, "")),
-    "rinkocefal": ((4, "嘴"), (1, ""), (5, "头ᶜ")),
-    "sialore": ((4, "唾"), (3, "")),
+    "rinkocefal": ((4, "嘴ᴿ"), (1, ""), (5, "头ᶜ")),
+    "sialore": ((4, "唾ˢᴵ"), (3, "")),
+    "citral": ((4, "柑ᶜᴵ"), (2, "")),
+    "hemolizin": ((4, "血ᴴ"), (3, "解ᴸ"), (2, "")),
+    "ortognat": ((3, "直"), (1, ""), (4, "")),
+    "granulomoz": ((8, "粒ᴳᴺ瘤ᴼᴹ"), (2, "症ᴼ")),
+    "papilomoz": ((7, "乳头瘤ᴼᴹ"), (2, "症ᴼ")),
 }
-_COMPONENT_GLOSSES = {"sialogen": [[4, "침"], [1, ""], [3, "생성"]], "kardiograf": [[5, "심장"], [1, ""], [4, "쓰다"]], "vaginism": [[8, "질경련"]]}
+_COMPONENT_GLOSSES = {
+    "sialogen": [[4, "침"], [1, ""], [3, "생성"]],
+    "kardiograf": [[5, "심장"], [1, ""], [4, "쓰다"]],
+    "vaginism": [[8, "질경련"]],
+    "citrat": [[6, "시트르산염"]],
+    "fibrom": [[4, "섬유"], [2, "종"]],
+    "provincialism": [[13, "지방 사투리"]],
+    "hemolizin": [[9, "용혈소"]],
+}
+_COMPONENT_MARK = re.compile(
+    "(" + "|".join(dict.fromkeys((*_COMPONENT_SYMBOLS, *_COMPONENT_GLOSSES))) + r")([ao]j?n?|en?)?", re.I)
 
 
 def _marked_component_readings(matches, format_type):
@@ -2210,6 +2225,8 @@ _KYOTO_SENSES = {
 # for reen, uj, cikl, or any isolated root. The @ and % regions have
 # already been captured. A second copy of the same word may differ.
 _READING_PARTS = {
+    'hemolizin': ((9, '용혈소', ''),),
+    'vaginism': ((8, '질경련', ''),),
     'mikrostruktur': ((5, '미세', '微'), (8, '구조', '构')),
     'deekster': ((2, '~부터', '从'), (6, '…의 바깥에', '外ᴱ')),
     'iuspec': ((2, '어떤', '某u'), (4, '종류', '种ˢᴾ')),
@@ -2228,9 +2245,23 @@ _READING_NOTES = {
     "rice": "쌀·밥",
     "version": "판"
 }
+# Complete adjectival accusatives only. Use the ordinary nominative
+# split, keeping the final an / ajn outside of the ruby.
+_MEDICAL_NOTES = {
+    "fibrom": ((4, "섬유", ""), (2, "종", "")),
+    "lipom": ((5, "지방종", ""),),
+    "miom": ((4, "근종", ""),),
+    "ostom": ((5, "골종", ""),),
+}
+_MEDICAL_SYMBOLS = {
+    "fibrom": ((4, "", "纤"), (2, "", "瘤ᴼᴹ")),
+    "lipom": ((3, "", "脂ᴸᴵ"), (2, "", "瘤ᴼᴹ")),
+    "miom": ((2, "", "肌"), (2, "", "瘤ᴼᴹ")),
+}
 _READING_COMPOUND = re.compile(
     r"(?<![\w@%'’‐‑-])((mikrostruktur|taoism|motorcikl|ĥinuj|katalunlingvuj)oj?n?"
-    r"|(deekster|iuspec)aj?n?|(reenir)(?:i|[aiou]s|u|oj?n?))(?![\w@%'’‐‑-])", re.I)
+    r"|(deekster|iuspec)aj?n?|(reenir)(?:i|[aiou]s|u|oj?n?)"
+    r"|(hemolizin|vaginism)(?:[oa]j?n?|en?)|(fibrom|lipom)ajn|(miom)aj?n|(ostom)an)(?![\w@%'’‐‑-])", re.I)
 _READING_CONTEXT = re.compile(
     r"(?<![\w@%'’])((organ|magazen|plum|kanal|riz|versi)([oa]j?n?|en?))(?![\w@%'’‐‑-])", re.I)
 
@@ -2311,7 +2342,13 @@ def _reading_spans(text, format_type):
         word = m[1]
         if not (word.islower() or word.istitle() or word.isupper()):
             continue
-        parts = _READING_PARTS[(m[2] or m[3] or m[4]).lower()]
+        medical = m[6] or m[7] or m[8]
+        if medical:
+            parts = (_MEDICAL_NOTES if gloss else _MEDICAL_SYMBOLS).get(medical.lower())
+            if not parts:  # ostoman already uses the correct kanji.
+                continue
+        else:
+            parts = _READING_PARTS[(m[2] or m[3] or m[4] or m[5]).lower()]
         if not parts[0][1 if gloss else 2]:
             continue
         chunks = []
