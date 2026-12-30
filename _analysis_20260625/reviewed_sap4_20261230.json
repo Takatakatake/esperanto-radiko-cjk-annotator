@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "version": "sap4-20261230",
+  "assignments": {
+    "sapind": {
+      "before": "木ˢᴰ",
+      "after": "皂树"
+    },
+    "ksifi": {
+      "before": "鱼ᴷˢ",
+      "after": "剑鱼"
+    },
+    "stratiot": {
+      "before": "草ˢᵀᴿ",
+      "after": "草ˢᴼ"
+    },
+    "strelici": {
+      "before": "草ˢᵀᴿᴱ",
+      "after": "草ˢᵀᴿ"
+    }
+  }
+}

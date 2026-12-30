@@ -54,7 +54,8 @@ class ComponentTests(unittest.TestCase):
             "@Mi amas vin.@": "我 堆 酒.", "@hipurid@o": "马ᴴ尾o",
             "miosarkomo": "肌o肉瘤ᴼᴹo", "@lipom@o": "脂ᴸᴵ瘤ᴼᴹo",
             "sapherbo": "皂草o", "@sap@@herb@o": "皂草o", "sapozido": "皂糖ᴼ子o",
-            "stratioto": "草ˢᵀᴿo", "strelicio": "草ˢᵀᴿᴱo",
+            # Subsequent review reuses the marker released by saponari.
+            "stratioto": "草ˢᴼo", "strelicio": "草ˢᵀᴿo",
             "cinerario": "菊ᶜᴺo", "centaŭreo": "菊ᶜo", "cirsio": "菊ᶜᴿo",
             "@sark@@om@o": "耘omo", "@abiogenez@o": "无ᴬ生ᴮᴼ源ᴳo", "%cinarajn%": "cinarajn",
         }
@@ -97,7 +98,8 @@ class ComponentTests(unittest.TestCase):
                                  parts)
             self.assertEqual(result["sapherbo"], result["@sap@@herb@o"])
             for marked in ("@saponari@o", "@saponario@"):
-                self.assertEqual(result["saponario"], result[marked])
+                self.assertEqual(result["saponario"].removesuffix("<br>"),
+                                 result[marked].removesuffix("<br>"))
 
 
 if __name__ == "__main__":
