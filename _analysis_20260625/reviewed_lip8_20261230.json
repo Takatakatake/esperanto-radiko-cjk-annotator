@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "version": "lip8-20261230",
+  "assignments": {
+    "hipurid": {
+      "before": "草ᴴᴾ",
+      "after": "马ᴴ尾"
+    },
+    "pirakant": {
+      "before": "木ᴾᴷ",
+      "after": "火ᴾ刺ᴬ"
+    },
+    "lipoliz": {
+      "before": "脂解ᴸ",
+      "after": "脂ᴸᴵ解ᴸ"
+    },
+    "lipoprotein": {
+      "before": "脂蛋白",
+      "after": "脂ᴸᴵ蛋白"
+    },
+    "lipom": {
+      "before": "脂瘤",
+      "after": "脂ᴸᴵ瘤"
+    },
+    "kardiografi": {
+      "before": "心记",
+      "after": "心ᴷᴰ记ᴳi"
+    },
+    "lingvistik": {
+      "before": "学ᴸᴺ",
+      "after": "语学ᴵ"
+    },
+    "interlingvistik": {
+      "before": "间学ᴸᴺ",
+      "after": "间语学ᴵ"
+    }
+  }
+}
