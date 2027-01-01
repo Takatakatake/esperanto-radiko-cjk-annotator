@@ -844,6 +844,7 @@ _COMPONENT_SYMBOLS = {
     "papilomoz": ((7, "乳头瘤ᴼᴹ"), (2, "症ᴼ")),
 }
 _COMPONENT_GLOSSES = {
+    "sporangi": [[8, "포자낭"]],
     "ferocian": [[8, "페로시안"]],
     "ganglion": [[8, "림프절"]],
     "induktanc": [[9, "인덕턴스"]],
