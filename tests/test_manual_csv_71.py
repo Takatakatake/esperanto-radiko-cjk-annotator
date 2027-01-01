@@ -72,6 +72,9 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'interpol': ('插ᴵᵀ', '间插ᴾ'),
+    'filantrop': ('博爱者', '爱ᶠ人ᴬ'),
+    'filantropi': ('博爱', '爱ᶠ人ᴬi'),
     'graviol': ('果ᴳᴸ', '果ᴳᴿ'),
     'kladoni': ('菌ᴷᴰ', '菌ᴷᴸ'),
     'plasmopar': ('菌ᴾᴹ', '菌ᴾᴸ'),

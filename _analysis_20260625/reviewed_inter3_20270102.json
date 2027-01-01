@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "version": "inter3-20270102",
+  "assignments": {
+    "interpol": {
+      "before": "插ᴵᵀ",
+      "after": "间插ᴾ"
+    },
+    "filantrop": {
+      "before": "博爱者",
+      "after": "爱ᶠ人ᴬ"
+    },
+    "filantropi": {
+      "before": "博爱",
+      "after": "爱ᶠ人ᴬi"
+    }
+  }
+}
