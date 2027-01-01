@@ -577,6 +577,7 @@ from reviewed_mem6_20261230 import migrate_root_map as migrate_mem6_20261230_roo
 from reviewed_fen1_20261230 import migrate_root_map as migrate_fen1_20261230_roots, migrate_word_pairs as migrate_fen1_20261230_words
 from reviewed_mei2_20261230 import migrate_root_map as migrate_mei2_20261230_roots, migrate_word_pairs as migrate_mei2_20261230_words
 from reviewed_tet6_20261230 import migrate_root_map as migrate_tet6_20261230_roots, migrate_word_pairs as migrate_tet6_20261230_words
+from reviewed_flower8_20270101 import migrate_root_map as migrate_flower8_20270101_roots, migrate_word_pairs as migrate_flower8_20270101_words
 authority = migrate_kastane_four_20261128_roots(authority)
 authority = migrate_malus_four_20261128_roots(authority)
 authority = migrate_gosipi_legend_20261128_roots(authority)
@@ -670,6 +671,7 @@ authority = migrate_mem6_20261230_roots(authority)
 authority = migrate_fen1_20261230_roots(authority)
 authority = migrate_mei2_20261230_roots(authority)
 authority = migrate_tet6_20261230_roots(authority)
+authority = migrate_flower8_20270101_roots(authority)
 wk_new = migrate_kastane_four_20261128_words(wk_new)
 wk_new = migrate_malus_four_20261128_words(wk_new)
 wk_new = migrate_gosipi_legend_20261128_words(wk_new)
@@ -764,6 +766,7 @@ wk_new = migrate_mem6_20261230_words(wk_new)
 wk_new = migrate_fen1_20261230_words(wk_new)
 wk_new = migrate_mei2_20261230_words(wk_new)
 wk_new = migrate_tet6_20261230_words(wk_new)
+wk_new = migrate_flower8_20270101_words(wk_new)
 
 if WRITE:
     # 3) app_data CSV(3アプリ) + out/kanji_root.csv

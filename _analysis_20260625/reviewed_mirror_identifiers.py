@@ -8,6 +8,7 @@ from pathlib import Path
 from reviewed_anaerobi_manometr_20261219 import VALUES as ANAEROBI_MANOMETR_REVIEW
 from reviewed_bonvol_five_20261219 import VALUES as BONVOL_FIVE_REVIEW
 from reviewed_chemistry_ten_20261219 import VALUES as CHEMISTRY_TEN_REVIEW
+from reviewed_flower8_20270101 import VALUES as FLOWER8_20270101_REVIEW
 from reviewed_tet6_20261230 import VALUES as TET6_20261230_REVIEW
 from reviewed_mei2_20261230 import VALUES as MEI2_20261230_REVIEW
 from reviewed_fen1_20261230 import VALUES as FEN1_20261230_REVIEW
@@ -156,6 +157,7 @@ LATER_WHOLE_ROOT_DISPLAYS = {
     **{key: value["after"] for key, value in FEN1_20261230_REVIEW.items()},
     **{key: value["after"] for key, value in MEI2_20261230_REVIEW.items()},
     **{key: value["after"] for key, value in TET6_20261230_REVIEW.items()},
+    **{key: value["after"] for key, value in FLOWER8_20270101_REVIEW.items()},
 }
 
 def is_current_reviewed_value(root,value):

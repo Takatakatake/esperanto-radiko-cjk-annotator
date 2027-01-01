@@ -72,6 +72,14 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'graviol': ('果ᴳᴸ', '果ᴳᴿ'),
+    'kladoni': ('菌ᴷᴰ', '菌ᴷᴸ'),
+    'plasmopar': ('菌ᴾᴹ', '菌ᴾᴸ'),
+    'iksod': ('虫ᴵᴰ', '虫ᴵᴷ'),
+    'flebotom': ('虫ᶠᴮ', '虫ᶠᴸ'),
+    'eleagn': ('木ᴱᴬ', '木ᴱᴸ'),
+    'hemerokal': ('草ᴴᴱᴹ', '花ᴴ'),
+    'hemerokalid': ('草ᴴᴱᴹᴱ', '花ᴴᴰ'),
     'tetragoni': ('草ᵀᴳ', '四ᵀᴬ角ᴳ'),
     'zantoksil': ('木ᶻᴺ', '黄木ᴷ'),
     'santal': ('木ˢᴬᴺ', '木ˢᵀ'),
