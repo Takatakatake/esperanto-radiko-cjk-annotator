@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "version": "flower8-20270101",
+  "assignments": {
+    "graviol": {
+      "before": "果ᴳᴸ",
+      "after": "果ᴳᴿ"
+    },
+    "kladoni": {
+      "before": "菌ᴷᴰ",
+      "after": "菌ᴷᴸ"
+    },
+    "plasmopar": {
+      "before": "菌ᴾᴹ",
+      "after": "菌ᴾᴸ"
+    },
+    "iksod": {
+      "before": "虫ᴵᴰ",
+      "after": "虫ᴵᴷ"
+    },
+    "flebotom": {
+      "before": "虫ᶠᴮ",
+      "after": "虫ᶠᴸ"
+    },
+    "eleagn": {
+      "before": "木ᴱᴬ",
+      "after": "木ᴱᴸ"
+    },
+    "hemerokal": {
+      "before": "草ᴴᴱᴹ",
+      "after": "花ᴴ"
+    },
+    "hemerokalid": {
+      "before": "草ᴴᴱᴹᴱ",
+      "after": "花ᴴᴰ"
+    }
+  }
+}
