@@ -1,0 +1,15 @@
+{
+  "whole": [],
+  "local": [],
+  "changed": [
+    ["L", 1527, "filantropi", "<ruby>博爱<rt class=\"S_S\">filantropi</rt></ruby>", "<ruby>爱ᶠ人ᴬi<rt class=\"L_L\">filantropi</rt></ruby>"],
+    ["L", 1528, "FILANTROPI", "<ruby>博爱<rt class=\"XS_S\">FILANTROPI</rt></ruby>", "<ruby>爱ᶠ人ᴬi<rt class=\"S_S\">FILANTROPI</rt></ruby>"],
+    ["L", 1529, "Filantropi", "<ruby>博爱<rt class=\"S_S\">Filantropi</rt></ruby>", "<ruby>爱ᶠ人ᴬi<rt class=\"L_L\">Filantropi</rt></ruby>"],
+    ["L", 3003, "filantrop", "<ruby>博爱者<rt class=\"XL_L\">filantrop</rt></ruby>", "<ruby>爱ᶠ人ᴬ<rt class=\"L_L\">filantrop</rt></ruby>"],
+    ["L", 3004, "FILANTROP", "<ruby>博爱者<rt class=\"S_S\">FILANTROP</rt></ruby>", "<ruby>爱ᶠ人ᴬ<rt class=\"S_S\">FILANTROP</rt></ruby>"],
+    ["L", 3005, "Filantrop", "<ruby>博爱者<rt class=\"L_L\">Filantrop</rt></ruby>", "<ruby>爱ᶠ人ᴬ<rt class=\"L_L\">Filantrop</rt></ruby>"],
+    ["L", 6225, "interpol", "<ruby>插ᴵᵀ<rt class=\"S_S\">interpol</rt></ruby>", "<ruby>间插ᴾ<rt class=\"L_L\">interpol</rt></ruby>"],
+    ["L", 6226, "INTERPOL", "<ruby>插ᴵᵀ<rt class=\"XXS_S\">INTER<br>POL</rt></ruby>", "<ruby>间插ᴾ<rt class=\"S_S\">INTERPOL</rt></ruby>"],
+    ["L", 6227, "Interpol", "<ruby>插ᴵᵀ<rt class=\"S_S\">Interpol</rt></ruby>", "<ruby>间插ᴾ<rt class=\"L_L\">Interpol</rt></ruby>"]
+  ]
+}
