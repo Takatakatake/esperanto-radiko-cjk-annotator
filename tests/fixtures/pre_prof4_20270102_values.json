@@ -1,0 +1,27 @@
+{
+  "whole": [],
+  "local": [],
+  "changed": [
+    ["G", 4581, "vandegrafgenerator", "vandegraf<ruby>发电ᴳ<rt class=\"M_M\">generator</rt></ruby>", "vandegraf<ruby>生ᴳᴿ具ᴬ<rt class=\"XL_L\">generator</rt></ruby>"],
+    ["G", 4582, "VANDEGRAFGENERATOR", "VANDEGRAF<ruby>发电ᴳ<rt class=\"XS_S\">GENERATOR</rt></ruby>", "VANDEGRAF<ruby>生ᴳᴿ具ᴬ<rt class=\"S_S\">GENERATOR</rt></ruby>"],
+    ["G", 4583, "Vandegrafgenerator", "Vandegraf<ruby>发电ᴳ<rt class=\"M_M\">generator</rt></ruby>", "Vandegraf<ruby>生ᴳᴿ具ᴬ<rt class=\"XL_L\">generator</rt></ruby>"],
+    ["G", 25712, "profilaktik", "<ruby>防ᴾᴿ<rt class=\"S_S\">profilakt</rt></ruby><ruby>学ᴵ<rt class=\"XXL_L\">ik</rt></ruby>", "<ruby>防ᴾᶠ<rt class=\"S_S\">profilakt</rt></ruby><ruby>学ᴵ<rt class=\"XXL_L\">ik</rt></ruby>"],
+    ["G", 25713, "PROFILAKTIK", "<ruby>防ᴾᴿ<rt class=\"XS_S\">PROFILAKT</rt></ruby><ruby>学ᴵ<rt class=\"XXL_L\">IK</rt></ruby>", "<ruby>防ᴾᶠ<rt class=\"XXS_S\">PROFI<br>LAKT</rt></ruby><ruby>学ᴵ<rt class=\"XXL_L\">IK</rt></ruby>"],
+    ["G", 25714, "Profilaktik", "<ruby>防ᴾᴿ<rt class=\"S_S\">Profilakt</rt></ruby><ruby>学ᴵ<rt class=\"XXL_L\">ik</rt></ruby>", "<ruby>防ᴾᶠ<rt class=\"S_S\">Profilakt</rt></ruby><ruby>学ᴵ<rt class=\"XXL_L\">ik</rt></ruby>"],
+    ["G", 62233, "profilakt", "<ruby>防ᴾᴿ<rt class=\"S_S\">profilakt</rt></ruby>", "<ruby>防ᴾᶠ<rt class=\"S_S\">profilakt</rt></ruby>"],
+    ["G", 62234, "PROFILAKT", "<ruby>防ᴾᴿ<rt class=\"XS_S\">PROFILAKT</rt></ruby>", "<ruby>防ᴾᶠ<rt class=\"XXS_S\">PROFI<br>LAKT</rt></ruby>"],
+    ["G", 62235, "Profilakt", "<ruby>防ᴾᴿ<rt class=\"S_S\">Profilakt</rt></ruby>", "<ruby>防ᴾᶠ<rt class=\"S_S\">Profilakt</rt></ruby>"],
+    ["L", 1047, "profilaktik", "<ruby>防ᴾᶠ<rt class=\"XS_S\">profilaktik</rt></ruby>", "<ruby>防ᴾᶠ学ᴵ<rt class=\"M_M\">profilaktik</rt></ruby>"],
+    ["L", 1048, "PROFILAKTIK", "<ruby>防ᴾᶠ<rt class=\"XXS_S\">PROFIL<br>AKTIK</rt></ruby>", "<ruby>防ᴾᶠ学ᴵ<rt class=\"XS_S\">PROFILAKTIK</rt></ruby>"],
+    ["L", 1049, "Profilaktik", "<ruby>防ᴾᶠ<rt class=\"XS_S\">Profilaktik</rt></ruby>", "<ruby>防ᴾᶠ学ᴵ<rt class=\"M_M\">Profilaktik</rt></ruby>"],
+    ["L", 3096, "generator", "<ruby>发电ᴳ<rt class=\"M_M\">generator</rt></ruby>", "<ruby>生ᴳᴿ具ᴬ<rt class=\"XL_L\">generator</rt></ruby>"],
+    ["L", 3097, "GENERATOR", "<ruby>发电ᴳ<rt class=\"XS_S\">GENERATOR</rt></ruby>", "<ruby>生ᴳᴿ具ᴬ<rt class=\"S_S\">GENERATOR</rt></ruby>"],
+    ["L", 3098, "Generator", "<ruby>发电ᴳ<rt class=\"S_S\">Generator</rt></ruby>", "<ruby>生ᴳᴿ具ᴬ<rt class=\"L_L\">Generator</rt></ruby>"],
+    ["L", 4212, "profilakt", "<ruby>防ᴾᴿ<rt class=\"S_S\">profilakt</rt></ruby>", "<ruby>防ᴾᶠ<rt class=\"S_S\">profilakt</rt></ruby>"],
+    ["L", 4213, "PROFILAKT", "<ruby>防ᴾᴿ<rt class=\"XS_S\">PROFILAKT</rt></ruby>", "<ruby>防ᴾᶠ<rt class=\"XXS_S\">PROFI<br>LAKT</rt></ruby>"],
+    ["L", 4214, "Profilakt", "<ruby>防ᴾᴿ<rt class=\"S_S\">Profilakt</rt></ruby>", "<ruby>防ᴾᶠ<rt class=\"S_S\">Profilakt</rt></ruby>"],
+    ["L", 8910, "civiliz", "<ruby>教ᶜ<rt class=\"M_M\">civiliz</rt></ruby>", "<ruby>民ᶜ化<rt class=\"XXL_L\">civiliz</rt></ruby>"],
+    ["L", 8911, "CIVILIZ", "<ruby>教ᶜ<rt class=\"XS_S\">CIVILIZ</rt></ruby>", "<ruby>民ᶜ化<rt class=\"L_L\">CIVILIZ</rt></ruby>"],
+    ["L", 8912, "Civiliz", "<ruby>教ᶜ<rt class=\"S_S\">Civiliz</rt></ruby>", "<ruby>民ᶜ化<rt class=\"XXL_L\">Civiliz</rt></ruby>"]
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "version": "prof4-20270102",
+  "assignments": {
+    "profilakt": {
+      "before": "防ᴾᴿ",
+      "after": "防ᴾᶠ"
+    },
+    "profilaktik": {
+      "before": "防ᴾᶠ",
+      "after": "防ᴾᶠ学ᴵ"
+    },
+    "civiliz": {
+      "before": "教ᶜ",
+      "after": "民ᶜ化"
+    },
+    "generator": {
+      "before": "发电ᴳ",
+      "after": "生ᴳᴿ具ᴬ"
+    }
+  }
+}
