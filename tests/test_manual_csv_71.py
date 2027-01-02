@@ -72,6 +72,8 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'narval': ('鲸ᴺ', '一角鲸'),
+    'apterig': ('鸟ᴬᴾ', '无ᴬ翅ᴾᴳ'),
     'profilakt': ('防ᴾᴿ', '防ᴾᶠ'),
     'profilaktik': ('防ᴾᶠ', '防ᴾᶠ学ᴵ'),
     'civiliz': ('教ᶜ', '民ᶜ化'),

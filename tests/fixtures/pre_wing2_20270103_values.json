@@ -1,0 +1,27 @@
+{
+  "whole": [],
+  "local": [],
+  "changed": [
+    ["G", 89544, "narvalojn", "<ruby>鲸ᴺ<rt class=\"S_S\">narval</rt></ruby>ojn", "<ruby>一角鲸<rt class=\"XXL_L\">narval</rt></ruby>ojn"],
+    ["G", 89545, "NARVALOJN", "<ruby>鲸ᴺ<rt class=\"XS_S\">NARVAL</rt></ruby>OJN", "<ruby>一角鲸<rt class=\"L_L\">NARVAL</rt></ruby>OJN"],
+    ["G", 89546, "Narvalojn", "<ruby>鲸ᴺ<rt class=\"S_S\">Narval</rt></ruby>ojn", "<ruby>一角鲸<rt class=\"XXL_L\">Narval</rt></ruby>ojn"],
+    ["G", 183435, "narvalon", "<ruby>鲸ᴺ<rt class=\"S_S\">narval</rt></ruby>on", "<ruby>一角鲸<rt class=\"XXL_L\">narval</rt></ruby>on"],
+    ["G", 183436, "NARVALON", "<ruby>鲸ᴺ<rt class=\"XS_S\">NARVAL</rt></ruby>ON", "<ruby>一角鲸<rt class=\"L_L\">NARVAL</rt></ruby>ON"],
+    ["G", 183437, "Narvalon", "<ruby>鲸ᴺ<rt class=\"S_S\">Narval</rt></ruby>on", "<ruby>一角鲸<rt class=\"XXL_L\">Narval</rt></ruby>on"],
+    ["G", 183438, "narvaloj", "<ruby>鲸ᴺ<rt class=\"S_S\">narval</rt></ruby>oj", "<ruby>一角鲸<rt class=\"XXL_L\">narval</rt></ruby>oj"],
+    ["G", 183439, "NARVALOJ", "<ruby>鲸ᴺ<rt class=\"XS_S\">NARVAL</rt></ruby>OJ", "<ruby>一角鲸<rt class=\"L_L\">NARVAL</rt></ruby>OJ"],
+    ["G", 183440, "Narvaloj", "<ruby>鲸ᴺ<rt class=\"S_S\">Narval</rt></ruby>oj", "<ruby>一角鲸<rt class=\"XXL_L\">Narval</rt></ruby>oj"],
+    ["G", 317985, "narvalo", "<ruby>鲸ᴺ<rt class=\"S_S\">narval</rt></ruby>o", "<ruby>一角鲸<rt class=\"XXL_L\">narval</rt></ruby>o"],
+    ["G", 317986, "NARVALO", "<ruby>鲸ᴺ<rt class=\"XS_S\">NARVAL</rt></ruby>O", "<ruby>一角鲸<rt class=\"L_L\">NARVAL</rt></ruby>O"],
+    ["G", 317987, "Narvalo", "<ruby>鲸ᴺ<rt class=\"S_S\">Narval</rt></ruby>o", "<ruby>一角鲸<rt class=\"XXL_L\">Narval</rt></ruby>o"],
+    ["G", 383700, "narval", "<ruby>鲸ᴺ<rt class=\"S_S\">narval</rt></ruby>", "<ruby>一角鲸<rt class=\"XXL_L\">narval</rt></ruby>"],
+    ["G", 383701, "NARVAL", "<ruby>鲸ᴺ<rt class=\"XS_S\">NARVAL</rt></ruby>", "<ruby>一角鲸<rt class=\"L_L\">NARVAL</rt></ruby>"],
+    ["G", 383702, "Narval", "<ruby>鲸ᴺ<rt class=\"S_S\">Narval</rt></ruby>", "<ruby>一角鲸<rt class=\"XXL_L\">Narval</rt></ruby>"],
+    ["L", 8538, "apterig", "<ruby>鸟ᴬᴾ<rt class=\"M_M\">apterig</rt></ruby>", "<ruby>无ᴬ翅ᴾᴳ<rt class=\"XXL_L\">apterig</rt></ruby>"],
+    ["L", 8539, "APTERIG", "<ruby>鸟ᴬᴾ<rt class=\"XS_S\">APTERIG</rt></ruby>", "<ruby>无ᴬ翅ᴾᴳ<rt class=\"L_L\">APTERIG</rt></ruby>"],
+    ["L", 8540, "Apterig", "<ruby>鸟ᴬᴾ<rt class=\"M_M\">Apterig</rt></ruby>", "<ruby>无ᴬ翅ᴾᴳ<rt class=\"XXL_L\">Apterig</rt></ruby>"],
+    ["L", 16067, "narval", "<ruby>鲸ᴺ<rt class=\"S_S\">narval</rt></ruby>", "<ruby>一角鲸<rt class=\"XXL_L\">narval</rt></ruby>"],
+    ["L", 16068, "NARVAL", "<ruby>鲸ᴺ<rt class=\"XS_S\">NARVAL</rt></ruby>", "<ruby>一角鲸<rt class=\"L_L\">NARVAL</rt></ruby>"],
+    ["L", 16069, "Narval", "<ruby>鲸ᴺ<rt class=\"S_S\">Narval</rt></ruby>", "<ruby>一角鲸<rt class=\"XXL_L\">Narval</rt></ruby>"]
+  ]
+}
