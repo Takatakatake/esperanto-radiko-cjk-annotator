@@ -72,6 +72,10 @@ def mapping(raw):
 # Later explicitly approved current-edition changes are reversed only for the
 # historical byte-preservation check; the frozen legacy is never normalized.
 LATER_CURRENT_ASSIGNMENTS = {
+    'profilakt': ('防ᴾᴿ', '防ᴾᶠ'),
+    'profilaktik': ('防ᴾᶠ', '防ᴾᶠ学ᴵ'),
+    'civiliz': ('教ᶜ', '民ᶜ化'),
+    'generator': ('发电ᴳ', '生ᴳᴿ具ᴬ'),
     'interpol': ('插ᴵᵀ', '间插ᴾ'),
     'filantrop': ('博爱者', '爱ᶠ人ᴬ'),
     'filantropi': ('博爱', '爱ᶠ人ᴬi'),
