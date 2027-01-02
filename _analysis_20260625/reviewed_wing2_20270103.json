@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "version": "wing2-20270103",
+  "assignments": {
+    "narval": {
+      "before": "鲸ᴺ",
+      "after": "一角鲸"
+    },
+    "apterig": {
+      "before": "鸟ᴬᴾ",
+      "after": "无ᴬ翅ᴾᴳ"
+    }
+  }
+}
